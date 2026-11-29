@@ -1,186 +1,211 @@
 {
   "snapshots": {
-    "201c9919b9e408c5ff10c0a239e9e475:h2h": {
-      "Unibet (SE)": {
-        "Houston Dynamo": 41.0,
-        "San Jose Earthquakes": 61.0,
-        "Draw": 1.01
-      },
+    "3ce1103c7e9a4473c71666be5276588c:h2h": {
       "Unibet (NL)": {
-        "Houston Dynamo": 17.0,
-        "San Jose Earthquakes": 23.0,
-        "Draw": 1.02
-      },
-      "LeoVegas (SE)": {
-        "Houston Dynamo": 16.0,
-        "San Jose Earthquakes": 23.0,
-        "Draw": 1.01
-      },
-      "PMU (FR)": {
-        "Houston Dynamo": 10.0,
-        "San Jose Earthquakes": 15.0,
-        "Draw": 1.01
-      },
-      "Nordic Bet": {
-        "Houston Dynamo": 17.0,
-        "San Jose Earthquakes": 19.0,
-        "Draw": 1.04
-      },
-      "Unibet (FR)": {
-        "Houston Dynamo": 5.6,
-        "San Jose Earthquakes": 7.5,
-        "Draw": 1.12
-      },
-      "Betsson": {
-        "Houston Dynamo": 17.0,
-        "San Jose Earthquakes": 19.0,
-        "Draw": 1.04
-      },
-      "Coolbet": {
-        "Houston Dynamo": 16.0,
-        "San Jose Earthquakes": 20.0,
-        "Draw": 1.04
-      },
-      "Betclic (FR)": {
-        "Houston Dynamo": 5.6,
-        "San Jose Earthquakes": 7.5,
-        "Draw": 1.15
-      },
-      "Pinnacle": {
-        "Houston Dynamo": 5.62,
-        "San Jose Earthquakes": 7.5,
-        "Draw": 1.33
-      },
-      "Betfair": {
-        "Houston Dynamo": 1.01,
-        "San Jose Earthquakes": 120.0,
-        "Draw": 50.0
-      },
-      "Winamax (DE)": {
-        "Houston Dynamo": 7.5,
-        "San Jose Earthquakes": 9.5,
-        "Draw": 1.14
-      },
-      "Winamax (FR)": {
-        "Houston Dynamo": 7.0,
-        "San Jose Earthquakes": 9.0,
-        "Draw": 1.12
-      },
-      "888sport": {
-        "Houston Dynamo": 13.0,
-        "San Jose Earthquakes": 17.0,
-        "Draw": 1.06
-      },
-      "MyBookie.ag": {
-        "Houston Dynamo": 6.75,
-        "San Jose Earthquakes": 8.0,
-        "Draw": 1.16
-      }
-    },
-    "f128c19fa7af43e30dbe3c373e7bc27e:h2h": {
-      "Betclic (FR)": {
-        "Genoa": 100.0,
-        "Inter Milan": 1.0,
-        "Draw": 40.0
-      },
-      "Betsson": {
-        "Genoa": 34.0,
-        "Inter Milan": 1.0,
-        "Draw": 29.0
-      },
-      "Nordic Bet": {
-        "Genoa": 34.0,
-        "Inter Milan": 1.0,
-        "Draw": 29.0
-      }
-    },
-    "f96c1137c9d3f7e2e691275a2988fa1d:h2h": {
-      "888sport": {
-        "Le Havre": 151.0,
-        "Strasbourg": 1.0,
-        "Draw": 67.0
-      },
-      "Betclic (FR)": {
-        "Le Havre": 100.0,
-        "Strasbourg": 1.0,
-        "Draw": 40.0
-      },
-      "Nordic Bet": {
-        "Le Havre": 34.0,
-        "Strasbourg": 1.0,
-        "Draw": 29.0
-      },
-      "Betsson": {
-        "Le Havre": 34.0,
-        "Strasbourg": 1.0,
-        "Draw": 29.0
-      }
-    },
-    "aaa86a483888836242da663a46957894:h2h": {
-      "Pinnacle": {
-        "Le Mans FC": 6.13,
-        "Lille": 4.43,
-        "Draw": 1.51
-      },
-      "Winamax (FR)": {
-        "Le Mans FC": 1.01,
-        "Lille": 500.0,
-        "Draw": 15.0
-      },
-      "Unibet (FR)": {
-        "Le Mans FC": 1.01,
-        "Lille": 100.0,
-        "Draw": 5.4
-      },
-      "Tipico": {
-        "Le Mans FC": 1.01,
-        "Lille": 400.0,
-        "Draw": 20.0
-      },
-      "Winamax (DE)": {
-        "Le Mans FC": 1.03,
-        "Lille": 800.0,
-        "Draw": 17.0
-      },
-      "Marathon Bet": {
-        "Le Mans FC": 1.01,
-        "Lille": 151.0,
-        "Draw": 16.0
-      },
-      "Betfair": {
-        "Le Mans FC": 1.03,
-        "Lille": 1000.0,
-        "Draw": 18.5
-      },
-      "LeoVegas (SE)": {
-        "Le Mans FC": 1.01,
-        "Lille": 121.0,
-        "Draw": 12.0
-      },
-      "Betclic (FR)": {
-        "Le Mans FC": 1.0,
-        "Lille": 100.0,
-        "Draw": 18.25
-      },
-      "888sport": {
-        "Le Mans FC": 1.05,
-        "Lille": 101.0,
+        "Atlas": 1.05,
+        "Toluca": 151.0,
         "Draw": 10.0
       },
-      "Nordic Bet": {
-        "Le Mans FC": 1.03,
-        "Lille": 200.0,
-        "Draw": 11.0
+      "Unibet (SE)": {
+        "Atlas": 1.05,
+        "Toluca": 151.0,
+        "Draw": 10.0
+      },
+      "LeoVegas (SE)": {
+        "Atlas": 1.02,
+        "Toluca": 91.0,
+        "Draw": 9.5
+      },
+      "Betclic (FR)": {
+        "Atlas": 8.5,
+        "Toluca": 8.75,
+        "Draw": 1.1
       },
       "Betsson": {
-        "Le Mans FC": 1.02,
-        "Lille": 220.0,
-        "Draw": 13.0
+        "Atlas": 1.05,
+        "Toluca": 65.0,
+        "Draw": 7.7
+      },
+      "Nordic Bet": {
+        "Atlas": 1.05,
+        "Toluca": 65.0,
+        "Draw": 7.7
+      },
+      "888sport": {
+        "Atlas": 1.05,
+        "Toluca": 81.0,
+        "Draw": 8.5
       },
       "Coolbet": {
-        "Le Mans FC": 1.03,
-        "Lille": 750.0,
+        "Atlas": 1.06,
+        "Toluca": 200.0,
+        "Draw": 11.0
+      },
+      "Marathon Bet": {
+        "Atlas": 12.25,
+        "Toluca": 12.0,
+        "Draw": 1.07
+      },
+      "Betfair": {
+        "Atlas": 1.14,
+        "Toluca": 150.0,
+        "Draw": 7.6
+      }
+    },
+    "12d8d17b18ba164a3ed6b61efca82f5e:h2h": {
+      "Unibet (FR)": {
+        "Instituto de Córdoba": 50.0,
+        "River Plate": 1.01,
+        "Draw": 9.0
+      },
+      "Winamax (FR)": {
+        "Instituto de Córdoba": 250.0,
+        "River Plate": 1.0,
+        "Draw": 22.0
+      },
+      "Winamax (DE)": {
+        "Instituto de Córdoba": 250.0,
+        "River Plate": 1.01,
+        "Draw": 23.0
+      },
+      "Betfair": {
+        "Instituto de Córdoba": 200.0,
+        "River Plate": 1.01,
+        "Draw": 23.0
+      },
+      "Nordic Bet": {
+        "Instituto de Córdoba": 81.0,
+        "River Plate": 1.0,
+        "Draw": 17.0
+      },
+      "Betsson": {
+        "Instituto de Córdoba": 101.0,
+        "River Plate": 1.0,
         "Draw": 15.0
+      }
+    },
+    "0ee85d91954383de182d8de87cd2468e:h2h": {
+      "Nordic Bet": {
+        "Los Angeles FC": 1.0,
+        "St. Louis City SC": 41.0,
+        "Draw": 19.0
+      },
+      "Betsson": {
+        "Los Angeles FC": 1.0,
+        "St. Louis City SC": 46.0,
+        "Draw": 19.0
+      },
+      "Coolbet": {
+        "Los Angeles FC": 1.0,
+        "St. Louis City SC": 40.0,
+        "Draw": 20.0
+      },
+      "Betclic (FR)": {
+        "Los Angeles FC": 1.0,
+        "St. Louis City SC": 33.0,
+        "Draw": 6.75
+      },
+      "Betfair": {
+        "Los Angeles FC": 1.01,
+        "St. Louis City SC": 130.0,
+        "Draw": 65.0
+      },
+      "888sport": {
+        "Los Angeles FC": 1.0,
+        "St. Louis City SC": 126.0,
+        "Draw": 56.0
+      },
+      "Matchbook": {
+        "Los Angeles FC": 1.01,
+        "St. Louis City SC": 140.0,
+        "Draw": 60.0
+      }
+    },
+    "3f1a108d2920eabe5fe9bfc2531db019:h2h": {
+      "Pinnacle": {
+        "América": 1.98,
+        "Monterrey": 4.01,
+        "Draw": 3.6
+      },
+      "1xBet": {
+        "América": 1.89,
+        "Monterrey": 4.48,
+        "Draw": 3.45
+      },
+      "GTbets": {
+        "América": 2.02,
+        "Monterrey": 3.83,
+        "Draw": 3.22
+      },
+      "Betfair": {
+        "América": 1.98,
+        "Monterrey": 4.1,
+        "Draw": 3.8
+      },
+      "888sport": {
+        "América": 1.85,
+        "Monterrey": 3.6,
+        "Draw": 3.2
+      },
+      "William Hill": {
+        "América": 1.85,
+        "Monterrey": 3.5,
+        "Draw": 3.1
+      },
+      "Coolbet": {
+        "América": 2.02,
+        "Monterrey": 4.1,
+        "Draw": 3.2
+      },
+      "Matchbook": {
+        "América": 1.98,
+        "Monterrey": 4.1,
+        "Draw": 3.8
+      },
+      "Betclic (FR)": {
+        "América": 1.85,
+        "Monterrey": 3.45,
+        "Draw": 3.22
+      },
+      "BetOnline.ag": {
+        "América": 1.94,
+        "Monterrey": 4.05,
+        "Draw": 3.66
+      },
+      "PMU (FR)": {
+        "América": 1.91,
+        "Monterrey": 3.45,
+        "Draw": 2.85
+      },
+      "LeoVegas (SE)": {
+        "América": 1.97,
+        "Monterrey": 3.55,
+        "Draw": 2.95
+      },
+      "Unibet (NL)": {
+        "América": 2.04,
+        "Monterrey": 3.7,
+        "Draw": 3.05
+      },
+      "Unibet (SE)": {
+        "América": 2.04,
+        "Monterrey": 3.7,
+        "Draw": 3.05
+      },
+      "Nordic Bet": {
+        "América": 1.92,
+        "Monterrey": 3.7,
+        "Draw": 3.3
+      },
+      "Betsson": {
+        "América": 1.92,
+        "Monterrey": 3.7,
+        "Draw": 3.3
+      },
+      "Marathon Bet": {
+        "América": 1.94,
+        "Monterrey": 3.76,
+        "Draw": 3.28
       }
     }
   },
@@ -1385,56 +1410,26 @@
       "confidence": 845,
       "alert_type": "value",
       "alerted_at": "2026-11-28T21:41:30.198738+00:00"
+    },
+    {
+      "state_key": "3f1a108d2920eabe5fe9bfc2531db019:h2h",
+      "event_id": "3f1a108d2920eabe5fe9bfc2531db019",
+      "sport_key": "soccer",
+      "competition": "Liga MX",
+      "home_team": "América",
+      "away_team": "Monterrey",
+      "commence_time": "2026-11-29T03:10:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Monterrey",
+      "odds_at_alert": 4.48,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T02:59:39.605566+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|888sport|Houston Dynamo",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|888sport|San Jose Earthquakes",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Betfair|Draw",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Betfair|San Jose Earthquakes",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Betsson|Houston Dynamo",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Betsson|San Jose Earthquakes",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Coolbet|Houston Dynamo",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Coolbet|San Jose Earthquakes",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|LeoVegas (SE)|Houston Dynamo",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|LeoVegas (SE)|San Jose Earthquakes",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|MyBookie.ag|Houston Dynamo",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Nordic Bet|Houston Dynamo",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Nordic Bet|San Jose Earthquakes",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|PMU (FR)|Houston Dynamo",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|PMU (FR)|San Jose Earthquakes",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Unibet (NL)|Houston Dynamo",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Unibet (NL)|San Jose Earthquakes",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Unibet (SE)|Houston Dynamo",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Unibet (SE)|San Jose Earthquakes",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Winamax (DE)|Houston Dynamo",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Winamax (DE)|San Jose Earthquakes",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Winamax (FR)|Houston Dynamo",
-    "201c9919b9e408c5ff10c0a239e9e475:h2h|Winamax (FR)|San Jose Earthquakes",
-    "aaa86a483888836242da663a46957894:h2h|888sport|Draw",
-    "aaa86a483888836242da663a46957894:h2h|888sport|Lille",
-    "aaa86a483888836242da663a46957894:h2h|Betclic (FR)|Draw",
-    "aaa86a483888836242da663a46957894:h2h|Betclic (FR)|Lille",
-    "aaa86a483888836242da663a46957894:h2h|Betfair|Draw",
-    "aaa86a483888836242da663a46957894:h2h|Betfair|Lille",
-    "aaa86a483888836242da663a46957894:h2h|Betsson|Draw",
-    "aaa86a483888836242da663a46957894:h2h|Betsson|Lille",
-    "aaa86a483888836242da663a46957894:h2h|Coolbet|Draw",
-    "aaa86a483888836242da663a46957894:h2h|Coolbet|Lille",
-    "aaa86a483888836242da663a46957894:h2h|LeoVegas (SE)|Draw",
-    "aaa86a483888836242da663a46957894:h2h|LeoVegas (SE)|Lille",
-    "aaa86a483888836242da663a46957894:h2h|Marathon Bet|Draw",
-    "aaa86a483888836242da663a46957894:h2h|Marathon Bet|Lille",
-    "aaa86a483888836242da663a46957894:h2h|Nordic Bet|Draw",
-    "aaa86a483888836242da663a46957894:h2h|Nordic Bet|Lille",
-    "aaa86a483888836242da663a46957894:h2h|Tipico|Draw",
-    "aaa86a483888836242da663a46957894:h2h|Tipico|Lille",
-    "aaa86a483888836242da663a46957894:h2h|Unibet (FR)|Draw",
-    "aaa86a483888836242da663a46957894:h2h|Unibet (FR)|Lille",
-    "aaa86a483888836242da663a46957894:h2h|Winamax (DE)|Draw",
-    "aaa86a483888836242da663a46957894:h2h|Winamax (DE)|Lille",
-    "aaa86a483888836242da663a46957894:h2h|Winamax (FR)|Draw",
-    "aaa86a483888836242da663a46957894:h2h|Winamax (FR)|Lille"
+    "3f1a108d2920eabe5fe9bfc2531db019:h2h|1xBet|Monterrey"
   ]
 }
