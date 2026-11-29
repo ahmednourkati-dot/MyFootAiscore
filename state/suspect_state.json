@@ -1,211 +1,336 @@
 {
   "snapshots": {
-    "3ce1103c7e9a4473c71666be5276588c:h2h": {
-      "Unibet (NL)": {
-        "Atlas": 1.05,
-        "Toluca": 151.0,
-        "Draw": 10.0
-      },
-      "Unibet (SE)": {
-        "Atlas": 1.05,
-        "Toluca": 151.0,
-        "Draw": 10.0
-      },
-      "LeoVegas (SE)": {
-        "Atlas": 1.02,
-        "Toluca": 91.0,
-        "Draw": 9.5
-      },
-      "Betclic (FR)": {
-        "Atlas": 8.5,
-        "Toluca": 8.75,
-        "Draw": 1.1
-      },
-      "Betsson": {
-        "Atlas": 1.05,
-        "Toluca": 65.0,
-        "Draw": 7.7
-      },
-      "Nordic Bet": {
-        "Atlas": 1.05,
-        "Toluca": 65.0,
-        "Draw": 7.7
-      },
-      "888sport": {
-        "Atlas": 1.05,
-        "Toluca": 81.0,
-        "Draw": 8.5
-      },
-      "Coolbet": {
-        "Atlas": 1.06,
-        "Toluca": 200.0,
-        "Draw": 11.0
-      },
-      "Marathon Bet": {
-        "Atlas": 12.25,
-        "Toluca": 12.0,
-        "Draw": 1.07
-      },
-      "Betfair": {
-        "Atlas": 1.14,
-        "Toluca": 150.0,
-        "Draw": 7.6
-      }
-    },
-    "12d8d17b18ba164a3ed6b61efca82f5e:h2h": {
-      "Unibet (FR)": {
-        "Instituto de Córdoba": 50.0,
-        "River Plate": 1.01,
-        "Draw": 9.0
-      },
-      "Winamax (FR)": {
-        "Instituto de Córdoba": 250.0,
-        "River Plate": 1.0,
-        "Draw": 22.0
-      },
+    "d77c244bd9dd91534c40b863e44cf905:h2h": {
       "Winamax (DE)": {
-        "Instituto de Córdoba": 250.0,
-        "River Plate": 1.01,
-        "Draw": 23.0
-      },
-      "Betfair": {
-        "Instituto de Córdoba": 200.0,
-        "River Plate": 1.01,
-        "Draw": 23.0
+        "ADO Den Haag": 500.0,
+        "FC Utrecht": 1.02,
+        "Draw": 14.5
       },
       "Nordic Bet": {
-        "Instituto de Córdoba": 81.0,
-        "River Plate": 1.0,
+        "ADO Den Haag": 81.0,
+        "FC Utrecht": 1.0,
         "Draw": 17.0
       },
-      "Betsson": {
-        "Instituto de Córdoba": 101.0,
-        "River Plate": 1.0,
-        "Draw": 15.0
-      }
-    },
-    "0ee85d91954383de182d8de87cd2468e:h2h": {
-      "Nordic Bet": {
-        "Los Angeles FC": 1.0,
-        "St. Louis City SC": 41.0,
+      "Winamax (FR)": {
+        "ADO Den Haag": 1000.0,
+        "FC Utrecht": 1.01,
         "Draw": 19.0
-      },
-      "Betsson": {
-        "Los Angeles FC": 1.0,
-        "St. Louis City SC": 46.0,
-        "Draw": 19.0
-      },
-      "Coolbet": {
-        "Los Angeles FC": 1.0,
-        "St. Louis City SC": 40.0,
-        "Draw": 20.0
-      },
-      "Betclic (FR)": {
-        "Los Angeles FC": 1.0,
-        "St. Louis City SC": 33.0,
-        "Draw": 6.75
-      },
-      "Betfair": {
-        "Los Angeles FC": 1.01,
-        "St. Louis City SC": 130.0,
-        "Draw": 65.0
-      },
-      "888sport": {
-        "Los Angeles FC": 1.0,
-        "St. Louis City SC": 126.0,
-        "Draw": 56.0
-      },
-      "Matchbook": {
-        "Los Angeles FC": 1.01,
-        "St. Louis City SC": 140.0,
-        "Draw": 60.0
-      }
-    },
-    "3f1a108d2920eabe5fe9bfc2531db019:h2h": {
-      "Pinnacle": {
-        "América": 1.98,
-        "Monterrey": 4.01,
-        "Draw": 3.6
-      },
-      "1xBet": {
-        "América": 1.89,
-        "Monterrey": 4.48,
-        "Draw": 3.45
-      },
-      "GTbets": {
-        "América": 2.02,
-        "Monterrey": 3.83,
-        "Draw": 3.22
-      },
-      "Betfair": {
-        "América": 1.98,
-        "Monterrey": 4.1,
-        "Draw": 3.8
-      },
-      "888sport": {
-        "América": 1.85,
-        "Monterrey": 3.6,
-        "Draw": 3.2
-      },
-      "William Hill": {
-        "América": 1.85,
-        "Monterrey": 3.5,
-        "Draw": 3.1
-      },
-      "Coolbet": {
-        "América": 2.02,
-        "Monterrey": 4.1,
-        "Draw": 3.2
-      },
-      "Matchbook": {
-        "América": 1.98,
-        "Monterrey": 4.1,
-        "Draw": 3.8
-      },
-      "Betclic (FR)": {
-        "América": 1.85,
-        "Monterrey": 3.45,
-        "Draw": 3.22
-      },
-      "BetOnline.ag": {
-        "América": 1.94,
-        "Monterrey": 4.05,
-        "Draw": 3.66
-      },
-      "PMU (FR)": {
-        "América": 1.91,
-        "Monterrey": 3.45,
-        "Draw": 2.85
       },
       "LeoVegas (SE)": {
-        "América": 1.97,
-        "Monterrey": 3.55,
-        "Draw": 2.95
+        "ADO Den Haag": 81.0,
+        "FC Utrecht": 1.02,
+        "Draw": 9.0
       },
-      "Unibet (NL)": {
-        "América": 2.04,
-        "Monterrey": 3.7,
-        "Draw": 3.05
+      "Unibet (FR)": {
+        "ADO Den Haag": 40.0,
+        "FC Utrecht": 1.01,
+        "Draw": 7.5
       },
-      "Unibet (SE)": {
-        "América": 2.04,
-        "Monterrey": 3.7,
-        "Draw": 3.05
-      },
-      "Nordic Bet": {
-        "América": 1.92,
-        "Monterrey": 3.7,
-        "Draw": 3.3
+      "Betclic (FR)": {
+        "ADO Den Haag": 35.0,
+        "FC Utrecht": 1.05,
+        "Draw": 5.4
       },
       "Betsson": {
-        "América": 1.92,
-        "Monterrey": 3.7,
-        "Draw": 3.3
+        "ADO Den Haag": 150.0,
+        "FC Utrecht": 1.02,
+        "Draw": 12.0
+      },
+      "Coolbet": {
+        "ADO Den Haag": 250.0,
+        "FC Utrecht": 1.0,
+        "Draw": 28.0
+      },
+      "Pinnacle": {
+        "ADO Den Haag": 23.75,
+        "FC Utrecht": 1.25,
+        "Draw": 4.8
+      },
+      "888sport": {
+        "ADO Den Haag": 126.0,
+        "FC Utrecht": 1.04,
+        "Draw": 12.0
+      },
+      "Tipico": {
+        "ADO Den Haag": 120.0,
+        "FC Utrecht": 1.02,
+        "Draw": 10.0
+      },
+      "Betfair": {
+        "ADO Den Haag": 200.0,
+        "FC Utrecht": 1.1,
+        "Draw": 9.6
+      }
+    },
+    "d3d47b94324eb7cde85bd93993437d1c:h2h": {
+      "Pinnacle": {
+        "Fiorentina": 13.23,
+        "Udinese": 1.38,
+        "Draw": 4.03
+      },
+      "Tipico": {
+        "Fiorentina": 30.0,
+        "Udinese": 1.2,
+        "Draw": 4.5
+      },
+      "Winamax (FR)": {
+        "Fiorentina": 34.0,
+        "Udinese": 1.12,
+        "Draw": 4.4
+      },
+      "Winamax (DE)": {
+        "Fiorentina": 38.0,
+        "Udinese": 1.19,
+        "Draw": 5.1
+      },
+      "Unibet (FR)": {
+        "Fiorentina": 19.5,
+        "Udinese": 1.18,
+        "Draw": 3.65
       },
       "Marathon Bet": {
-        "América": 1.94,
-        "Monterrey": 3.76,
-        "Draw": 3.28
+        "Fiorentina": 30.0,
+        "Udinese": 1.19,
+        "Draw": 5.5
+      },
+      "Unibet (SE)": {
+        "Fiorentina": 31.0,
+        "Udinese": 1.19,
+        "Draw": 5.1
+      },
+      "PMU (FR)": {
+        "Fiorentina": 29.0,
+        "Udinese": 1.13,
+        "Draw": 4.75
+      },
+      "LeoVegas (SE)": {
+        "Fiorentina": 30.0,
+        "Udinese": 1.17,
+        "Draw": 4.9
+      },
+      "Unibet (NL)": {
+        "Fiorentina": 31.0,
+        "Udinese": 1.19,
+        "Draw": 5.1
+      },
+      "Nordic Bet": {
+        "Fiorentina": 36.0,
+        "Udinese": 1.16,
+        "Draw": 4.85
+      },
+      "Betsson": {
+        "Fiorentina": 36.0,
+        "Udinese": 1.16,
+        "Draw": 4.85
+      },
+      "Betfair": {
+        "Fiorentina": 42.0,
+        "Udinese": 1.26,
+        "Draw": 5.2
+      },
+      "888sport": {
+        "Fiorentina": 26.0,
+        "Udinese": 1.2,
+        "Draw": 4.8
+      },
+      "MyBookie.ag": {
+        "Fiorentina": 11.75,
+        "Udinese": 1.18,
+        "Draw": 4.8
+      },
+      "Matchbook": {
+        "Fiorentina": 65.0,
+        "Udinese": 1.21,
+        "Draw": 5.9
+      },
+      "Coolbet": {
+        "Fiorentina": 50.0,
+        "Udinese": 1.2,
+        "Draw": 5.5
+      },
+      "Betclic (FR)": {
+        "Fiorentina": 19.0,
+        "Udinese": 1.16,
+        "Draw": 4.05
+      }
+    },
+    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h": {
+      "Winamax (FR)": {
+        "Cardiff City": 9.5,
+        "Swansea City": 1.34,
+        "Draw": 3.85
+      },
+      "Unibet (FR)": {
+        "Cardiff City": 8.0,
+        "Swansea City": 1.27,
+        "Draw": 3.3
+      },
+      "888sport": {
+        "Cardiff City": 8.0,
+        "Swansea City": 1.36,
+        "Draw": 4.0
+      },
+      "Winamax (DE)": {
+        "Cardiff City": 10.0,
+        "Swansea City": 1.34,
+        "Draw": 4.0
+      },
+      "Betclic (FR)": {
+        "Cardiff City": 8.0,
+        "Swansea City": 1.28,
+        "Draw": 3.6
+      },
+      "Betfair": {
+        "Cardiff City": 12.0,
+        "Swansea City": 1.43,
+        "Draw": 4.5
+      },
+      "Marathon Bet": {
+        "Cardiff City": 10.25,
+        "Swansea City": 1.34,
+        "Draw": 4.3
+      },
+      "Coolbet": {
+        "Cardiff City": 11.0,
+        "Swansea City": 1.4,
+        "Draw": 4.33
+      },
+      "LeoVegas (SE)": {
+        "Cardiff City": 10.5,
+        "Swansea City": 1.24,
+        "Draw": 4.25
+      },
+      "Unibet (SE)": {
+        "Cardiff City": 11.5,
+        "Swansea City": 1.3,
+        "Draw": 4.5
+      },
+      "PMU (FR)": {
+        "Cardiff City": 10.5,
+        "Swansea City": 1.21,
+        "Draw": 4.2
+      },
+      "Unibet (NL)": {
+        "Cardiff City": 11.5,
+        "Swansea City": 1.3,
+        "Draw": 4.5
+      },
+      "Matchbook": {
+        "Cardiff City": 12.0,
+        "Swansea City": 1.44,
+        "Draw": 4.7
+      },
+      "Pinnacle": {
+        "Cardiff City": 9.58,
+        "Swansea City": 1.39,
+        "Draw": 4.26
+      },
+      "Betsson": {
+        "Cardiff City": 10.5,
+        "Swansea City": 1.34,
+        "Draw": 3.9
+      },
+      "Nordic Bet": {
+        "Cardiff City": 10.5,
+        "Swansea City": 1.34,
+        "Draw": 3.9
+      },
+      "Tipico": {
+        "Cardiff City": 10.0,
+        "Swansea City": 1.27,
+        "Draw": 4.5
+      }
+    },
+    "f45e9062c2f755b977c98d496c22697b:h2h": {
+      "Pinnacle": {
+        "Everton": 5.21,
+        "Liverpool": 2.09,
+        "Draw": 2.61
+      },
+      "Unibet (FR)": {
+        "Everton": 4.65,
+        "Liverpool": 1.9,
+        "Draw": 2.3
+      },
+      "Winamax (DE)": {
+        "Everton": 5.0,
+        "Liverpool": 2.1,
+        "Draw": 2.45
+      },
+      "Winamax (FR)": {
+        "Everton": 4.4,
+        "Liverpool": 1.92,
+        "Draw": 2.2
+      },
+      "Marathon Bet": {
+        "Everton": 5.4,
+        "Liverpool": 2.1,
+        "Draw": 2.54
+      },
+      "Tipico": {
+        "Everton": 5.2,
+        "Liverpool": 2.0,
+        "Draw": 2.5
+      },
+      "Betclic (FR)": {
+        "Everton": 4.6,
+        "Liverpool": 1.93,
+        "Draw": 2.4
+      },
+      "MyBookie.ag": {
+        "Everton": 4.65,
+        "Liverpool": 1.95,
+        "Draw": 2.55
+      },
+      "LeoVegas (SE)": {
+        "Everton": 5.4,
+        "Liverpool": 1.94,
+        "Draw": 2.65
+      },
+      "Unibet (SE)": {
+        "Everton": 5.4,
+        "Liverpool": 1.94,
+        "Draw": 2.65
+      },
+      "Unibet (NL)": {
+        "Everton": 5.1,
+        "Liverpool": 1.97,
+        "Draw": 2.65
+      },
+      "PMU (FR)": {
+        "Everton": 5.0,
+        "Liverpool": 1.83,
+        "Draw": 2.5
+      },
+      "Betfair": {
+        "Everton": 5.4,
+        "Liverpool": 2.22,
+        "Draw": 2.68
+      },
+      "888sport": {
+        "Everton": 4.6,
+        "Liverpool": 2.1,
+        "Draw": 2.5
+      },
+      "Nordic Bet": {
+        "Everton": 5.35,
+        "Liverpool": 2.05,
+        "Draw": 2.4
+      },
+      "Betsson": {
+        "Everton": 5.35,
+        "Liverpool": 2.05,
+        "Draw": 2.4
+      },
+      "Matchbook": {
+        "Everton": 6.0,
+        "Liverpool": 2.12,
+        "Draw": 2.72
+      },
+      "Coolbet": {
+        "Everton": 5.5,
+        "Liverpool": 2.2,
+        "Draw": 2.5
       }
     }
   },
@@ -1426,10 +1551,995 @@
       "confidence": 8,
       "alert_type": "value",
       "alerted_at": "2026-11-29T02:59:39.605566+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "ADO Den Haag",
+      "odds_at_alert": 500.0,
+      "stake_pct": 5.0,
+      "confidence": 1904,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:28.109113+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 14.5,
+      "stake_pct": 5.0,
+      "confidence": 188,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:28.685288+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "ADO Den Haag",
+      "odds_at_alert": 81.0,
+      "stake_pct": 5.0,
+      "confidence": 225,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:29.226767+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 17.0,
+      "stake_pct": 5.0,
+      "confidence": 237,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:29.728468+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "ADO Den Haag",
+      "odds_at_alert": 1000.0,
+      "stake_pct": 5.0,
+      "confidence": 3908,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:30.245189+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 19.0,
+      "stake_pct": 5.0,
+      "confidence": 277,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:30.716575+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "ADO Den Haag",
+      "odds_at_alert": 81.0,
+      "stake_pct": 5.0,
+      "confidence": 225,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:31.219168+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 9.0,
+      "stake_pct": 5.0,
+      "confidence": 78,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:31.703244+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "ADO Den Haag",
+      "odds_at_alert": 40.0,
+      "stake_pct": 5.0,
+      "confidence": 60,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:32.179945+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 7.5,
+      "stake_pct": 5.0,
+      "confidence": 49,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:32.646817+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "ADO Den Haag",
+      "odds_at_alert": 35.0,
+      "stake_pct": 5.0,
+      "confidence": 40,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:33.184768+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 5.4,
+      "stake_pct": 2.0,
+      "confidence": 7,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:33.680728+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "ADO Den Haag",
+      "odds_at_alert": 150.0,
+      "stake_pct": 5.0,
+      "confidence": 501,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:34.322369+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 12.0,
+      "stake_pct": 5.0,
+      "confidence": 138,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:34.840134+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "ADO Den Haag",
+      "odds_at_alert": 250.0,
+      "stake_pct": 5.0,
+      "confidence": 902,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:35.345166+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 28.0,
+      "stake_pct": 5.0,
+      "confidence": 455,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:35.852796+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "ADO Den Haag",
+      "odds_at_alert": 126.0,
+      "stake_pct": 5.0,
+      "confidence": 405,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:36.358614+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 12.0,
+      "stake_pct": 5.0,
+      "confidence": 138,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:36.876619+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "ADO Den Haag",
+      "odds_at_alert": 120.0,
+      "stake_pct": 5.0,
+      "confidence": 381,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:37.402886+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 10.0,
+      "stake_pct": 5.0,
+      "confidence": 98,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:37.888935+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "ADO Den Haag",
+      "odds_at_alert": 200.0,
+      "stake_pct": 5.0,
+      "confidence": 702,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:38.372231+00:00"
+    },
+    {
+      "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
+      "event_id": "d77c244bd9dd91534c40b863e44cf905",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "ADO Den Haag",
+      "away_team": "FC Utrecht",
+      "commence_time": "2026-11-29T11:18:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 9.6,
+      "stake_pct": 5.0,
+      "confidence": 90,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:38.860624+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 30.0,
+      "stake_pct": 5.0,
+      "confidence": 116,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:39.345049+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.5,
+      "stake_pct": 2.0,
+      "confidence": 7,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:39.846707+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 34.0,
+      "stake_pct": 5.0,
+      "confidence": 145,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:40.372580+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 38.0,
+      "stake_pct": 5.0,
+      "confidence": 174,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:40.884451+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 5.1,
+      "stake_pct": 5.0,
+      "confidence": 21,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:41.375092+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 19.5,
+      "stake_pct": 5.0,
+      "confidence": 41,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:41.866830+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 30.0,
+      "stake_pct": 5.0,
+      "confidence": 116,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:42.386768+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 5.5,
+      "stake_pct": 5.0,
+      "confidence": 30,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:42.904828+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 31.0,
+      "stake_pct": 5.0,
+      "confidence": 124,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:43.555362+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 5.1,
+      "stake_pct": 5.0,
+      "confidence": 21,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:44.036090+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 29.0,
+      "stake_pct": 5.0,
+      "confidence": 109,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:44.531791+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.75,
+      "stake_pct": 3.0,
+      "confidence": 12,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:45.084667+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 30.0,
+      "stake_pct": 5.0,
+      "confidence": 116,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:45.564744+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.9,
+      "stake_pct": 5.0,
+      "confidence": 16,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:46.029728+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 31.0,
+      "stake_pct": 5.0,
+      "confidence": 124,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:46.528112+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 5.1,
+      "stake_pct": 5.0,
+      "confidence": 21,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:47.073556+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 36.0,
+      "stake_pct": 5.0,
+      "confidence": 160,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:47.603225+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.85,
+      "stake_pct": 3.0,
+      "confidence": 15,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:48.131447+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 36.0,
+      "stake_pct": 5.0,
+      "confidence": 160,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:48.626282+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.85,
+      "stake_pct": 3.0,
+      "confidence": 15,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:49.156785+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 42.0,
+      "stake_pct": 5.0,
+      "confidence": 203,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:49.648400+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 5.2,
+      "stake_pct": 5.0,
+      "confidence": 23,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:50.232001+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 26.0,
+      "stake_pct": 5.0,
+      "confidence": 87,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:50.753129+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.8,
+      "stake_pct": 3.0,
+      "confidence": 14,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:51.260356+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.8,
+      "stake_pct": 3.0,
+      "confidence": 14,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:51.742463+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 65.0,
+      "stake_pct": 5.0,
+      "confidence": 369,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:52.239854+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 5.9,
+      "stake_pct": 5.0,
+      "confidence": 40,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:52.745679+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 50.0,
+      "stake_pct": 5.0,
+      "confidence": 260,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:53.284509+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 5.5,
+      "stake_pct": 5.0,
+      "confidence": 30,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:53.772838+00:00"
+    },
+    {
+      "state_key": "d3d47b94324eb7cde85bd93993437d1c:h2h",
+      "event_id": "d3d47b94324eb7cde85bd93993437d1c",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "Udinese",
+      "away_team": "Fiorentina",
+      "commence_time": "2026-11-29T11:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fiorentina",
+      "odds_at_alert": 19.0,
+      "stake_pct": 5.0,
+      "confidence": 37,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:54.332221+00:00"
+    },
+    {
+      "state_key": "bcf1bfc44adf70bf134bd132c4a5ba87:h2h",
+      "event_id": "bcf1bfc44adf70bf134bd132c4a5ba87",
+      "sport_key": "soccer",
+      "competition": "Championship",
+      "home_team": "Swansea City",
+      "away_team": "Cardiff City",
+      "commence_time": "2026-11-29T12:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cardiff City",
+      "odds_at_alert": 12.0,
+      "stake_pct": 5.0,
+      "confidence": 18,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:54.821796+00:00"
+    },
+    {
+      "state_key": "bcf1bfc44adf70bf134bd132c4a5ba87:h2h",
+      "event_id": "bcf1bfc44adf70bf134bd132c4a5ba87",
+      "sport_key": "soccer",
+      "competition": "Championship",
+      "home_team": "Swansea City",
+      "away_team": "Cardiff City",
+      "commence_time": "2026-11-29T12:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cardiff City",
+      "odds_at_alert": 11.0,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:55.311360+00:00"
+    },
+    {
+      "state_key": "bcf1bfc44adf70bf134bd132c4a5ba87:h2h",
+      "event_id": "bcf1bfc44adf70bf134bd132c4a5ba87",
+      "sport_key": "soccer",
+      "competition": "Championship",
+      "home_team": "Swansea City",
+      "away_team": "Cardiff City",
+      "commence_time": "2026-11-29T12:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cardiff City",
+      "odds_at_alert": 11.5,
+      "stake_pct": 3.0,
+      "confidence": 13,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:55.810564+00:00"
+    },
+    {
+      "state_key": "bcf1bfc44adf70bf134bd132c4a5ba87:h2h",
+      "event_id": "bcf1bfc44adf70bf134bd132c4a5ba87",
+      "sport_key": "soccer",
+      "competition": "Championship",
+      "home_team": "Swansea City",
+      "away_team": "Cardiff City",
+      "commence_time": "2026-11-29T12:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cardiff City",
+      "odds_at_alert": 11.5,
+      "stake_pct": 3.0,
+      "confidence": 13,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:56.302511+00:00"
+    },
+    {
+      "state_key": "bcf1bfc44adf70bf134bd132c4a5ba87:h2h",
+      "event_id": "bcf1bfc44adf70bf134bd132c4a5ba87",
+      "sport_key": "soccer",
+      "competition": "Championship",
+      "home_team": "Swansea City",
+      "away_team": "Cardiff City",
+      "commence_time": "2026-11-29T12:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cardiff City",
+      "odds_at_alert": 12.0,
+      "stake_pct": 5.0,
+      "confidence": 18,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:56.821944+00:00"
+    },
+    {
+      "state_key": "f45e9062c2f755b977c98d496c22697b:h2h",
+      "event_id": "f45e9062c2f755b977c98d496c22697b",
+      "sport_key": "soccer",
+      "competition": "EPL",
+      "home_team": "Everton",
+      "away_team": "Liverpool",
+      "commence_time": "2026-11-29T12:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Everton",
+      "odds_at_alert": 6.0,
+      "stake_pct": 2.0,
+      "confidence": 9,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T13:14:57.304040+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "3f1a108d2920eabe5fe9bfc2531db019:h2h|1xBet|Monterrey"
+    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h|Betfair|Cardiff City",
+    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h|Coolbet|Cardiff City",
+    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h|Matchbook|Cardiff City",
+    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h|Unibet (NL)|Cardiff City",
+    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h|Unibet (SE)|Cardiff City",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|888sport|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|888sport|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Betclic (FR)|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Betfair|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Betfair|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Betsson|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Betsson|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Coolbet|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Coolbet|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|LeoVegas (SE)|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|LeoVegas (SE)|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Marathon Bet|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Marathon Bet|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Matchbook|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Matchbook|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|MyBookie.ag|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Nordic Bet|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Nordic Bet|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|PMU (FR)|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|PMU (FR)|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Tipico|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Tipico|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Unibet (FR)|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Unibet (NL)|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Unibet (NL)|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Unibet (SE)|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Unibet (SE)|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Winamax (DE)|Draw",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Winamax (DE)|Fiorentina",
+    "d3d47b94324eb7cde85bd93993437d1c:h2h|Winamax (FR)|Fiorentina",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|888sport|ADO Den Haag",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|888sport|Draw",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Betclic (FR)|ADO Den Haag",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Betclic (FR)|Draw",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Betfair|ADO Den Haag",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Betfair|Draw",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Betsson|ADO Den Haag",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Betsson|Draw",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Coolbet|ADO Den Haag",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Coolbet|Draw",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|LeoVegas (SE)|ADO Den Haag",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|LeoVegas (SE)|Draw",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Nordic Bet|ADO Den Haag",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Nordic Bet|Draw",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Tipico|ADO Den Haag",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Tipico|Draw",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Unibet (FR)|ADO Den Haag",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Unibet (FR)|Draw",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Winamax (DE)|ADO Den Haag",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Winamax (DE)|Draw",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Winamax (FR)|ADO Den Haag",
+    "d77c244bd9dd91534c40b863e44cf905:h2h|Winamax (FR)|Draw",
+    "f45e9062c2f755b977c98d496c22697b:h2h|Matchbook|Everton"
   ]
 }
