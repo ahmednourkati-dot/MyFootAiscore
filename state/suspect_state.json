@@ -1,336 +1,251 @@
 {
   "snapshots": {
-    "d77c244bd9dd91534c40b863e44cf905:h2h": {
-      "Winamax (DE)": {
-        "ADO Den Haag": 500.0,
-        "FC Utrecht": 1.02,
-        "Draw": 14.5
-      },
-      "Nordic Bet": {
-        "ADO Den Haag": 81.0,
-        "FC Utrecht": 1.0,
-        "Draw": 17.0
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h": {
+      "Pinnacle": {
+        "AS Monaco": 1.14,
+        "Lyon": 52.28,
+        "Draw": 6.57
       },
       "Winamax (FR)": {
-        "ADO Den Haag": 1000.0,
-        "FC Utrecht": 1.01,
-        "Draw": 19.0
-      },
-      "LeoVegas (SE)": {
-        "ADO Den Haag": 81.0,
-        "FC Utrecht": 1.02,
-        "Draw": 9.0
+        "AS Monaco": 1.02,
+        "Lyon": 170.0,
+        "Draw": 11.0
       },
       "Unibet (FR)": {
-        "ADO Den Haag": 40.0,
-        "FC Utrecht": 1.01,
+        "AS Monaco": 10.5,
+        "Lyon": 8.0,
+        "Draw": 1.05
+      },
+      "Tipico": {
+        "AS Monaco": 1.04,
+        "Lyon": 500.0,
+        "Draw": 8.5
+      },
+      "Winamax (DE)": {
+        "AS Monaco": 1.04,
+        "Lyon": 300.0,
+        "Draw": 12.5
+      },
+      "Betfair": {
+        "AS Monaco": 12.5,
+        "Lyon": 23.0,
+        "Draw": 1.13
+      },
+      "Unibet (SE)": {
+        "AS Monaco": 1.05,
+        "Lyon": 141.0,
+        "Draw": 11.5
+      },
+      "LeoVegas (SE)": {
+        "AS Monaco": 1.06,
+        "Lyon": 61.0,
+        "Draw": 8.0
+      },
+      "Unibet (NL)": {
+        "AS Monaco": 19.0,
+        "Lyon": 16.0,
+        "Draw": 1.05
+      },
+      "PMU (FR)": {
+        "AS Monaco": 1.03,
+        "Lyon": 61.0,
         "Draw": 7.5
       },
       "Betclic (FR)": {
-        "ADO Den Haag": 35.0,
-        "FC Utrecht": 1.05,
-        "Draw": 5.4
-      },
-      "Betsson": {
-        "ADO Den Haag": 150.0,
-        "FC Utrecht": 1.02,
-        "Draw": 12.0
-      },
-      "Coolbet": {
-        "ADO Den Haag": 250.0,
-        "FC Utrecht": 1.0,
-        "Draw": 28.0
-      },
-      "Pinnacle": {
-        "ADO Den Haag": 23.75,
-        "FC Utrecht": 1.25,
-        "Draw": 4.8
+        "AS Monaco": 1.03,
+        "Lyon": 50.0,
+        "Draw": 8.0
       },
       "888sport": {
-        "ADO Den Haag": 126.0,
-        "FC Utrecht": 1.04,
-        "Draw": 12.0
+        "AS Monaco": 1.1,
+        "Lyon": 66.0,
+        "Draw": 7.0
       },
-      "Tipico": {
-        "ADO Den Haag": 120.0,
-        "FC Utrecht": 1.02,
+      "Betsson": {
+        "AS Monaco": 1.04,
+        "Lyon": 130.0,
         "Draw": 10.0
       },
-      "Betfair": {
-        "ADO Den Haag": 200.0,
-        "FC Utrecht": 1.1,
-        "Draw": 9.6
+      "Nordic Bet": {
+        "AS Monaco": 1.04,
+        "Lyon": 130.0,
+        "Draw": 10.0
+      },
+      "Coolbet": {
+        "AS Monaco": 1.08,
+        "Lyon": 100.0,
+        "Draw": 9.0
       }
     },
-    "d3d47b94324eb7cde85bd93993437d1c:h2h": {
-      "Pinnacle": {
-        "Fiorentina": 13.23,
-        "Udinese": 1.38,
-        "Draw": 4.03
-      },
-      "Tipico": {
-        "Fiorentina": 30.0,
-        "Udinese": 1.2,
-        "Draw": 4.5
-      },
-      "Winamax (FR)": {
-        "Fiorentina": 34.0,
-        "Udinese": 1.12,
-        "Draw": 4.4
-      },
-      "Winamax (DE)": {
-        "Fiorentina": 38.0,
-        "Udinese": 1.19,
-        "Draw": 5.1
-      },
-      "Unibet (FR)": {
-        "Fiorentina": 19.5,
-        "Udinese": 1.18,
-        "Draw": 3.65
-      },
-      "Marathon Bet": {
-        "Fiorentina": 30.0,
-        "Udinese": 1.19,
-        "Draw": 5.5
-      },
-      "Unibet (SE)": {
-        "Fiorentina": 31.0,
-        "Udinese": 1.19,
-        "Draw": 5.1
-      },
-      "PMU (FR)": {
-        "Fiorentina": 29.0,
-        "Udinese": 1.13,
-        "Draw": 4.75
-      },
-      "LeoVegas (SE)": {
-        "Fiorentina": 30.0,
-        "Udinese": 1.17,
-        "Draw": 4.9
-      },
-      "Unibet (NL)": {
-        "Fiorentina": 31.0,
-        "Udinese": 1.19,
-        "Draw": 5.1
-      },
-      "Nordic Bet": {
-        "Fiorentina": 36.0,
-        "Udinese": 1.16,
-        "Draw": 4.85
+    "3876ad367184af2f8fc04a544fc894aa:h2h": {
+      "Betclic (FR)": {
+        "Como": 1.0,
+        "Juventus": 100.0,
+        "Draw": 40.0
       },
       "Betsson": {
-        "Fiorentina": 36.0,
-        "Udinese": 1.16,
-        "Draw": 4.85
+        "Como": 1.0,
+        "Juventus": 34.0,
+        "Draw": 29.0
       },
-      "Betfair": {
-        "Fiorentina": 42.0,
-        "Udinese": 1.26,
-        "Draw": 5.2
-      },
-      "888sport": {
-        "Fiorentina": 26.0,
-        "Udinese": 1.2,
-        "Draw": 4.8
-      },
-      "MyBookie.ag": {
-        "Fiorentina": 11.75,
-        "Udinese": 1.18,
-        "Draw": 4.8
-      },
-      "Matchbook": {
-        "Fiorentina": 65.0,
-        "Udinese": 1.21,
-        "Draw": 5.9
-      },
-      "Coolbet": {
-        "Fiorentina": 50.0,
-        "Udinese": 1.2,
-        "Draw": 5.5
-      },
-      "Betclic (FR)": {
-        "Fiorentina": 19.0,
-        "Udinese": 1.16,
-        "Draw": 4.05
+      "Nordic Bet": {
+        "Como": 1.0,
+        "Juventus": 34.0,
+        "Draw": 29.0
       }
     },
-    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h": {
-      "Winamax (FR)": {
-        "Cardiff City": 9.5,
-        "Swansea City": 1.34,
-        "Draw": 3.85
+    "f892ea6d5eca105c36ca9468b12857f2:h2h": {
+      "Pinnacle": {
+        "Real Sociedad": 11.34,
+        "Sevilla": 1.44,
+        "Draw": 3.72
       },
       "Unibet (FR)": {
-        "Cardiff City": 8.0,
-        "Swansea City": 1.27,
-        "Draw": 3.3
-      },
-      "888sport": {
-        "Cardiff City": 8.0,
-        "Swansea City": 1.36,
-        "Draw": 4.0
+        "Real Sociedad": 13.0,
+        "Sevilla": 1.25,
+        "Draw": 3.25
       },
       "Winamax (DE)": {
-        "Cardiff City": 10.0,
-        "Swansea City": 1.34,
-        "Draw": 4.0
+        "Real Sociedad": 17.0,
+        "Sevilla": 1.35,
+        "Draw": 3.7
       },
-      "Betclic (FR)": {
-        "Cardiff City": 8.0,
-        "Swansea City": 1.28,
-        "Draw": 3.6
+      "Tipico": {
+        "Real Sociedad": 12.0,
+        "Sevilla": 1.35,
+        "Draw": 3.8
       },
-      "Betfair": {
-        "Cardiff City": 12.0,
-        "Swansea City": 1.43,
-        "Draw": 4.5
+      "Winamax (FR)": {
+        "Real Sociedad": 14.0,
+        "Sevilla": 1.29,
+        "Draw": 3.1
       },
       "Marathon Bet": {
-        "Cardiff City": 10.25,
-        "Swansea City": 1.34,
-        "Draw": 4.3
-      },
-      "Coolbet": {
-        "Cardiff City": 11.0,
-        "Swansea City": 1.4,
-        "Draw": 4.33
-      },
-      "LeoVegas (SE)": {
-        "Cardiff City": 10.5,
-        "Swansea City": 1.24,
-        "Draw": 4.25
-      },
-      "Unibet (SE)": {
-        "Cardiff City": 11.5,
-        "Swansea City": 1.3,
-        "Draw": 4.5
-      },
-      "PMU (FR)": {
-        "Cardiff City": 10.5,
-        "Swansea City": 1.21,
+        "Real Sociedad": 16.5,
+        "Sevilla": 1.32,
         "Draw": 4.2
       },
-      "Unibet (NL)": {
-        "Cardiff City": 11.5,
-        "Swansea City": 1.3,
-        "Draw": 4.5
-      },
-      "Matchbook": {
-        "Cardiff City": 12.0,
-        "Swansea City": 1.44,
-        "Draw": 4.7
-      },
-      "Pinnacle": {
-        "Cardiff City": 9.58,
-        "Swansea City": 1.39,
-        "Draw": 4.26
-      },
       "Betsson": {
-        "Cardiff City": 10.5,
-        "Swansea City": 1.34,
-        "Draw": 3.9
+        "Real Sociedad": 16.0,
+        "Sevilla": 1.34,
+        "Draw": 3.65
       },
       "Nordic Bet": {
-        "Cardiff City": 10.5,
-        "Swansea City": 1.34,
-        "Draw": 3.9
-      },
-      "Tipico": {
-        "Cardiff City": 10.0,
-        "Swansea City": 1.27,
-        "Draw": 4.5
-      }
-    },
-    "f45e9062c2f755b977c98d496c22697b:h2h": {
-      "Pinnacle": {
-        "Everton": 5.21,
-        "Liverpool": 2.09,
-        "Draw": 2.61
-      },
-      "Unibet (FR)": {
-        "Everton": 4.65,
-        "Liverpool": 1.9,
-        "Draw": 2.3
-      },
-      "Winamax (DE)": {
-        "Everton": 5.0,
-        "Liverpool": 2.1,
-        "Draw": 2.45
-      },
-      "Winamax (FR)": {
-        "Everton": 4.4,
-        "Liverpool": 1.92,
-        "Draw": 2.2
-      },
-      "Marathon Bet": {
-        "Everton": 5.4,
-        "Liverpool": 2.1,
-        "Draw": 2.54
-      },
-      "Tipico": {
-        "Everton": 5.2,
-        "Liverpool": 2.0,
-        "Draw": 2.5
-      },
-      "Betclic (FR)": {
-        "Everton": 4.6,
-        "Liverpool": 1.93,
-        "Draw": 2.4
-      },
-      "MyBookie.ag": {
-        "Everton": 4.65,
-        "Liverpool": 1.95,
-        "Draw": 2.55
-      },
-      "LeoVegas (SE)": {
-        "Everton": 5.4,
-        "Liverpool": 1.94,
-        "Draw": 2.65
-      },
-      "Unibet (SE)": {
-        "Everton": 5.4,
-        "Liverpool": 1.94,
-        "Draw": 2.65
-      },
-      "Unibet (NL)": {
-        "Everton": 5.1,
-        "Liverpool": 1.97,
-        "Draw": 2.65
-      },
-      "PMU (FR)": {
-        "Everton": 5.0,
-        "Liverpool": 1.83,
-        "Draw": 2.5
-      },
-      "Betfair": {
-        "Everton": 5.4,
-        "Liverpool": 2.22,
-        "Draw": 2.68
-      },
-      "888sport": {
-        "Everton": 4.6,
-        "Liverpool": 2.1,
-        "Draw": 2.5
-      },
-      "Nordic Bet": {
-        "Everton": 5.35,
-        "Liverpool": 2.05,
-        "Draw": 2.4
-      },
-      "Betsson": {
-        "Everton": 5.35,
-        "Liverpool": 2.05,
-        "Draw": 2.4
-      },
-      "Matchbook": {
-        "Everton": 6.0,
-        "Liverpool": 2.12,
-        "Draw": 2.72
+        "Real Sociedad": 14.0,
+        "Sevilla": 1.38,
+        "Draw": 3.4
       },
       "Coolbet": {
-        "Everton": 5.5,
-        "Liverpool": 2.2,
-        "Draw": 2.5
+        "Real Sociedad": 20.0,
+        "Sevilla": 1.36,
+        "Draw": 3.8
+      },
+      "PMU (FR)": {
+        "Real Sociedad": 14.0,
+        "Sevilla": 1.29,
+        "Draw": 3.5
+      },
+      "LeoVegas (SE)": {
+        "Real Sociedad": 15.0,
+        "Sevilla": 1.36,
+        "Draw": 3.7
+      },
+      "Unibet (SE)": {
+        "Real Sociedad": 15.0,
+        "Sevilla": 1.36,
+        "Draw": 3.7
+      },
+      "Unibet (NL)": {
+        "Real Sociedad": 15.0,
+        "Sevilla": 1.36,
+        "Draw": 3.7
+      },
+      "Betfair": {
+        "Real Sociedad": 15.5,
+        "Sevilla": 1.43,
+        "Draw": 4.1
+      },
+      "Matchbook": {
+        "Real Sociedad": 21.0,
+        "Sevilla": 1.37,
+        "Draw": 4.3
+      },
+      "Betclic (FR)": {
+        "Real Sociedad": 12.5,
+        "Sevilla": 1.3,
+        "Draw": 3.15
+      }
+    },
+    "d12e5cab1c311e27cef5a36e8a545f3b:h2h": {
+      "Unibet (SE)": {
+        "Almería": 1.1,
+        "Sporting Gijón": 46.0,
+        "Draw": 6.75
+      },
+      "LeoVegas (SE)": {
+        "Almería": 1.05,
+        "Sporting Gijón": 41.0,
+        "Draw": 6.75
+      },
+      "Unibet (NL)": {
+        "Almería": 1.06,
+        "Sporting Gijón": 36.0,
+        "Draw": 6.75
+      },
+      "Betsson": {
+        "Almería": 1.08,
+        "Sporting Gijón": 43.0,
+        "Draw": 6.8
+      },
+      "Unibet (FR)": {
+        "Almería": 1.07,
+        "Sporting Gijón": 40.0,
+        "Draw": 4.05
+      },
+      "Nordic Bet": {
+        "Almería": 1.08,
+        "Sporting Gijón": 43.0,
+        "Draw": 6.8
+      },
+      "Betclic (FR)": {
+        "Almería": 1.09,
+        "Sporting Gijón": 26.0,
+        "Draw": 5.5
+      },
+      "Winamax (DE)": {
+        "Almería": 1.08,
+        "Sporting Gijón": 50.0,
+        "Draw": 6.75
+      },
+      "Winamax (FR)": {
+        "Almería": 1.06,
+        "Sporting Gijón": 50.0,
+        "Draw": 6.25
+      },
+      "Tipico": {
+        "Almería": 1.08,
+        "Sporting Gijón": 60.0,
+        "Draw": 6.0
+      },
+      "Marathon Bet": {
+        "Almería": 1.08,
+        "Sporting Gijón": 34.0,
+        "Draw": 6.7
+      },
+      "Coolbet": {
+        "Almería": 1.11,
+        "Sporting Gijón": 50.0,
+        "Draw": 6.5
+      },
+      "Betfair": {
+        "Almería": 1.16,
+        "Sporting Gijón": 85.0,
+        "Draw": 7.4
+      },
+      "Matchbook": {
+        "Almería": 1.15,
+        "Sporting Gijón": 110.0,
+        "Draw": 7.4
       }
     }
   },
@@ -2479,67 +2394,655 @@
       "confidence": 9,
       "alert_type": "value",
       "alerted_at": "2026-11-29T13:14:57.304040+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Lyon",
+      "odds_at_alert": 170.0,
+      "stake_pct": 5.0,
+      "confidence": 210,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:56.243478+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 11.0,
+      "stake_pct": 5.0,
+      "confidence": 60,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:56.633263+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AS Monaco",
+      "odds_at_alert": 10.5,
+      "stake_pct": 5.0,
+      "confidence": 778,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:56.976582+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Lyon",
+      "odds_at_alert": 500.0,
+      "stake_pct": 5.0,
+      "confidence": 812,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:57.282485+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 8.5,
+      "stake_pct": 5.0,
+      "confidence": 23,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:57.614983+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Lyon",
+      "odds_at_alert": 300.0,
+      "stake_pct": 5.0,
+      "confidence": 447,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:57.934712+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 12.5,
+      "stake_pct": 5.0,
+      "confidence": 81,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:58.394200+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AS Monaco",
+      "odds_at_alert": 12.5,
+      "stake_pct": 5.0,
+      "confidence": 946,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:58.692760+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Lyon",
+      "odds_at_alert": 141.0,
+      "stake_pct": 5.0,
+      "confidence": 157,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:59.029590+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 11.5,
+      "stake_pct": 5.0,
+      "confidence": 67,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:59.334110+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Lyon",
+      "odds_at_alert": 61.0,
+      "stake_pct": 3.0,
+      "confidence": 11,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:59.665392+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 8.0,
+      "stake_pct": 5.0,
+      "confidence": 16,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:40:59.991841+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AS Monaco",
+      "odds_at_alert": 19.0,
+      "stake_pct": 5.0,
+      "confidence": 1490,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:00.324982+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Lyon",
+      "odds_at_alert": 61.0,
+      "stake_pct": 3.0,
+      "confidence": 11,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:00.637527+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 7.5,
+      "stake_pct": 2.0,
+      "confidence": 9,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:01.027891+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 8.0,
+      "stake_pct": 5.0,
+      "confidence": 16,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:01.449102+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Lyon",
+      "odds_at_alert": 66.0,
+      "stake_pct": 5.0,
+      "confidence": 20,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:01.765365+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Lyon",
+      "odds_at_alert": 130.0,
+      "stake_pct": 5.0,
+      "confidence": 137,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:02.157911+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 10.0,
+      "stake_pct": 5.0,
+      "confidence": 45,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:02.649801+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Lyon",
+      "odds_at_alert": 130.0,
+      "stake_pct": 5.0,
+      "confidence": 137,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:03.023037+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 10.0,
+      "stake_pct": 5.0,
+      "confidence": 45,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:03.451458+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Lyon",
+      "odds_at_alert": 100.0,
+      "stake_pct": 5.0,
+      "confidence": 82,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:03.776894+00:00"
+    },
+    {
+      "state_key": "ca8aa566e27e1d05b47e8151b2066f9a:h2h",
+      "event_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "sport_key": "soccer",
+      "competition": "Ligue 1 - France",
+      "home_team": "Lyon",
+      "away_team": "AS Monaco",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 9.0,
+      "stake_pct": 5.0,
+      "confidence": 31,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:04.487682+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 13.0,
+      "stake_pct": 2.0,
+      "confidence": 9,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:04.831396+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 17.0,
+      "stake_pct": 5.0,
+      "confidence": 43,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:05.231531+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 14.0,
+      "stake_pct": 5.0,
+      "confidence": 17,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:05.531905+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 16.5,
+      "stake_pct": 5.0,
+      "confidence": 38,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:06.003205+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.2,
+      "stake_pct": 2.0,
+      "confidence": 7,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:06.364513+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 16.0,
+      "stake_pct": 5.0,
+      "confidence": 34,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:06.735810+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 14.0,
+      "stake_pct": 5.0,
+      "confidence": 17,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:07.064013+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 20.0,
+      "stake_pct": 5.0,
+      "confidence": 68,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:07.392101+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 14.0,
+      "stake_pct": 5.0,
+      "confidence": 17,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:07.706687+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 15.0,
+      "stake_pct": 5.0,
+      "confidence": 26,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:09.154278+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 15.0,
+      "stake_pct": 5.0,
+      "confidence": 26,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:09.478432+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 15.0,
+      "stake_pct": 5.0,
+      "confidence": 26,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:09.820361+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 15.5,
+      "stake_pct": 5.0,
+      "confidence": 30,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:10.715320+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Real Sociedad",
+      "odds_at_alert": 21.0,
+      "stake_pct": 5.0,
+      "confidence": 76,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:11.020253+00:00"
+    },
+    {
+      "state_key": "f892ea6d5eca105c36ca9468b12857f2:h2h",
+      "event_id": "f892ea6d5eca105c36ca9468b12857f2",
+      "sport_key": "soccer",
+      "competition": "La Liga - Spain",
+      "home_team": "Real Sociedad",
+      "away_team": "Sevilla",
+      "commence_time": "2026-11-29T20:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.3,
+      "stake_pct": 2.0,
+      "confidence": 10,
+      "alert_type": "value",
+      "alerted_at": "2026-11-29T21:41:11.337126+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h|Betfair|Cardiff City",
-    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h|Coolbet|Cardiff City",
-    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h|Matchbook|Cardiff City",
-    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h|Unibet (NL)|Cardiff City",
-    "bcf1bfc44adf70bf134bd132c4a5ba87:h2h|Unibet (SE)|Cardiff City",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|888sport|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|888sport|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Betclic (FR)|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Betfair|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Betfair|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Betsson|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Betsson|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Coolbet|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Coolbet|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|LeoVegas (SE)|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|LeoVegas (SE)|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Marathon Bet|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Marathon Bet|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Matchbook|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Matchbook|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|MyBookie.ag|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Nordic Bet|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Nordic Bet|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|PMU (FR)|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|PMU (FR)|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Tipico|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Tipico|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Unibet (FR)|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Unibet (NL)|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Unibet (NL)|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Unibet (SE)|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Unibet (SE)|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Winamax (DE)|Draw",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Winamax (DE)|Fiorentina",
-    "d3d47b94324eb7cde85bd93993437d1c:h2h|Winamax (FR)|Fiorentina",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|888sport|ADO Den Haag",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|888sport|Draw",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Betclic (FR)|ADO Den Haag",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Betclic (FR)|Draw",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Betfair|ADO Den Haag",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Betfair|Draw",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Betsson|ADO Den Haag",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Betsson|Draw",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Coolbet|ADO Den Haag",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Coolbet|Draw",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|LeoVegas (SE)|ADO Den Haag",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|LeoVegas (SE)|Draw",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Nordic Bet|ADO Den Haag",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Nordic Bet|Draw",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Tipico|ADO Den Haag",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Tipico|Draw",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Unibet (FR)|ADO Den Haag",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Unibet (FR)|Draw",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Winamax (DE)|ADO Den Haag",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Winamax (DE)|Draw",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Winamax (FR)|ADO Den Haag",
-    "d77c244bd9dd91534c40b863e44cf905:h2h|Winamax (FR)|Draw",
-    "f45e9062c2f755b977c98d496c22697b:h2h|Matchbook|Everton"
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|888sport|Lyon",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Betclic (FR)|Draw",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Betfair|AS Monaco",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Betsson|Draw",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Betsson|Lyon",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Coolbet|Draw",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Coolbet|Lyon",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|LeoVegas (SE)|Draw",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|LeoVegas (SE)|Lyon",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Nordic Bet|Draw",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Nordic Bet|Lyon",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|PMU (FR)|Draw",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|PMU (FR)|Lyon",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Tipico|Draw",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Tipico|Lyon",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Unibet (FR)|AS Monaco",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Unibet (NL)|AS Monaco",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Unibet (SE)|Draw",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Unibet (SE)|Lyon",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Winamax (DE)|Draw",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Winamax (DE)|Lyon",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Winamax (FR)|Draw",
+    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Winamax (FR)|Lyon",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Betfair|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Betsson|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Coolbet|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|LeoVegas (SE)|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Marathon Bet|Draw",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Marathon Bet|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Matchbook|Draw",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Matchbook|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Nordic Bet|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|PMU (FR)|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Unibet (FR)|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Unibet (NL)|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Unibet (SE)|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Winamax (DE)|Real Sociedad",
+    "f892ea6d5eca105c36ca9468b12857f2:h2h|Winamax (FR)|Real Sociedad"
   ]
 }
