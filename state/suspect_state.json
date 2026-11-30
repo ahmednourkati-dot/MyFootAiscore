@@ -1,251 +1,326 @@
 {
   "snapshots": {
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h": {
-      "Pinnacle": {
-        "AS Monaco": 1.14,
-        "Lyon": 52.28,
-        "Draw": 6.57
-      },
-      "Winamax (FR)": {
-        "AS Monaco": 1.02,
-        "Lyon": 170.0,
-        "Draw": 11.0
-      },
-      "Unibet (FR)": {
-        "AS Monaco": 10.5,
-        "Lyon": 8.0,
-        "Draw": 1.05
-      },
-      "Tipico": {
-        "AS Monaco": 1.04,
-        "Lyon": 500.0,
-        "Draw": 8.5
-      },
-      "Winamax (DE)": {
-        "AS Monaco": 1.04,
-        "Lyon": 300.0,
-        "Draw": 12.5
-      },
-      "Betfair": {
-        "AS Monaco": 12.5,
-        "Lyon": 23.0,
-        "Draw": 1.13
+    "a12dfb65a14c07d6d92c68a4843e358d:h2h": {
+      "Unibet (NL)": {
+        "Cruz Azul": 1.76,
+        "León": 4.4,
+        "Draw": 3.5
       },
       "Unibet (SE)": {
-        "AS Monaco": 1.05,
-        "Lyon": 141.0,
-        "Draw": 11.5
-      },
-      "LeoVegas (SE)": {
-        "AS Monaco": 1.06,
-        "Lyon": 61.0,
-        "Draw": 8.0
-      },
-      "Unibet (NL)": {
-        "AS Monaco": 19.0,
-        "Lyon": 16.0,
-        "Draw": 1.05
-      },
-      "PMU (FR)": {
-        "AS Monaco": 1.03,
-        "Lyon": 61.0,
-        "Draw": 7.5
-      },
-      "Betclic (FR)": {
-        "AS Monaco": 1.03,
-        "Lyon": 50.0,
-        "Draw": 8.0
-      },
-      "888sport": {
-        "AS Monaco": 1.1,
-        "Lyon": 66.0,
-        "Draw": 7.0
-      },
-      "Betsson": {
-        "AS Monaco": 1.04,
-        "Lyon": 130.0,
-        "Draw": 10.0
-      },
-      "Nordic Bet": {
-        "AS Monaco": 1.04,
-        "Lyon": 130.0,
-        "Draw": 10.0
-      },
-      "Coolbet": {
-        "AS Monaco": 1.08,
-        "Lyon": 100.0,
-        "Draw": 9.0
-      }
-    },
-    "3876ad367184af2f8fc04a544fc894aa:h2h": {
-      "Betclic (FR)": {
-        "Como": 1.0,
-        "Juventus": 100.0,
-        "Draw": 40.0
-      },
-      "Betsson": {
-        "Como": 1.0,
-        "Juventus": 34.0,
-        "Draw": 29.0
-      },
-      "Nordic Bet": {
-        "Como": 1.0,
-        "Juventus": 34.0,
-        "Draw": 29.0
-      }
-    },
-    "f892ea6d5eca105c36ca9468b12857f2:h2h": {
-      "Pinnacle": {
-        "Real Sociedad": 11.34,
-        "Sevilla": 1.44,
-        "Draw": 3.72
-      },
-      "Unibet (FR)": {
-        "Real Sociedad": 13.0,
-        "Sevilla": 1.25,
-        "Draw": 3.25
-      },
-      "Winamax (DE)": {
-        "Real Sociedad": 17.0,
-        "Sevilla": 1.35,
-        "Draw": 3.7
-      },
-      "Tipico": {
-        "Real Sociedad": 12.0,
-        "Sevilla": 1.35,
-        "Draw": 3.8
-      },
-      "Winamax (FR)": {
-        "Real Sociedad": 14.0,
-        "Sevilla": 1.29,
-        "Draw": 3.1
-      },
-      "Marathon Bet": {
-        "Real Sociedad": 16.5,
-        "Sevilla": 1.32,
-        "Draw": 4.2
-      },
-      "Betsson": {
-        "Real Sociedad": 16.0,
-        "Sevilla": 1.34,
-        "Draw": 3.65
-      },
-      "Nordic Bet": {
-        "Real Sociedad": 14.0,
-        "Sevilla": 1.38,
-        "Draw": 3.4
-      },
-      "Coolbet": {
-        "Real Sociedad": 20.0,
-        "Sevilla": 1.36,
-        "Draw": 3.8
-      },
-      "PMU (FR)": {
-        "Real Sociedad": 14.0,
-        "Sevilla": 1.29,
+        "Cruz Azul": 1.76,
+        "León": 4.4,
         "Draw": 3.5
       },
       "LeoVegas (SE)": {
-        "Real Sociedad": 15.0,
-        "Sevilla": 1.36,
-        "Draw": 3.7
+        "Cruz Azul": 1.66,
+        "León": 4.1,
+        "Draw": 3.3
       },
-      "Unibet (SE)": {
-        "Real Sociedad": 15.0,
-        "Sevilla": 1.36,
-        "Draw": 3.7
-      },
-      "Unibet (NL)": {
-        "Real Sociedad": 15.0,
-        "Sevilla": 1.36,
-        "Draw": 3.7
+      "PMU (FR)": {
+        "Cruz Azul": 1.57,
+        "León": 3.95,
+        "Draw": 3.1
       },
       "Betfair": {
-        "Real Sociedad": 15.5,
-        "Sevilla": 1.43,
-        "Draw": 4.1
-      },
-      "Matchbook": {
-        "Real Sociedad": 21.0,
-        "Sevilla": 1.37,
-        "Draw": 4.3
-      },
-      "Betclic (FR)": {
-        "Real Sociedad": 12.5,
-        "Sevilla": 1.3,
-        "Draw": 3.15
-      }
-    },
-    "d12e5cab1c311e27cef5a36e8a545f3b:h2h": {
-      "Unibet (SE)": {
-        "Almería": 1.1,
-        "Sporting Gijón": 46.0,
-        "Draw": 6.75
-      },
-      "LeoVegas (SE)": {
-        "Almería": 1.05,
-        "Sporting Gijón": 41.0,
-        "Draw": 6.75
-      },
-      "Unibet (NL)": {
-        "Almería": 1.06,
-        "Sporting Gijón": 36.0,
-        "Draw": 6.75
+        "Cruz Azul": 1.77,
+        "León": 5.3,
+        "Draw": 4.0
       },
       "Betsson": {
-        "Almería": 1.08,
-        "Sporting Gijón": 43.0,
-        "Draw": 6.8
-      },
-      "Unibet (FR)": {
-        "Almería": 1.07,
-        "Sporting Gijón": 40.0,
-        "Draw": 4.05
+        "Cruz Azul": 1.62,
+        "León": 4.85,
+        "Draw": 3.5
       },
       "Nordic Bet": {
-        "Almería": 1.08,
-        "Sporting Gijón": 43.0,
-        "Draw": 6.8
-      },
-      "Betclic (FR)": {
-        "Almería": 1.09,
-        "Sporting Gijón": 26.0,
-        "Draw": 5.5
-      },
-      "Winamax (DE)": {
-        "Almería": 1.08,
-        "Sporting Gijón": 50.0,
-        "Draw": 6.75
-      },
-      "Winamax (FR)": {
-        "Almería": 1.06,
-        "Sporting Gijón": 50.0,
-        "Draw": 6.25
-      },
-      "Tipico": {
-        "Almería": 1.08,
-        "Sporting Gijón": 60.0,
-        "Draw": 6.0
-      },
-      "Marathon Bet": {
-        "Almería": 1.08,
-        "Sporting Gijón": 34.0,
-        "Draw": 6.7
+        "Cruz Azul": 1.62,
+        "León": 4.85,
+        "Draw": 3.5
       },
       "Coolbet": {
-        "Almería": 1.11,
-        "Sporting Gijón": 50.0,
-        "Draw": 6.5
-      },
-      "Betfair": {
-        "Almería": 1.16,
-        "Sporting Gijón": 85.0,
-        "Draw": 7.4
+        "Cruz Azul": 1.67,
+        "León": 5.5,
+        "Draw": 3.8
       },
       "Matchbook": {
-        "Almería": 1.15,
-        "Sporting Gijón": 110.0,
-        "Draw": 7.4
+        "Cruz Azul": 1.76,
+        "León": 5.3,
+        "Draw": 4.0
+      },
+      "888sport": {
+        "Cruz Azul": 1.57,
+        "León": 4.4,
+        "Draw": 3.4
+      },
+      "Marathon Bet": {
+        "Cruz Azul": 1.63,
+        "León": 4.75,
+        "Draw": 3.58
+      },
+      "Betclic (FR)": {
+        "Cruz Azul": 1.58,
+        "León": 4.25,
+        "Draw": 3.2
+      },
+      "Pinnacle": {
+        "Cruz Azul": 1.68,
+        "León": 5.17,
+        "Draw": 3.71
+      }
+    },
+    "61e4741f21230122441a7a07f53f4341:h2h": {
+      "Tipico": {
+        "Goztepe": 3.6,
+        "Trabzonspor": 1.87,
+        "Draw": 3.9
+      },
+      "Betsson": {
+        "Goztepe": 3.55,
+        "Trabzonspor": 1.92,
+        "Draw": 3.7
+      },
+      "Unibet (FR)": {
+        "Goztepe": 2.95,
+        "Trabzonspor": 1.79,
+        "Draw": 3.2
+      },
+      "Betclic (FR)": {
+        "Goztepe": 3.25,
+        "Trabzonspor": 1.84,
+        "Draw": 3.58
+      },
+      "1xBet": {
+        "Goztepe": 3.61,
+        "Trabzonspor": 2.0,
+        "Draw": 3.92
+      },
+      "Winamax (FR)": {
+        "Goztepe": 3.2,
+        "Trabzonspor": 1.88,
+        "Draw": 3.65
+      },
+      "Nordic Bet": {
+        "Goztepe": 3.52,
+        "Trabzonspor": 1.91,
+        "Draw": 3.68
+      },
+      "Marathon Bet": {
+        "Goztepe": 3.46,
+        "Trabzonspor": 1.92,
+        "Draw": 3.76
+      },
+      "Coolbet": {
+        "Goztepe": 3.5,
+        "Trabzonspor": 1.95,
+        "Draw": 3.85
+      },
+      "Winamax (DE)": {
+        "Goztepe": 3.25,
+        "Trabzonspor": 1.92,
+        "Draw": 3.75
+      },
+      "Codere (IT)": {
+        "Goztepe": 3.45,
+        "Trabzonspor": 1.99,
+        "Draw": 3.65
+      },
+      "Pinnacle": {
+        "Goztepe": 3.56,
+        "Trabzonspor": 1.97,
+        "Draw": 3.99
+      },
+      "888sport": {
+        "Goztepe": 3.4,
+        "Trabzonspor": 1.91,
+        "Draw": 3.6
+      },
+      "Betfair": {
+        "Goztepe": 3.75,
+        "Trabzonspor": 2.0,
+        "Draw": 4.1
+      },
+      "Unibet (SE)": {
+        "Goztepe": 3.4,
+        "Trabzonspor": 2.0,
+        "Draw": 3.75
+      },
+      "LeoVegas (SE)": {
+        "Goztepe": 3.25,
+        "Trabzonspor": 1.93,
+        "Draw": 3.6
+      },
+      "PMU (FR)": {
+        "Goztepe": 3.2,
+        "Trabzonspor": 1.88,
+        "Draw": 3.5
+      },
+      "Unibet (NL)": {
+        "Goztepe": 3.4,
+        "Trabzonspor": 2.0,
+        "Draw": 3.75
+      },
+      "GTbets": {
+        "Goztepe": 3.5,
+        "Trabzonspor": 2.0,
+        "Draw": 3.72
+      },
+      "BetOnline.ag": {
+        "Goztepe": 3.5,
+        "Trabzonspor": 1.96,
+        "Draw": 3.94
+      },
+      "Matchbook": {
+        "Goztepe": 3.6,
+        "Trabzonspor": 1.98,
+        "Draw": 4.0
+      }
+    },
+    "e4a431660bc8a2efc28ed9e0d6295a81:h2h": {
+      "Pinnacle": {
+        "FC Fakel Voronezh": 6.39,
+        "Spartak Moscow": 1.55,
+        "Draw": 4.22
+      },
+      "Marathon Bet": {
+        "FC Fakel Voronezh": 6.3,
+        "Spartak Moscow": 1.55,
+        "Draw": 4.2
+      },
+      "1xBet": {
+        "FC Fakel Voronezh": 6.46,
+        "Spartak Moscow": 1.59,
+        "Draw": 4.31
+      },
+      "BetOnline.ag": {
+        "FC Fakel Voronezh": 6.0,
+        "Spartak Moscow": 1.52,
+        "Draw": 4.1
+      }
+    },
+    "f1d2a6064d1452074570bbc656d36a20:h2h": {
+      "Pinnacle": {
+        "Atalanta BC": 1.84,
+        "Lecce": 4.24,
+        "Draw": 3.94
+      },
+      "Tipico": {
+        "Atalanta BC": 1.75,
+        "Lecce": 4.3,
+        "Draw": 3.9
+      },
+      "Winamax (FR)": {
+        "Atalanta BC": 1.72,
+        "Lecce": 3.75,
+        "Draw": 3.7
+      },
+      "Winamax (DE)": {
+        "Atalanta BC": 1.76,
+        "Lecce": 3.9,
+        "Draw": 3.85
+      },
+      "Unibet (FR)": {
+        "Atalanta BC": 1.7,
+        "Lecce": 3.8,
+        "Draw": 3.6
+      },
+      "Marathon Bet": {
+        "Atalanta BC": 1.83,
+        "Lecce": 4.0,
+        "Draw": 4.0
+      },
+      "Betclic (FR)": {
+        "Atalanta BC": 1.74,
+        "Lecce": 4.05,
+        "Draw": 3.73
+      },
+      "1xBet": {
+        "Atalanta BC": 1.89,
+        "Lecce": 4.12,
+        "Draw": 4.12
+      },
+      "PMU (FR)": {
+        "Atalanta BC": 1.71,
+        "Lecce": 3.75,
+        "Draw": 3.6
+      },
+      "Unibet (NL)": {
+        "Atalanta BC": 1.81,
+        "Lecce": 4.1,
+        "Draw": 3.95
+      },
+      "LeoVegas (SE)": {
+        "Atalanta BC": 1.76,
+        "Lecce": 3.95,
+        "Draw": 3.75
+      },
+      "Unibet (SE)": {
+        "Atalanta BC": 1.83,
+        "Lecce": 4.2,
+        "Draw": 4.0
+      },
+      "Betsson": {
+        "Atalanta BC": 1.8,
+        "Lecce": 4.15,
+        "Draw": 3.9
+      },
+      "Nordic Bet": {
+        "Atalanta BC": 1.8,
+        "Lecce": 4.1,
+        "Draw": 3.85
+      },
+      "888sport": {
+        "Atalanta BC": 1.8,
+        "Lecce": 3.8,
+        "Draw": 3.75
+      },
+      "William Hill": {
+        "Atalanta BC": 1.8,
+        "Lecce": 3.8,
+        "Draw": 3.75
+      },
+      "Betfair": {
+        "Atalanta BC": 1.89,
+        "Lecce": 4.5,
+        "Draw": 3.95
+      },
+      "MyBookie.ag": {
+        "Atalanta BC": 1.81,
+        "Lecce": 4.1,
+        "Draw": 3.8
+      },
+      "Codere (IT)": {
+        "Atalanta BC": 1.81,
+        "Lecce": 4.2,
+        "Draw": 3.7
+      },
+      "Everygame": {
+        "Atalanta BC": 1.8,
+        "Lecce": 4.1,
+        "Draw": 3.75
+      },
+      "Coolbet": {
+        "Atalanta BC": 1.87,
+        "Lecce": 4.12,
+        "Draw": 3.95
+      },
+      "BetAnything": {
+        "Atalanta BC": 1.83,
+        "Lecce": 4.22,
+        "Draw": 3.95
+      },
+      "Matchbook": {
+        "Atalanta BC": 1.89,
+        "Lecce": 4.5,
+        "Draw": 3.95
+      },
+      "GTbets": {
+        "Atalanta BC": 1.83,
+        "Lecce": 3.93,
+        "Draw": 3.79
+      },
+      "BetOnline.ag": {
+        "Atalanta BC": 1.83,
+        "Lecce": 4.22,
+        "Draw": 3.95
       }
     }
   },
@@ -2989,44 +3064,5 @@
     }
   ],
   "results_history": [],
-  "value_alerted": [
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|888sport|Lyon",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Betclic (FR)|Draw",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Betfair|AS Monaco",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Betsson|Draw",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Betsson|Lyon",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Coolbet|Draw",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Coolbet|Lyon",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|LeoVegas (SE)|Draw",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|LeoVegas (SE)|Lyon",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Nordic Bet|Draw",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Nordic Bet|Lyon",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|PMU (FR)|Draw",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|PMU (FR)|Lyon",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Tipico|Draw",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Tipico|Lyon",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Unibet (FR)|AS Monaco",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Unibet (NL)|AS Monaco",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Unibet (SE)|Draw",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Unibet (SE)|Lyon",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Winamax (DE)|Draw",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Winamax (DE)|Lyon",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Winamax (FR)|Draw",
-    "ca8aa566e27e1d05b47e8151b2066f9a:h2h|Winamax (FR)|Lyon",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Betfair|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Betsson|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Coolbet|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|LeoVegas (SE)|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Marathon Bet|Draw",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Marathon Bet|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Matchbook|Draw",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Matchbook|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Nordic Bet|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|PMU (FR)|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Unibet (FR)|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Unibet (NL)|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Unibet (SE)|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Winamax (DE)|Real Sociedad",
-    "f892ea6d5eca105c36ca9468b12857f2:h2h|Winamax (FR)|Real Sociedad"
-  ]
+  "value_alerted": []
 }
