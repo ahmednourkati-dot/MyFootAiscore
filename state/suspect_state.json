@@ -252,22 +252,6 @@
   "alerted": [],
   "pending_results": [
     {
-      "state_key": "50b80f3ebd38bf63663b11ae0afc575b:h2h",
-      "event_id": "50b80f3ebd38bf63663b11ae0afc575b",
-      "sport_key": "soccer",
-      "competition": "UEFA Champions League",
-      "home_team": "Bodø/Glimt",
-      "away_team": "LASK",
-      "commence_time": "2026-11-24T17:45:00Z",
-      "market_label": "Cotes 1X2",
-      "selection": "LASK",
-      "odds_at_alert": 8.24,
-      "stake_pct": 3.0,
-      "confidence": 12,
-      "alert_type": "value",
-      "alerted_at": "2026-11-24T14:45:31.520988+00:00"
-    },
-    {
       "state_key": "454c104860f5430572b1d2ce372694c6:h2h",
       "event_id": "454c104860f5430572b1d2ce372694c6",
       "sport_key": "soccer",
