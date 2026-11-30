@@ -1,162 +1,95 @@
 {
   "snapshots": {
-    "a12dfb65a14c07d6d92c68a4843e358d:h2h": {
-      "Unibet (NL)": {
-        "Cruz Azul": 1.76,
-        "León": 4.4,
-        "Draw": 3.5
-      },
-      "Unibet (SE)": {
-        "Cruz Azul": 1.76,
-        "León": 4.4,
-        "Draw": 3.5
-      },
-      "LeoVegas (SE)": {
-        "Cruz Azul": 1.66,
-        "León": 4.1,
-        "Draw": 3.3
-      },
-      "PMU (FR)": {
-        "Cruz Azul": 1.57,
-        "León": 3.95,
-        "Draw": 3.1
-      },
-      "Betfair": {
-        "Cruz Azul": 1.77,
-        "León": 5.3,
-        "Draw": 4.0
-      },
-      "Betsson": {
-        "Cruz Azul": 1.62,
-        "León": 4.85,
-        "Draw": 3.5
-      },
-      "Nordic Bet": {
-        "Cruz Azul": 1.62,
-        "León": 4.85,
-        "Draw": 3.5
-      },
-      "Coolbet": {
-        "Cruz Azul": 1.67,
-        "León": 5.5,
-        "Draw": 3.8
-      },
-      "Matchbook": {
-        "Cruz Azul": 1.76,
-        "León": 5.3,
-        "Draw": 4.0
-      },
-      "888sport": {
-        "Cruz Azul": 1.57,
-        "León": 4.4,
-        "Draw": 3.4
-      },
-      "Marathon Bet": {
-        "Cruz Azul": 1.63,
-        "León": 4.75,
-        "Draw": 3.58
-      },
-      "Betclic (FR)": {
-        "Cruz Azul": 1.58,
-        "León": 4.25,
-        "Draw": 3.2
-      },
-      "Pinnacle": {
-        "Cruz Azul": 1.68,
-        "León": 5.17,
-        "Draw": 3.71
-      }
-    },
     "61e4741f21230122441a7a07f53f4341:h2h": {
       "Tipico": {
-        "Goztepe": 3.6,
-        "Trabzonspor": 1.87,
-        "Draw": 3.9
-      },
-      "Betsson": {
-        "Goztepe": 3.55,
-        "Trabzonspor": 1.92,
+        "Goztepe": 3.3,
+        "Trabzonspor": 2.0,
         "Draw": 3.7
       },
+      "Betsson": {
+        "Goztepe": 3.3,
+        "Trabzonspor": 2.02,
+        "Draw": 3.6
+      },
       "Unibet (FR)": {
-        "Goztepe": 2.95,
-        "Trabzonspor": 1.79,
-        "Draw": 3.2
+        "Goztepe": 3.15,
+        "Trabzonspor": 1.78,
+        "Draw": 3.55
       },
       "Betclic (FR)": {
-        "Goztepe": 3.25,
-        "Trabzonspor": 1.84,
-        "Draw": 3.58
+        "Goztepe": 3.17,
+        "Trabzonspor": 1.91,
+        "Draw": 3.55
       },
       "1xBet": {
-        "Goztepe": 3.61,
-        "Trabzonspor": 2.0,
-        "Draw": 3.92
+        "Goztepe": 3.46,
+        "Trabzonspor": 2.06,
+        "Draw": 3.88
       },
       "Winamax (FR)": {
-        "Goztepe": 3.2,
+        "Goztepe": 3.15,
         "Trabzonspor": 1.88,
-        "Draw": 3.65
+        "Draw": 3.7
       },
       "Nordic Bet": {
-        "Goztepe": 3.52,
-        "Trabzonspor": 1.91,
-        "Draw": 3.68
+        "Goztepe": 3.29,
+        "Trabzonspor": 2.0,
+        "Draw": 3.6
       },
       "Marathon Bet": {
-        "Goztepe": 3.46,
-        "Trabzonspor": 1.92,
-        "Draw": 3.76
+        "Goztepe": 3.32,
+        "Trabzonspor": 1.98,
+        "Draw": 3.72
       },
       "Coolbet": {
-        "Goztepe": 3.5,
-        "Trabzonspor": 1.95,
+        "Goztepe": 3.3,
+        "Trabzonspor": 2.0,
         "Draw": 3.85
       },
       "Winamax (DE)": {
         "Goztepe": 3.25,
         "Trabzonspor": 1.92,
-        "Draw": 3.75
+        "Draw": 3.8
       },
       "Codere (IT)": {
-        "Goztepe": 3.45,
-        "Trabzonspor": 1.99,
-        "Draw": 3.65
+        "Goztepe": 3.35,
+        "Trabzonspor": 2.03,
+        "Draw": 3.6
       },
       "Pinnacle": {
-        "Goztepe": 3.56,
-        "Trabzonspor": 1.97,
-        "Draw": 3.99
+        "Goztepe": 3.33,
+        "Trabzonspor": 2.13,
+        "Draw": 3.84
       },
       "888sport": {
-        "Goztepe": 3.4,
-        "Trabzonspor": 1.91,
+        "Goztepe": 3.2,
+        "Trabzonspor": 2.0,
         "Draw": 3.6
       },
       "Betfair": {
-        "Goztepe": 3.75,
-        "Trabzonspor": 2.0,
-        "Draw": 4.1
+        "Goztepe": 3.4,
+        "Trabzonspor": 2.2,
+        "Draw": 3.85
       },
       "Unibet (SE)": {
-        "Goztepe": 3.4,
-        "Trabzonspor": 2.0,
-        "Draw": 3.75
+        "Goztepe": 3.55,
+        "Trabzonspor": 1.93,
+        "Draw": 3.8
       },
       "LeoVegas (SE)": {
-        "Goztepe": 3.25,
-        "Trabzonspor": 1.93,
-        "Draw": 3.6
+        "Goztepe": 3.4,
+        "Trabzonspor": 1.87,
+        "Draw": 3.65
       },
       "PMU (FR)": {
-        "Goztepe": 3.2,
-        "Trabzonspor": 1.88,
-        "Draw": 3.5
+        "Goztepe": 3.35,
+        "Trabzonspor": 1.83,
+        "Draw": 3.55
       },
       "Unibet (NL)": {
-        "Goztepe": 3.4,
-        "Trabzonspor": 2.0,
-        "Draw": 3.75
+        "Goztepe": 3.55,
+        "Trabzonspor": 1.93,
+        "Draw": 3.8
       },
       "GTbets": {
         "Goztepe": 3.5,
@@ -164,21 +97,21 @@
         "Draw": 3.72
       },
       "BetOnline.ag": {
-        "Goztepe": 3.5,
-        "Trabzonspor": 1.96,
-        "Draw": 3.94
+        "Goztepe": 3.42,
+        "Trabzonspor": 1.99,
+        "Draw": 3.9
       },
       "Matchbook": {
-        "Goztepe": 3.6,
-        "Trabzonspor": 1.98,
-        "Draw": 4.0
+        "Goztepe": 3.45,
+        "Trabzonspor": 2.18,
+        "Draw": 3.9
       }
     },
     "e4a431660bc8a2efc28ed9e0d6295a81:h2h": {
       "Pinnacle": {
-        "FC Fakel Voronezh": 6.39,
-        "Spartak Moscow": 1.55,
-        "Draw": 4.22
+        "FC Fakel Voronezh": 6.61,
+        "Spartak Moscow": 1.54,
+        "Draw": 4.27
       },
       "Marathon Bet": {
         "FC Fakel Voronezh": 6.3,
@@ -191,126 +124,126 @@
         "Draw": 4.31
       },
       "BetOnline.ag": {
-        "FC Fakel Voronezh": 6.0,
-        "Spartak Moscow": 1.52,
-        "Draw": 4.1
+        "FC Fakel Voronezh": 6.2,
+        "Spartak Moscow": 1.51,
+        "Draw": 4.0
       }
     },
     "f1d2a6064d1452074570bbc656d36a20:h2h": {
       "Pinnacle": {
-        "Atalanta BC": 1.84,
-        "Lecce": 4.24,
-        "Draw": 3.94
+        "Atalanta BC": 1.85,
+        "Lecce": 4.25,
+        "Draw": 3.97
       },
       "Tipico": {
-        "Atalanta BC": 1.75,
-        "Lecce": 4.3,
+        "Atalanta BC": 1.77,
+        "Lecce": 4.2,
         "Draw": 3.9
       },
       "Winamax (FR)": {
         "Atalanta BC": 1.72,
         "Lecce": 3.75,
-        "Draw": 3.7
+        "Draw": 3.75
       },
       "Winamax (DE)": {
-        "Atalanta BC": 1.76,
+        "Atalanta BC": 1.74,
         "Lecce": 3.9,
-        "Draw": 3.85
+        "Draw": 3.9
       },
       "Unibet (FR)": {
-        "Atalanta BC": 1.7,
-        "Lecce": 3.8,
+        "Atalanta BC": 1.72,
+        "Lecce": 3.7,
         "Draw": 3.6
       },
       "Marathon Bet": {
         "Atalanta BC": 1.83,
-        "Lecce": 4.0,
-        "Draw": 4.0
+        "Lecce": 3.92,
+        "Draw": 4.1
       },
       "Betclic (FR)": {
-        "Atalanta BC": 1.74,
-        "Lecce": 4.05,
-        "Draw": 3.73
+        "Atalanta BC": 1.8,
+        "Lecce": 3.83,
+        "Draw": 3.83
       },
       "1xBet": {
-        "Atalanta BC": 1.89,
-        "Lecce": 4.12,
-        "Draw": 4.12
+        "Atalanta BC": 1.88,
+        "Lecce": 4.04,
+        "Draw": 4.22
       },
       "PMU (FR)": {
-        "Atalanta BC": 1.71,
-        "Lecce": 3.75,
-        "Draw": 3.6
+        "Atalanta BC": 1.73,
+        "Lecce": 3.65,
+        "Draw": 3.65
       },
       "Unibet (NL)": {
-        "Atalanta BC": 1.81,
-        "Lecce": 4.1,
-        "Draw": 3.95
-      },
-      "LeoVegas (SE)": {
-        "Atalanta BC": 1.76,
-        "Lecce": 3.95,
-        "Draw": 3.75
-      },
-      "Unibet (SE)": {
         "Atalanta BC": 1.83,
-        "Lecce": 4.2,
+        "Lecce": 3.95,
         "Draw": 4.0
       },
+      "LeoVegas (SE)": {
+        "Atalanta BC": 1.78,
+        "Lecce": 3.8,
+        "Draw": 3.8
+      },
+      "Unibet (SE)": {
+        "Atalanta BC": 1.87,
+        "Lecce": 4.1,
+        "Draw": 4.1
+      },
       "Betsson": {
-        "Atalanta BC": 1.8,
-        "Lecce": 4.15,
+        "Atalanta BC": 1.82,
+        "Lecce": 4.1,
         "Draw": 3.9
       },
       "Nordic Bet": {
         "Atalanta BC": 1.8,
-        "Lecce": 4.1,
+        "Lecce": 4.05,
         "Draw": 3.85
       },
       "888sport": {
-        "Atalanta BC": 1.8,
+        "Atalanta BC": 1.83,
         "Lecce": 3.8,
-        "Draw": 3.75
+        "Draw": 3.7
       },
       "William Hill": {
-        "Atalanta BC": 1.8,
+        "Atalanta BC": 1.83,
         "Lecce": 3.8,
-        "Draw": 3.75
+        "Draw": 3.7
       },
       "Betfair": {
         "Atalanta BC": 1.89,
-        "Lecce": 4.5,
-        "Draw": 3.95
+        "Lecce": 4.4,
+        "Draw": 4.0
       },
       "MyBookie.ag": {
-        "Atalanta BC": 1.81,
-        "Lecce": 4.1,
-        "Draw": 3.8
+        "Atalanta BC": 1.82,
+        "Lecce": 3.9,
+        "Draw": 3.9
       },
       "Codere (IT)": {
-        "Atalanta BC": 1.81,
-        "Lecce": 4.2,
-        "Draw": 3.7
+        "Atalanta BC": 1.83,
+        "Lecce": 3.95,
+        "Draw": 3.8
       },
       "Everygame": {
         "Atalanta BC": 1.8,
         "Lecce": 4.1,
-        "Draw": 3.75
+        "Draw": 3.85
       },
       "Coolbet": {
         "Atalanta BC": 1.87,
-        "Lecce": 4.12,
-        "Draw": 3.95
+        "Lecce": 4.2,
+        "Draw": 3.89
       },
       "BetAnything": {
-        "Atalanta BC": 1.83,
-        "Lecce": 4.22,
-        "Draw": 3.95
+        "Atalanta BC": 1.85,
+        "Lecce": 4.15,
+        "Draw": 3.92
       },
       "Matchbook": {
-        "Atalanta BC": 1.89,
-        "Lecce": 4.5,
-        "Draw": 3.95
+        "Atalanta BC": 1.88,
+        "Lecce": 4.4,
+        "Draw": 4.0
       },
       "GTbets": {
         "Atalanta BC": 1.83,
@@ -318,9 +251,116 @@
         "Draw": 3.79
       },
       "BetOnline.ag": {
-        "Atalanta BC": 1.83,
-        "Lecce": 4.22,
-        "Draw": 3.95
+        "Atalanta BC": 1.85,
+        "Lecce": 4.15,
+        "Draw": 3.92
+      }
+    },
+    "4106cffbfdc215fb99e5a2e60a1f9f80:h2h": {
+      "Winamax (DE)": {
+        "Besiktas JK": 2.05,
+        "Galatasaray": 2.95,
+        "Draw": 3.55
+      },
+      "Tipico": {
+        "Besiktas JK": 2.25,
+        "Galatasaray": 2.9,
+        "Draw": 3.7
+      },
+      "Betsson": {
+        "Besiktas JK": 2.18,
+        "Galatasaray": 3.1,
+        "Draw": 3.45
+      },
+      "Marathon Bet": {
+        "Besiktas JK": 2.12,
+        "Galatasaray": 3.14,
+        "Draw": 3.52
+      },
+      "Nordic Bet": {
+        "Besiktas JK": 2.17,
+        "Galatasaray": 3.06,
+        "Draw": 3.42
+      },
+      "Winamax (FR)": {
+        "Besiktas JK": 2.05,
+        "Galatasaray": 2.9,
+        "Draw": 3.5
+      },
+      "Coolbet": {
+        "Besiktas JK": 2.17,
+        "Galatasaray": 3.1,
+        "Draw": 3.6
+      },
+      "Unibet (FR)": {
+        "Besiktas JK": 2.0,
+        "Galatasaray": 2.7,
+        "Draw": 3.45
+      },
+      "Betclic (FR)": {
+        "Besiktas JK": 2.08,
+        "Galatasaray": 2.83,
+        "Draw": 3.5
+      },
+      "1xBet": {
+        "Besiktas JK": 2.21,
+        "Galatasaray": 3.27,
+        "Draw": 3.67
+      },
+      "888sport": {
+        "Besiktas JK": 2.15,
+        "Galatasaray": 3.0,
+        "Draw": 3.4
+      },
+      "Codere (IT)": {
+        "Besiktas JK": 2.21,
+        "Galatasaray": 3.0,
+        "Draw": 3.55
+      },
+      "Pinnacle": {
+        "Besiktas JK": 2.26,
+        "Galatasaray": 3.2,
+        "Draw": 3.63
+      },
+      "Betfair": {
+        "Besiktas JK": 2.26,
+        "Galatasaray": 3.3,
+        "Draw": 3.8
+      },
+      "Unibet (NL)": {
+        "Besiktas JK": 2.2,
+        "Galatasaray": 2.9,
+        "Draw": 3.4
+      },
+      "PMU (FR)": {
+        "Besiktas JK": 2.14,
+        "Galatasaray": 2.8,
+        "Draw": 3.3
+      },
+      "Unibet (SE)": {
+        "Besiktas JK": 2.2,
+        "Galatasaray": 2.9,
+        "Draw": 3.4
+      },
+      "LeoVegas (SE)": {
+        "Besiktas JK": 2.18,
+        "Galatasaray": 2.88,
+        "Draw": 3.35
+      },
+      "GTbets": {
+        "Besiktas JK": 2.07,
+        "Galatasaray": 3.05,
+        "Draw": 3.71
+      },
+      "BetOnline.ag": {
+        "Besiktas JK": 2.16,
+        "Galatasaray": 3.2,
+        "Draw": 3.65
+      },
+      "Matchbook": {
+        "Besiktas JK": 2.28,
+        "Galatasaray": 3.3,
+        "Draw": 3.8
       }
     }
   },
