@@ -307,22 +307,6 @@
   "alerted": [],
   "pending_results": [
     {
-      "state_key": "3f1a108d2920eabe5fe9bfc2531db019:h2h",
-      "event_id": "3f1a108d2920eabe5fe9bfc2531db019",
-      "sport_key": "soccer",
-      "competition": "Liga MX",
-      "home_team": "América",
-      "away_team": "Monterrey",
-      "commence_time": "2026-11-29T03:10:00Z",
-      "market_label": "Cotes 1X2",
-      "selection": "Monterrey",
-      "odds_at_alert": 4.48,
-      "stake_pct": 2.0,
-      "confidence": 8,
-      "alert_type": "value",
-      "alerted_at": "2026-11-29T02:59:39.605566+00:00"
-    },
-    {
       "state_key": "d77c244bd9dd91534c40b863e44cf905:h2h",
       "event_id": "d77c244bd9dd91534c40b863e44cf905",
       "sport_key": "soccer",
