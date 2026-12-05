@@ -1,256 +1,376 @@
 {
   "snapshots": {
-    "31960ea09a441400013b9d62ee3d7925:h2h": {
-      "Winamax (DE)": {
-        "Al-Ahli": 1.01,
-        "Al-Faisaly KSA FC": 110.0,
-        "Draw": 29.0
+    "c32e8794ff5142bb271408a42d6bc6a8:h2h": {
+      "BetOnline.ag": {
+        "JEF United Chiba": 5.2,
+        "Kashima Antlers": 1.65,
+        "Draw": 4.0
       },
-      "Winamax (FR)": {
-        "Al-Ahli": 1.01,
-        "Al-Faisaly KSA FC": 170.0,
-        "Draw": 32.0
+      "Nordic Bet": {
+        "JEF United Chiba": 4.9,
+        "Kashima Antlers": 1.62,
+        "Draw": 3.7
       },
       "Betclic (FR)": {
-        "Al-Ahli": 1.0,
-        "Al-Faisaly KSA FC": 55.0,
-        "Draw": 19.25
-      },
-      "888sport": {
-        "Al-Ahli": 1.0,
-        "Al-Faisaly KSA FC": 126.0,
-        "Draw": 36.0
-      },
-      "William Hill": {
-        "Al-Ahli": 1.0,
-        "Al-Faisaly KSA FC": 126.0,
-        "Draw": 29.0
-      },
-      "Betfair": {
-        "Al-Ahli": 1.01,
-        "Al-Faisaly KSA FC": 75.0,
-        "Draw": 60.0
-      }
-    },
-    "f9d1b91f3519eb95655e52d24916d9b6:h2h": {
-      "Pinnacle": {
-        "FC Dynamo Makhachkala": 1.63,
-        "Kryliya Sovetov": 6.12,
-        "Draw": 3.53
-      },
-      "Marathon Bet": {
-        "FC Dynamo Makhachkala": 1.54,
-        "Kryliya Sovetov": 6.25,
-        "Draw": 4.05
-      }
-    },
-    "1a0b104e0d1de4302de2ed3be2e8f9af:h2h": {
-      "Nordic Bet": {
-        "Galatasaray": 1.36,
-        "Çaykur Rizespor": 6.78,
-        "Draw": 5.0
-      },
-      "Betsson": {
-        "Galatasaray": 1.37,
-        "Çaykur Rizespor": 6.8,
-        "Draw": 5.05
-      },
-      "Unibet (NL)": {
-        "Galatasaray": 1.34,
-        "Çaykur Rizespor": 7.0,
-        "Draw": 5.1
-      },
-      "LeoVegas (SE)": {
-        "Galatasaray": 1.33,
-        "Çaykur Rizespor": 6.75,
-        "Draw": 5.0
-      },
-      "PMU (FR)": {
-        "Galatasaray": 1.3,
-        "Çaykur Rizespor": 6.75,
-        "Draw": 4.9
+        "JEF United Chiba": 5.25,
+        "Kashima Antlers": 1.5,
+        "Draw": 3.83
       },
       "Unibet (FR)": {
-        "Galatasaray": 1.28,
-        "Çaykur Rizespor": 6.0,
-        "Draw": 4.95
+        "JEF United Chiba": 4.6,
+        "Kashima Antlers": 1.5,
+        "Draw": 3.6
       },
-      "Unibet (SE)": {
-        "Galatasaray": 1.34,
-        "Çaykur Rizespor": 7.0,
-        "Draw": 5.1
-      },
-      "Betclic (FR)": {
-        "Galatasaray": 1.34,
-        "Çaykur Rizespor": 5.75,
-        "Draw": 4.7
-      },
-      "Codere (IT)": {
-        "Galatasaray": 1.4,
-        "Çaykur Rizespor": 6.4,
-        "Draw": 4.9
-      },
-      "Winamax (FR)": {
-        "Galatasaray": 1.3,
-        "Çaykur Rizespor": 6.25,
-        "Draw": 5.5
-      },
-      "Winamax (DE)": {
-        "Galatasaray": 1.35,
-        "Çaykur Rizespor": 6.0,
-        "Draw": 5.5
+      "Betsson": {
+        "JEF United Chiba": 4.9,
+        "Kashima Antlers": 1.62,
+        "Draw": 3.7
       },
       "Coolbet": {
-        "Galatasaray": 1.38,
-        "Çaykur Rizespor": 7.25,
-        "Draw": 5.25
+        "JEF United Chiba": 5.25,
+        "Kashima Antlers": 1.65,
+        "Draw": 4.0
       },
-      "Marathon Bet": {
-        "Galatasaray": 1.38,
-        "Çaykur Rizespor": 6.45,
-        "Draw": 5.1
+      "Winamax (FR)": {
+        "JEF United Chiba": 4.3,
+        "Kashima Antlers": 1.54,
+        "Draw": 3.6
       },
-      "1xBet": {
-        "Galatasaray": 1.41,
-        "Çaykur Rizespor": 7.47,
-        "Draw": 5.11
-      },
-      "GTbets": {
-        "Galatasaray": 1.43,
-        "Çaykur Rizespor": 6.63,
-        "Draw": 5.05
-      },
-      "Tipico": {
-        "Galatasaray": 1.35,
-        "Çaykur Rizespor": 7.2,
-        "Draw": 5.5
-      },
-      "888sport": {
-        "Galatasaray": 1.4,
-        "Çaykur Rizespor": 6.0,
-        "Draw": 4.8
-      },
-      "Betfair": {
-        "Galatasaray": 1.42,
-        "Çaykur Rizespor": 8.2,
-        "Draw": 5.6
+      "Winamax (DE)": {
+        "JEF United Chiba": 4.5,
+        "Kashima Antlers": 1.58,
+        "Draw": 3.8
       },
       "Pinnacle": {
-        "Galatasaray": 1.4,
-        "Çaykur Rizespor": 7.35,
-        "Draw": 5.4
+        "JEF United Chiba": 5.47,
+        "Kashima Antlers": 1.65,
+        "Draw": 4.06
       },
-      "BetOnline.ag": {
-        "Galatasaray": 1.4,
-        "Çaykur Rizespor": 6.75,
-        "Draw": 5.35
+      "1xBet": {
+        "JEF United Chiba": 5.18,
+        "Kashima Antlers": 1.64,
+        "Draw": 4.08
       },
-      "Matchbook": {
-        "Galatasaray": 1.41,
-        "Çaykur Rizespor": 8.4,
-        "Draw": 5.6
-      }
-    },
-    "9286d51ad2f00e1dbe06b7f69a94cd64:h2h": {
+      "Marathon Bet": {
+        "JEF United Chiba": 5.05,
+        "Kashima Antlers": 1.6,
+        "Draw": 3.98
+      },
+      "888sport": {
+        "JEF United Chiba": 4.8,
+        "Kashima Antlers": 1.61,
+        "Draw": 3.7
+      },
+      "Tipico": {
+        "JEF United Chiba": 5.3,
+        "Kashima Antlers": 1.55,
+        "Draw": 3.8
+      },
       "LeoVegas (SE)": {
-        "Korona Kielce": 2.55,
-        "Wieczysta Kraków": 2.3,
-        "Draw": 3.3
-      },
-      "Unibet (SE)": {
-        "Korona Kielce": 2.75,
-        "Wieczysta Kraków": 2.43,
-        "Draw": 3.5
+        "JEF United Chiba": 4.75,
+        "Kashima Antlers": 1.65,
+        "Draw": 3.8
       },
       "Unibet (NL)": {
-        "Korona Kielce": 2.75,
-        "Wieczysta Kraków": 2.43,
-        "Draw": 3.5
+        "JEF United Chiba": 4.75,
+        "Kashima Antlers": 1.64,
+        "Draw": 3.75
+      },
+      "Unibet (SE)": {
+        "JEF United Chiba": 4.75,
+        "Kashima Antlers": 1.64,
+        "Draw": 3.75
       },
       "PMU (FR)": {
-        "Korona Kielce": 2.55,
-        "Wieczysta Kraków": 2.3,
-        "Draw": 3.3
+        "JEF United Chiba": 4.5,
+        "Kashima Antlers": 1.56,
+        "Draw": 3.6
       },
-      "Betsson": {
-        "Korona Kielce": 2.65,
-        "Wieczysta Kraków": 2.35,
-        "Draw": 3.45
+      "Betfair": {
+        "JEF United Chiba": 5.6,
+        "Kashima Antlers": 1.68,
+        "Draw": 4.1
       },
-      "Nordic Bet": {
-        "Korona Kielce": 2.65,
-        "Wieczysta Kraków": 2.35,
-        "Draw": 3.45
+      "Matchbook": {
+        "JEF United Chiba": 5.5,
+        "Kashima Antlers": 1.68,
+        "Draw": 4.1
+      }
+    },
+    "b0838c9292016d503ca2331722f6205d:h2h": {
+      "Unibet (SE)": {
+        "Bucheon FC 1995": 3.75,
+        "Jeju United FC": 1.79,
+        "Draw": 3.4
       },
-      "Unibet (FR)": {
-        "Korona Kielce": 2.55,
-        "Wieczysta Kraków": 2.1,
+      "Unibet (NL)": {
+        "Bucheon FC 1995": 3.75,
+        "Jeju United FC": 1.79,
+        "Draw": 3.4
+      },
+      "PMU (FR)": {
+        "Bucheon FC 1995": 3.6,
+        "Jeju United FC": 1.72,
+        "Draw": 3.25
+      },
+      "LeoVegas (SE)": {
+        "Bucheon FC 1995": 3.7,
+        "Jeju United FC": 1.78,
         "Draw": 3.35
       },
-      "Winamax (FR)": {
-        "Korona Kielce": 2.45,
-        "Wieczysta Kraków": 2.2,
+      "Unibet (FR)": {
+        "Bucheon FC 1995": 3.85,
+        "Jeju United FC": 1.66,
+        "Draw": 3.35
+      },
+      "Nordic Bet": {
+        "Bucheon FC 1995": 4.0,
+        "Jeju United FC": 1.8,
         "Draw": 3.4
       },
-      "Winamax (DE)": {
-        "Korona Kielce": 2.6,
-        "Wieczysta Kraków": 2.3,
-        "Draw": 3.6
+      "Betsson": {
+        "Bucheon FC 1995": 4.0,
+        "Jeju United FC": 1.8,
+        "Draw": 3.4
+      },
+      "BetOnline.ag": {
+        "Bucheon FC 1995": 4.1,
+        "Jeju United FC": 1.85,
+        "Draw": 3.65
       },
       "Betclic (FR)": {
-        "Korona Kielce": 2.5,
-        "Wieczysta Kraków": 2.17,
-        "Draw": 3.32
+        "Bucheon FC 1995": 3.93,
+        "Jeju United FC": 1.75,
+        "Draw": 3.42
       },
-      "Coolbet": {
-        "Korona Kielce": 2.7,
-        "Wieczysta Kraków": 2.4,
-        "Draw": 3.75
+      "Pinnacle": {
+        "Bucheon FC 1995": 4.35,
+        "Jeju United FC": 1.85,
+        "Draw": 3.74
+      },
+      "Winamax (DE)": {
+        "Bucheon FC 1995": 3.9,
+        "Jeju United FC": 1.78,
+        "Draw": 3.6
+      },
+      "Winamax (FR)": {
+        "Bucheon FC 1995": 3.7,
+        "Jeju United FC": 1.72,
+        "Draw": 3.4
       },
       "1xBet": {
-        "Korona Kielce": 2.58,
-        "Wieczysta Kraków": 2.36,
+        "Bucheon FC 1995": 4.08,
+        "Jeju United FC": 1.82,
         "Draw": 3.64
       },
       "Marathon Bet": {
-        "Korona Kielce": 2.58,
-        "Wieczysta Kraków": 2.36,
+        "Bucheon FC 1995": 4.1,
+        "Jeju United FC": 1.8,
         "Draw": 3.64
       },
-      "BetOnline.ag": {
-        "Korona Kielce": 2.75,
-        "Wieczysta Kraków": 2.35,
-        "Draw": 3.55
-      },
-      "Tipico": {
-        "Korona Kielce": 2.65,
-        "Wieczysta Kraków": 2.2,
-        "Draw": 3.6
-      },
-      "Codere (IT)": {
-        "Korona Kielce": 2.65,
-        "Wieczysta Kraków": 2.34,
-        "Draw": 3.5
-      },
-      "888sport": {
-        "Korona Kielce": 2.62,
-        "Wieczysta Kraków": 2.38,
-        "Draw": 3.4
-      },
-      "Pinnacle": {
-        "Korona Kielce": 2.79,
-        "Wieczysta Kraków": 2.46,
-        "Draw": 3.7
-      },
       "Betfair": {
-        "Korona Kielce": 2.78,
-        "Wieczysta Kraków": 2.64,
+        "Bucheon FC 1995": 4.6,
+        "Jeju United FC": 1.91,
+        "Draw": 3.75
+      },
+      "Coolbet": {
+        "Bucheon FC 1995": 4.3,
+        "Jeju United FC": 1.8,
         "Draw": 3.75
       },
       "Matchbook": {
-        "Korona Kielce": 2.74,
-        "Wieczysta Kraków": 2.62,
+        "Bucheon FC 1995": 4.5,
+        "Jeju United FC": 1.88,
         "Draw": 3.7
+      }
+    },
+    "d10ad91d0d614791669843e53973b6d0:h2h": {
+      "Unibet (SE)": {
+        "FC Anyang": 1.81,
+        "Gwangju FC": 3.65,
+        "Draw": 3.4
+      },
+      "Unibet (NL)": {
+        "FC Anyang": 1.81,
+        "Gwangju FC": 3.65,
+        "Draw": 3.4
+      },
+      "PMU (FR)": {
+        "FC Anyang": 1.74,
+        "Gwangju FC": 3.5,
+        "Draw": 3.25
+      },
+      "LeoVegas (SE)": {
+        "FC Anyang": 1.8,
+        "Gwangju FC": 3.6,
+        "Draw": 3.4
+      },
+      "Unibet (FR)": {
+        "FC Anyang": 1.71,
+        "Gwangju FC": 3.55,
+        "Draw": 3.4
+      },
+      "Nordic Bet": {
+        "FC Anyang": 1.85,
+        "Gwangju FC": 3.65,
+        "Draw": 3.45
+      },
+      "Betsson": {
+        "FC Anyang": 1.85,
+        "Gwangju FC": 3.65,
+        "Draw": 3.45
+      },
+      "BetOnline.ag": {
+        "FC Anyang": 1.89,
+        "Gwangju FC": 3.95,
+        "Draw": 3.7
+      },
+      "Betclic (FR)": {
+        "FC Anyang": 1.8,
+        "Gwangju FC": 3.6,
+        "Draw": 3.48
+      },
+      "Pinnacle": {
+        "FC Anyang": 1.89,
+        "Gwangju FC": 4.08,
+        "Draw": 3.77
+      },
+      "Winamax (DE)": {
+        "FC Anyang": 1.82,
+        "Gwangju FC": 3.5,
+        "Draw": 3.55
+      },
+      "Winamax (FR)": {
+        "FC Anyang": 1.76,
+        "Gwangju FC": 3.35,
+        "Draw": 3.4
+      },
+      "1xBet": {
+        "FC Anyang": 1.85,
+        "Gwangju FC": 3.81,
+        "Draw": 3.75
+      },
+      "Marathon Bet": {
+        "FC Anyang": 1.83,
+        "Gwangju FC": 3.82,
+        "Draw": 3.75
+      },
+      "Betfair": {
+        "FC Anyang": 1.92,
+        "Gwangju FC": 4.1,
+        "Draw": 4.0
+      },
+      "Coolbet": {
+        "FC Anyang": 1.85,
+        "Gwangju FC": 3.85,
+        "Draw": 3.85
+      },
+      "Matchbook": {
+        "FC Anyang": 1.93,
+        "Gwangju FC": 4.1,
+        "Draw": 3.95
+      }
+    },
+    "a5fd47a7ec2e6c8376cc9c79763c7a89:h2h": {
+      "Pinnacle": {
+        "Kyoto Purple Sanga": 2.5,
+        "Tokyo Verdy": 3.09,
+        "Draw": 3.26
+      },
+      "Winamax (FR)": {
+        "Kyoto Purple Sanga": 2.25,
+        "Tokyo Verdy": 2.7,
+        "Draw": 3.05
+      },
+      "Nordic Bet": {
+        "Kyoto Purple Sanga": 2.38,
+        "Tokyo Verdy": 2.9,
+        "Draw": 3.1
+      },
+      "Winamax (DE)": {
+        "Kyoto Purple Sanga": 2.35,
+        "Tokyo Verdy": 2.8,
+        "Draw": 3.2
+      },
+      "BetOnline.ag": {
+        "Kyoto Purple Sanga": 2.48,
+        "Tokyo Verdy": 3.05,
+        "Draw": 3.2
+      },
+      "1xBet": {
+        "Kyoto Purple Sanga": 2.45,
+        "Tokyo Verdy": 3.0,
+        "Draw": 3.27
+      },
+      "Unibet (FR)": {
+        "Kyoto Purple Sanga": 2.15,
+        "Tokyo Verdy": 2.75,
+        "Draw": 3.0
+      },
+      "Betsson": {
+        "Kyoto Purple Sanga": 2.38,
+        "Tokyo Verdy": 2.9,
+        "Draw": 3.1
+      },
+      "Coolbet": {
+        "Kyoto Purple Sanga": 2.45,
+        "Tokyo Verdy": 3.0,
+        "Draw": 3.2
+      },
+      "Betclic (FR)": {
+        "Kyoto Purple Sanga": 2.28,
+        "Tokyo Verdy": 2.82,
+        "Draw": 3.05
+      },
+      "Marathon Bet": {
+        "Kyoto Purple Sanga": 2.39,
+        "Tokyo Verdy": 2.92,
+        "Draw": 3.18
+      },
+      "888sport": {
+        "Kyoto Purple Sanga": 2.38,
+        "Tokyo Verdy": 2.9,
+        "Draw": 3.0
+      },
+      "Tipico": {
+        "Kyoto Purple Sanga": 2.3,
+        "Tokyo Verdy": 2.95,
+        "Draw": 3.1
+      },
+      "LeoVegas (SE)": {
+        "Kyoto Purple Sanga": 2.55,
+        "Tokyo Verdy": 2.75,
+        "Draw": 3.1
+      },
+      "Unibet (NL)": {
+        "Kyoto Purple Sanga": 2.55,
+        "Tokyo Verdy": 2.75,
+        "Draw": 3.05
+      },
+      "PMU (FR)": {
+        "Kyoto Purple Sanga": 2.43,
+        "Tokyo Verdy": 2.6,
+        "Draw": 2.95
+      },
+      "Unibet (SE)": {
+        "Kyoto Purple Sanga": 2.55,
+        "Tokyo Verdy": 2.75,
+        "Draw": 3.05
+      },
+      "Betfair": {
+        "Kyoto Purple Sanga": 2.58,
+        "Tokyo Verdy": 3.1,
+        "Draw": 3.3
+      },
+      "BetAnything": {
+        "Kyoto Purple Sanga": 2.48,
+        "Tokyo Verdy": 3.05,
+        "Draw": 3.2
+      },
+      "Matchbook": {
+        "Kyoto Purple Sanga": 2.52,
+        "Tokyo Verdy": 3.1,
+        "Draw": 3.25
       }
     }
   },
@@ -2210,10 +2330,5 @@
     }
   ],
   "results_history": [],
-  "value_alerted": [
-    "1a0b104e0d1de4302de2ed3be2e8f9af:h2h|Betfair|Çaykur Rizespor",
-    "1a0b104e0d1de4302de2ed3be2e8f9af:h2h|Matchbook|Çaykur Rizespor",
-    "31960ea09a441400013b9d62ee3d7925:h2h|Betfair|Al-Faisaly KSA FC",
-    "f9d1b91f3519eb95655e52d24916d9b6:h2h|Marathon Bet|Draw"
-  ]
+  "value_alerted": []
 }
