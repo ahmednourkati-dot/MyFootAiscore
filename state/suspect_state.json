@@ -1,376 +1,371 @@
 {
   "snapshots": {
-    "c32e8794ff5142bb271408a42d6bc6a8:h2h": {
-      "BetOnline.ag": {
-        "JEF United Chiba": 5.2,
-        "Kashima Antlers": 1.65,
-        "Draw": 4.0
-      },
-      "Nordic Bet": {
-        "JEF United Chiba": 4.9,
-        "Kashima Antlers": 1.62,
-        "Draw": 3.7
-      },
-      "Betclic (FR)": {
-        "JEF United Chiba": 5.25,
-        "Kashima Antlers": 1.5,
-        "Draw": 3.83
-      },
-      "Unibet (FR)": {
-        "JEF United Chiba": 4.6,
-        "Kashima Antlers": 1.5,
-        "Draw": 3.6
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h": {
+      "Pinnacle": {
+        "Perth Glory": 40.53,
+        "Western Sydney Wanderers": 1.15,
+        "Draw": 6.49
       },
       "Betsson": {
-        "JEF United Chiba": 4.9,
-        "Kashima Antlers": 1.62,
-        "Draw": 3.7
-      },
-      "Coolbet": {
-        "JEF United Chiba": 5.25,
-        "Kashima Antlers": 1.65,
-        "Draw": 4.0
+        "Perth Glory": 80.0,
+        "Western Sydney Wanderers": 1.05,
+        "Draw": 9.0
       },
       "Winamax (FR)": {
-        "JEF United Chiba": 4.3,
-        "Kashima Antlers": 1.54,
-        "Draw": 3.6
+        "Perth Glory": 120.0,
+        "Western Sydney Wanderers": 1.01,
+        "Draw": 12.0
       },
       "Winamax (DE)": {
-        "JEF United Chiba": 4.5,
-        "Kashima Antlers": 1.58,
-        "Draw": 3.8
+        "Perth Glory": 120.0,
+        "Western Sydney Wanderers": 1.02,
+        "Draw": 12.5
       },
-      "Pinnacle": {
-        "JEF United Chiba": 5.47,
-        "Kashima Antlers": 1.65,
-        "Draw": 4.06
-      },
-      "1xBet": {
-        "JEF United Chiba": 5.18,
-        "Kashima Antlers": 1.64,
-        "Draw": 4.08
+      "Nordic Bet": {
+        "Perth Glory": 80.0,
+        "Western Sydney Wanderers": 1.04,
+        "Draw": 10.0
       },
       "Marathon Bet": {
-        "JEF United Chiba": 5.05,
-        "Kashima Antlers": 1.6,
-        "Draw": 3.98
+        "Perth Glory": 69.0,
+        "Western Sydney Wanderers": 1.01,
+        "Draw": 13.0
+      },
+      "Unibet (FR)": {
+        "Perth Glory": 100.0,
+        "Western Sydney Wanderers": 1.01,
+        "Draw": 5.3
       },
       "888sport": {
-        "JEF United Chiba": 4.8,
-        "Kashima Antlers": 1.61,
-        "Draw": 3.7
-      },
-      "Tipico": {
-        "JEF United Chiba": 5.3,
-        "Kashima Antlers": 1.55,
-        "Draw": 3.8
-      },
-      "LeoVegas (SE)": {
-        "JEF United Chiba": 4.75,
-        "Kashima Antlers": 1.65,
-        "Draw": 3.8
-      },
-      "Unibet (NL)": {
-        "JEF United Chiba": 4.75,
-        "Kashima Antlers": 1.64,
-        "Draw": 3.75
-      },
-      "Unibet (SE)": {
-        "JEF United Chiba": 4.75,
-        "Kashima Antlers": 1.64,
-        "Draw": 3.75
-      },
-      "PMU (FR)": {
-        "JEF United Chiba": 4.5,
-        "Kashima Antlers": 1.56,
-        "Draw": 3.6
-      },
-      "Betfair": {
-        "JEF United Chiba": 5.6,
-        "Kashima Antlers": 1.68,
-        "Draw": 4.1
-      },
-      "Matchbook": {
-        "JEF United Chiba": 5.5,
-        "Kashima Antlers": 1.68,
-        "Draw": 4.1
-      }
-    },
-    "b0838c9292016d503ca2331722f6205d:h2h": {
-      "Unibet (SE)": {
-        "Bucheon FC 1995": 3.75,
-        "Jeju United FC": 1.79,
-        "Draw": 3.4
-      },
-      "Unibet (NL)": {
-        "Bucheon FC 1995": 3.75,
-        "Jeju United FC": 1.79,
-        "Draw": 3.4
-      },
-      "PMU (FR)": {
-        "Bucheon FC 1995": 3.6,
-        "Jeju United FC": 1.72,
-        "Draw": 3.25
-      },
-      "LeoVegas (SE)": {
-        "Bucheon FC 1995": 3.7,
-        "Jeju United FC": 1.78,
-        "Draw": 3.35
-      },
-      "Unibet (FR)": {
-        "Bucheon FC 1995": 3.85,
-        "Jeju United FC": 1.66,
-        "Draw": 3.35
-      },
-      "Nordic Bet": {
-        "Bucheon FC 1995": 4.0,
-        "Jeju United FC": 1.8,
-        "Draw": 3.4
-      },
-      "Betsson": {
-        "Bucheon FC 1995": 4.0,
-        "Jeju United FC": 1.8,
-        "Draw": 3.4
-      },
-      "BetOnline.ag": {
-        "Bucheon FC 1995": 4.1,
-        "Jeju United FC": 1.85,
-        "Draw": 3.65
-      },
-      "Betclic (FR)": {
-        "Bucheon FC 1995": 3.93,
-        "Jeju United FC": 1.75,
-        "Draw": 3.42
-      },
-      "Pinnacle": {
-        "Bucheon FC 1995": 4.35,
-        "Jeju United FC": 1.85,
-        "Draw": 3.74
-      },
-      "Winamax (DE)": {
-        "Bucheon FC 1995": 3.9,
-        "Jeju United FC": 1.78,
-        "Draw": 3.6
-      },
-      "Winamax (FR)": {
-        "Bucheon FC 1995": 3.7,
-        "Jeju United FC": 1.72,
-        "Draw": 3.4
-      },
-      "1xBet": {
-        "Bucheon FC 1995": 4.08,
-        "Jeju United FC": 1.82,
-        "Draw": 3.64
-      },
-      "Marathon Bet": {
-        "Bucheon FC 1995": 4.1,
-        "Jeju United FC": 1.8,
-        "Draw": 3.64
-      },
-      "Betfair": {
-        "Bucheon FC 1995": 4.6,
-        "Jeju United FC": 1.91,
-        "Draw": 3.75
+        "Perth Glory": 126.0,
+        "Western Sydney Wanderers": 1.03,
+        "Draw": 13.0
       },
       "Coolbet": {
-        "Bucheon FC 1995": 4.3,
-        "Jeju United FC": 1.8,
-        "Draw": 3.75
+        "Perth Glory": 100.0,
+        "Western Sydney Wanderers": 1.04,
+        "Draw": 9.25
       },
-      "Matchbook": {
-        "Bucheon FC 1995": 4.5,
-        "Jeju United FC": 1.88,
-        "Draw": 3.7
+      "Unibet (SE)": {
+        "Perth Glory": 251.0,
+        "Western Sydney Wanderers": 1.01,
+        "Draw": 20.0
+      },
+      "Betfair": {
+        "Perth Glory": 8.0,
+        "Western Sydney Wanderers": 1.05,
+        "Draw": 14.5
       }
     },
-    "d10ad91d0d614791669843e53973b6d0:h2h": {
-      "Unibet (SE)": {
-        "FC Anyang": 1.81,
-        "Gwangju FC": 3.65,
-        "Draw": 3.4
+    "56c8e2a62c106a6753d1216205dfe5c9:h2h": {
+      "Unibet (FR)": {
+        "Gazişehir Gaziantep": 3.4,
+        "Torku Konyaspor": 1.8,
+        "Draw": 3.2
       },
       "Unibet (NL)": {
-        "FC Anyang": 1.81,
-        "Gwangju FC": 3.65,
-        "Draw": 3.4
-      },
-      "PMU (FR)": {
-        "FC Anyang": 1.74,
-        "Gwangju FC": 3.5,
+        "Gazişehir Gaziantep": 3.35,
+        "Torku Konyaspor": 1.97,
         "Draw": 3.25
       },
       "LeoVegas (SE)": {
-        "FC Anyang": 1.8,
-        "Gwangju FC": 3.6,
-        "Draw": 3.4
+        "Gazişehir Gaziantep": 3.15,
+        "Torku Konyaspor": 1.85,
+        "Draw": 3.05
       },
-      "Unibet (FR)": {
-        "FC Anyang": 1.71,
-        "Gwangju FC": 3.55,
+      "PMU (FR)": {
+        "Gazişehir Gaziantep": 3.2,
+        "Torku Konyaspor": 1.87,
+        "Draw": 3.1
+      },
+      "Winamax (FR)": {
+        "Gazişehir Gaziantep": 3.4,
+        "Torku Konyaspor": 1.88,
+        "Draw": 3.2
+      },
+      "Codere (IT)": {
+        "Gazişehir Gaziantep": 4.0,
+        "Torku Konyaspor": 1.89,
         "Draw": 3.4
       },
       "Nordic Bet": {
-        "FC Anyang": 1.85,
-        "Gwangju FC": 3.65,
-        "Draw": 3.45
+        "Gazişehir Gaziantep": 3.9,
+        "Torku Konyaspor": 1.88,
+        "Draw": 3.4
+      },
+      "Unibet (SE)": {
+        "Gazişehir Gaziantep": 3.35,
+        "Torku Konyaspor": 1.97,
+        "Draw": 3.25
       },
       "Betsson": {
-        "FC Anyang": 1.85,
-        "Gwangju FC": 3.65,
-        "Draw": 3.45
-      },
-      "BetOnline.ag": {
-        "FC Anyang": 1.89,
-        "Gwangju FC": 3.95,
-        "Draw": 3.7
-      },
-      "Betclic (FR)": {
-        "FC Anyang": 1.8,
-        "Gwangju FC": 3.6,
-        "Draw": 3.48
-      },
-      "Pinnacle": {
-        "FC Anyang": 1.89,
-        "Gwangju FC": 4.08,
-        "Draw": 3.77
+        "Gazişehir Gaziantep": 3.9,
+        "Torku Konyaspor": 1.88,
+        "Draw": 3.4
       },
       "Winamax (DE)": {
-        "FC Anyang": 1.82,
-        "Gwangju FC": 3.5,
+        "Gazişehir Gaziantep": 3.25,
+        "Torku Konyaspor": 1.9,
+        "Draw": 3.1
+      },
+      "Coolbet": {
+        "Gazişehir Gaziantep": 3.8,
+        "Torku Konyaspor": 2.0,
+        "Draw": 3.5
+      },
+      "1xBet": {
+        "Gazişehir Gaziantep": 4.21,
+        "Torku Konyaspor": 1.9,
+        "Draw": 3.6
+      },
+      "Betclic (FR)": {
+        "Gazişehir Gaziantep": 3.4,
+        "Torku Konyaspor": 1.79,
+        "Draw": 3.1
+      },
+      "Marathon Bet": {
+        "Gazişehir Gaziantep": 3.64,
+        "Torku Konyaspor": 1.95,
+        "Draw": 3.44
+      },
+      "Pinnacle": {
+        "Gazişehir Gaziantep": 4.29,
+        "Torku Konyaspor": 1.93,
+        "Draw": 3.58
+      },
+      "888sport": {
+        "Gazişehir Gaziantep": 3.5,
+        "Torku Konyaspor": 1.95,
+        "Draw": 3.1
+      },
+      "GTbets": {
+        "Gazişehir Gaziantep": 4.01,
+        "Torku Konyaspor": 1.93,
+        "Draw": 3.62
+      },
+      "Tipico": {
+        "Gazişehir Gaziantep": 3.8,
+        "Torku Konyaspor": 1.9,
+        "Draw": 3.4
+      },
+      "Betfair": {
+        "Gazişehir Gaziantep": 4.1,
+        "Torku Konyaspor": 2.04,
+        "Draw": 3.6
+      },
+      "BetOnline.ag": {
+        "Gazişehir Gaziantep": 4.15,
+        "Torku Konyaspor": 1.93,
+        "Draw": 3.45
+      },
+      "Matchbook": {
+        "Gazişehir Gaziantep": 3.95,
+        "Torku Konyaspor": 2.16,
+        "Draw": 3.45
+      }
+    },
+    "65a6a118f06bf7d5b5a8d3e15d2033b8:h2h": {
+      "1xBet": {
+        "1. FC Kaiserslautern": 1.92,
+        "Greuther Fürth": 3.63,
+        "Draw": 3.64
+      },
+      "Winamax (DE)": {
+        "1. FC Kaiserslautern": 1.88,
+        "Greuther Fürth": 3.55,
+        "Draw": 3.75
+      },
+      "Tipico": {
+        "1. FC Kaiserslautern": 1.9,
+        "Greuther Fürth": 3.8,
+        "Draw": 3.7
+      },
+      "Winamax (FR)": {
+        "1. FC Kaiserslautern": 1.8,
+        "Greuther Fürth": 3.3,
+        "Draw": 3.5
+      },
+      "Nordic Bet": {
+        "1. FC Kaiserslautern": 1.88,
+        "Greuther Fürth": 3.6,
+        "Draw": 3.5
+      },
+      "Betsson": {
+        "1. FC Kaiserslautern": 1.88,
+        "Greuther Fürth": 3.6,
+        "Draw": 3.5
+      },
+      "Unibet (FR)": {
+        "1. FC Kaiserslautern": 1.73,
+        "Greuther Fürth": 3.5,
+        "Draw": 3.5
+      },
+      "Marathon Bet": {
+        "1. FC Kaiserslautern": 1.9,
+        "Greuther Fürth": 3.64,
+        "Draw": 3.64
+      },
+      "Betclic (FR)": {
+        "1. FC Kaiserslautern": 1.79,
+        "Greuther Fürth": 3.6,
+        "Draw": 3.53
+      },
+      "Betfair": {
+        "1. FC Kaiserslautern": 1.99,
+        "Greuther Fürth": 4.1,
+        "Draw": 3.8
+      },
+      "Coolbet": {
+        "1. FC Kaiserslautern": 1.92,
+        "Greuther Fürth": 3.75,
+        "Draw": 3.6
+      },
+      "Unibet (NL)": {
+        "1. FC Kaiserslautern": 1.91,
+        "Greuther Fürth": 3.7,
+        "Draw": 3.7
+      },
+      "PMU (FR)": {
+        "1. FC Kaiserslautern": 1.81,
+        "Greuther Fürth": 3.5,
+        "Draw": 3.5
+      },
+      "Unibet (SE)": {
+        "1. FC Kaiserslautern": 1.91,
+        "Greuther Fürth": 3.7,
+        "Draw": 3.7
+      },
+      "LeoVegas (SE)": {
+        "1. FC Kaiserslautern": 1.83,
+        "Greuther Fürth": 3.55,
         "Draw": 3.55
       },
-      "Winamax (FR)": {
-        "FC Anyang": 1.76,
-        "Gwangju FC": 3.35,
-        "Draw": 3.4
-      },
-      "1xBet": {
-        "FC Anyang": 1.85,
-        "Gwangju FC": 3.81,
-        "Draw": 3.75
-      },
-      "Marathon Bet": {
-        "FC Anyang": 1.83,
-        "Gwangju FC": 3.82,
-        "Draw": 3.75
-      },
-      "Betfair": {
-        "FC Anyang": 1.92,
-        "Gwangju FC": 4.1,
-        "Draw": 4.0
-      },
-      "Coolbet": {
-        "FC Anyang": 1.85,
-        "Gwangju FC": 3.85,
-        "Draw": 3.85
-      },
-      "Matchbook": {
-        "FC Anyang": 1.93,
-        "Gwangju FC": 4.1,
-        "Draw": 3.95
-      }
-    },
-    "a5fd47a7ec2e6c8376cc9c79763c7a89:h2h": {
       "Pinnacle": {
-        "Kyoto Purple Sanga": 2.5,
-        "Tokyo Verdy": 3.09,
-        "Draw": 3.26
-      },
-      "Winamax (FR)": {
-        "Kyoto Purple Sanga": 2.25,
-        "Tokyo Verdy": 2.7,
-        "Draw": 3.05
-      },
-      "Nordic Bet": {
-        "Kyoto Purple Sanga": 2.38,
-        "Tokyo Verdy": 2.9,
-        "Draw": 3.1
-      },
-      "Winamax (DE)": {
-        "Kyoto Purple Sanga": 2.35,
-        "Tokyo Verdy": 2.8,
-        "Draw": 3.2
-      },
-      "BetOnline.ag": {
-        "Kyoto Purple Sanga": 2.48,
-        "Tokyo Verdy": 3.05,
-        "Draw": 3.2
-      },
-      "1xBet": {
-        "Kyoto Purple Sanga": 2.45,
-        "Tokyo Verdy": 3.0,
-        "Draw": 3.27
-      },
-      "Unibet (FR)": {
-        "Kyoto Purple Sanga": 2.15,
-        "Tokyo Verdy": 2.75,
-        "Draw": 3.0
-      },
-      "Betsson": {
-        "Kyoto Purple Sanga": 2.38,
-        "Tokyo Verdy": 2.9,
-        "Draw": 3.1
-      },
-      "Coolbet": {
-        "Kyoto Purple Sanga": 2.45,
-        "Tokyo Verdy": 3.0,
-        "Draw": 3.2
-      },
-      "Betclic (FR)": {
-        "Kyoto Purple Sanga": 2.28,
-        "Tokyo Verdy": 2.82,
-        "Draw": 3.05
-      },
-      "Marathon Bet": {
-        "Kyoto Purple Sanga": 2.39,
-        "Tokyo Verdy": 2.92,
-        "Draw": 3.18
+        "1. FC Kaiserslautern": 1.96,
+        "Greuther Fürth": 3.91,
+        "Draw": 3.75
       },
       "888sport": {
-        "Kyoto Purple Sanga": 2.38,
-        "Tokyo Verdy": 2.9,
-        "Draw": 3.0
+        "1. FC Kaiserslautern": 1.91,
+        "Greuther Fürth": 3.6,
+        "Draw": 3.4
       },
-      "Tipico": {
-        "Kyoto Purple Sanga": 2.3,
-        "Tokyo Verdy": 2.95,
-        "Draw": 3.1
+      "Codere (IT)": {
+        "1. FC Kaiserslautern": 1.93,
+        "Greuther Fürth": 3.7,
+        "Draw": 3.55
       },
-      "LeoVegas (SE)": {
-        "Kyoto Purple Sanga": 2.55,
-        "Tokyo Verdy": 2.75,
-        "Draw": 3.1
-      },
-      "Unibet (NL)": {
-        "Kyoto Purple Sanga": 2.55,
-        "Tokyo Verdy": 2.75,
-        "Draw": 3.05
-      },
-      "PMU (FR)": {
-        "Kyoto Purple Sanga": 2.43,
-        "Tokyo Verdy": 2.6,
-        "Draw": 2.95
-      },
-      "Unibet (SE)": {
-        "Kyoto Purple Sanga": 2.55,
-        "Tokyo Verdy": 2.75,
-        "Draw": 3.05
-      },
-      "Betfair": {
-        "Kyoto Purple Sanga": 2.58,
-        "Tokyo Verdy": 3.1,
-        "Draw": 3.3
-      },
-      "BetAnything": {
-        "Kyoto Purple Sanga": 2.48,
-        "Tokyo Verdy": 3.05,
-        "Draw": 3.2
+      "BetOnline.ag": {
+        "1. FC Kaiserslautern": 1.9,
+        "Greuther Fürth": 3.8,
+        "Draw": 3.81
       },
       "Matchbook": {
-        "Kyoto Purple Sanga": 2.52,
-        "Tokyo Verdy": 3.1,
-        "Draw": 3.25
+        "1. FC Kaiserslautern": 1.99,
+        "Greuther Fürth": 4.0,
+        "Draw": 3.8
+      }
+    },
+    "dd678b08adbb539074969adeef43df79:h2h": {
+      "1xBet": {
+        "1. FC Nürnberg": 2.05,
+        "VfL Bochum": 3.31,
+        "Draw": 3.58
+      },
+      "Winamax (DE)": {
+        "1. FC Nürnberg": 2.05,
+        "VfL Bochum": 3.0,
+        "Draw": 3.5
+      },
+      "Tipico": {
+        "1. FC Nürnberg": 2.05,
+        "VfL Bochum": 3.4,
+        "Draw": 3.6
+      },
+      "Winamax (FR)": {
+        "1. FC Nürnberg": 1.98,
+        "VfL Bochum": 2.9,
+        "Draw": 3.35
+      },
+      "Nordic Bet": {
+        "1. FC Nürnberg": 2.08,
+        "VfL Bochum": 3.15,
+        "Draw": 3.4
+      },
+      "Betsson": {
+        "1. FC Nürnberg": 2.08,
+        "VfL Bochum": 3.15,
+        "Draw": 3.4
+      },
+      "Unibet (FR)": {
+        "1. FC Nürnberg": 1.9,
+        "VfL Bochum": 3.05,
+        "Draw": 3.4
+      },
+      "Marathon Bet": {
+        "1. FC Nürnberg": 2.03,
+        "VfL Bochum": 3.3,
+        "Draw": 3.58
+      },
+      "Betclic (FR)": {
+        "1. FC Nürnberg": 1.96,
+        "VfL Bochum": 3.05,
+        "Draw": 3.55
+      },
+      "Betfair": {
+        "1. FC Nürnberg": 2.16,
+        "VfL Bochum": 3.4,
+        "Draw": 3.9
+      },
+      "Pinnacle": {
+        "1. FC Nürnberg": 2.17,
+        "VfL Bochum": 3.3,
+        "Draw": 3.75
+      },
+      "Coolbet": {
+        "1. FC Nürnberg": 2.1,
+        "VfL Bochum": 3.2,
+        "Draw": 3.6
+      },
+      "LeoVegas (SE)": {
+        "1. FC Nürnberg": 1.95,
+        "VfL Bochum": 3.15,
+        "Draw": 3.55
+      },
+      "Unibet (NL)": {
+        "1. FC Nürnberg": 2.04,
+        "VfL Bochum": 3.3,
+        "Draw": 3.75
+      },
+      "PMU (FR)": {
+        "1. FC Nürnberg": 1.93,
+        "VfL Bochum": 3.1,
+        "Draw": 3.5
+      },
+      "Unibet (SE)": {
+        "1. FC Nürnberg": 2.04,
+        "VfL Bochum": 3.3,
+        "Draw": 3.75
+      },
+      "888sport": {
+        "1. FC Nürnberg": 2.1,
+        "VfL Bochum": 3.1,
+        "Draw": 3.5
+      },
+      "Codere (IT)": {
+        "1. FC Nürnberg": 2.13,
+        "VfL Bochum": 3.2,
+        "Draw": 3.45
+      },
+      "BetOnline.ag": {
+        "1. FC Nürnberg": 2.1,
+        "VfL Bochum": 3.3,
+        "Draw": 3.7
+      },
+      "Matchbook": {
+        "1. FC Nürnberg": 2.16,
+        "VfL Bochum": 3.4,
+        "Draw": 3.85
       }
     }
   },
@@ -791,8 +786,332 @@
       "confidence": 10,
       "alert_type": "value",
       "alerted_at": "2026-12-04T16:55:11.770714+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Perth Glory",
+      "odds_at_alert": 80.0,
+      "stake_pct": 5.0,
+      "confidence": 88,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:28.302670+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 9.0,
+      "stake_pct": 5.0,
+      "confidence": 32,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:28.861088+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Perth Glory",
+      "odds_at_alert": 120.0,
+      "stake_pct": 5.0,
+      "confidence": 182,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:29.372734+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 12.0,
+      "stake_pct": 5.0,
+      "confidence": 76,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:29.846576+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Perth Glory",
+      "odds_at_alert": 120.0,
+      "stake_pct": 5.0,
+      "confidence": 182,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:30.359339+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 12.5,
+      "stake_pct": 5.0,
+      "confidence": 84,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:30.836171+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Perth Glory",
+      "odds_at_alert": 80.0,
+      "stake_pct": 5.0,
+      "confidence": 88,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:31.351032+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 10.0,
+      "stake_pct": 5.0,
+      "confidence": 47,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:31.835780+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Perth Glory",
+      "odds_at_alert": 69.0,
+      "stake_pct": 5.0,
+      "confidence": 62,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:32.316131+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 91,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:32.804297+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Perth Glory",
+      "odds_at_alert": 100.0,
+      "stake_pct": 5.0,
+      "confidence": 135,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:33.294626+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Perth Glory",
+      "odds_at_alert": 126.0,
+      "stake_pct": 5.0,
+      "confidence": 197,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:33.909186+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 91,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:34.385564+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Perth Glory",
+      "odds_at_alert": 100.0,
+      "stake_pct": 5.0,
+      "confidence": 135,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:34.865247+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 9.25,
+      "stake_pct": 5.0,
+      "confidence": 36,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:35.376950+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Perth Glory",
+      "odds_at_alert": 251.0,
+      "stake_pct": 5.0,
+      "confidence": 491,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:35.982881+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 20.0,
+      "stake_pct": 5.0,
+      "confidence": 194,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:36.506203+00:00"
+    },
+    {
+      "state_key": "ceb0a94664f262f7ced8bac36a0c1dd2:h2h",
+      "event_id": "ceb0a94664f262f7ced8bac36a0c1dd2",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Western Sydney Wanderers",
+      "away_team": "Perth Glory",
+      "commence_time": "2026-12-05T08:40:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 14.5,
+      "stake_pct": 5.0,
+      "confidence": 113,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:37.029007+00:00"
+    },
+    {
+      "state_key": "56c8e2a62c106a6753d1216205dfe5c9:h2h",
+      "event_id": "56c8e2a62c106a6753d1216205dfe5c9",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Torku Konyaspor",
+      "away_team": "Gazişehir Gaziantep",
+      "commence_time": "2026-12-05T10:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Torku Konyaspor",
+      "odds_at_alert": 2.16,
+      "stake_pct": 2.0,
+      "confidence": 9,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T10:34:37.507300+00:00"
     }
   ],
   "results_history": [],
-  "value_alerted": []
+  "value_alerted": [
+    "56c8e2a62c106a6753d1216205dfe5c9:h2h|Matchbook|Torku Konyaspor",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|888sport|Draw",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|888sport|Perth Glory",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Betfair|Draw",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Betsson|Draw",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Betsson|Perth Glory",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Coolbet|Draw",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Coolbet|Perth Glory",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Marathon Bet|Draw",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Marathon Bet|Perth Glory",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Nordic Bet|Draw",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Nordic Bet|Perth Glory",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Unibet (FR)|Perth Glory",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Unibet (SE)|Draw",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Unibet (SE)|Perth Glory",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Winamax (DE)|Draw",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Winamax (DE)|Perth Glory",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Winamax (FR)|Draw",
+    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Winamax (FR)|Perth Glory"
+  ]
 }
