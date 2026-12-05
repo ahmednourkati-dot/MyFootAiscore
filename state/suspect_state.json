@@ -1,371 +1,346 @@
 {
   "snapshots": {
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h": {
+    "58d8fa7cef8324ecf05ca1999b626968:h2h": {
       "Pinnacle": {
-        "Perth Glory": 40.53,
-        "Western Sydney Wanderers": 1.15,
-        "Draw": 6.49
+        "LASK": 1.19,
+        "Rapid Wien": 28.99,
+        "Draw": 5.45
       },
-      "Betsson": {
-        "Perth Glory": 80.0,
-        "Western Sydney Wanderers": 1.05,
-        "Draw": 9.0
-      },
-      "Winamax (FR)": {
-        "Perth Glory": 120.0,
-        "Western Sydney Wanderers": 1.01,
-        "Draw": 12.0
-      },
-      "Winamax (DE)": {
-        "Perth Glory": 120.0,
-        "Western Sydney Wanderers": 1.02,
-        "Draw": 12.5
-      },
-      "Nordic Bet": {
-        "Perth Glory": 80.0,
-        "Western Sydney Wanderers": 1.04,
-        "Draw": 10.0
-      },
-      "Marathon Bet": {
-        "Perth Glory": 69.0,
-        "Western Sydney Wanderers": 1.01,
-        "Draw": 13.0
+      "888sport": {
+        "LASK": 1.25,
+        "Rapid Wien": 21.0,
+        "Draw": 4.2
       },
       "Unibet (FR)": {
-        "Perth Glory": 100.0,
-        "Western Sydney Wanderers": 1.01,
+        "LASK": 1.18,
+        "Rapid Wien": 26.0,
+        "Draw": 3.45
+      },
+      "Winamax (FR)": {
+        "LASK": 1.16,
+        "Rapid Wien": 27.0,
+        "Draw": 3.95
+      },
+      "Tipico": {
+        "LASK": 1.27,
+        "Rapid Wien": 30.0,
+        "Draw": 3.8
+      },
+      "Winamax (DE)": {
+        "LASK": 1.21,
+        "Rapid Wien": 25.0,
+        "Draw": 4.0
+      },
+      "Coolbet": {
+        "LASK": 1.25,
+        "Rapid Wien": 27.0,
+        "Draw": 3.75
+      },
+      "Betclic (FR)": {
+        "LASK": 1.2,
+        "Rapid Wien": 19.75,
+        "Draw": 3.73
+      },
+      "Nordic Bet": {
+        "LASK": 1.18,
+        "Rapid Wien": 30.0,
+        "Draw": 4.1
+      },
+      "Betsson": {
+        "LASK": 1.2,
+        "Rapid Wien": 26.0,
+        "Draw": 4.1
+      },
+      "Betfair": {
+        "LASK": 1.24,
+        "Rapid Wien": 5.1,
+        "Draw": 4.6
+      },
+      "Unibet (NL)": {
+        "LASK": 1.15,
+        "Rapid Wien": 41.0,
+        "Draw": 5.25
+      },
+      "Unibet (SE)": {
+        "LASK": 1.15,
+        "Rapid Wien": 41.0,
+        "Draw": 5.25
+      },
+      "LeoVegas (SE)": {
+        "LASK": 1.09,
+        "Rapid Wien": 36.0,
+        "Draw": 5.1
+      },
+      "PMU (FR)": {
+        "LASK": 1.04,
+        "Rapid Wien": 36.0,
+        "Draw": 4.8
+      },
+      "Matchbook": {
+        "LASK": 1.25,
+        "Rapid Wien": 38.0,
         "Draw": 5.3
-      },
-      "888sport": {
-        "Perth Glory": 126.0,
-        "Western Sydney Wanderers": 1.03,
-        "Draw": 13.0
-      },
-      "Coolbet": {
-        "Perth Glory": 100.0,
-        "Western Sydney Wanderers": 1.04,
-        "Draw": 9.25
-      },
-      "Unibet (SE)": {
-        "Perth Glory": 251.0,
-        "Western Sydney Wanderers": 1.01,
-        "Draw": 20.0
-      },
-      "Betfair": {
-        "Perth Glory": 8.0,
-        "Western Sydney Wanderers": 1.05,
-        "Draw": 14.5
       }
     },
-    "56c8e2a62c106a6753d1216205dfe5c9:h2h": {
-      "Unibet (FR)": {
-        "Gazişehir Gaziantep": 3.4,
-        "Torku Konyaspor": 1.8,
-        "Draw": 3.2
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h": {
+      "LeoVegas (SE)": {
+        "Benevento": 51.0,
+        "Juve Stabia": 1.05,
+        "Draw": 6.4
+      },
+      "Betsson": {
+        "Benevento": 5.0,
+        "Juve Stabia": 5.65,
+        "Draw": 1.32
+      },
+      "Unibet (SE)": {
+        "Benevento": 56.0,
+        "Juve Stabia": 1.11,
+        "Draw": 6.25
       },
       "Unibet (NL)": {
-        "Gazişehir Gaziantep": 3.35,
-        "Torku Konyaspor": 1.97,
-        "Draw": 3.25
-      },
-      "LeoVegas (SE)": {
-        "Gazişehir Gaziantep": 3.15,
-        "Torku Konyaspor": 1.85,
-        "Draw": 3.05
+        "Benevento": 46.0,
+        "Juve Stabia": 1.07,
+        "Draw": 6.4
       },
       "PMU (FR)": {
-        "Gazişehir Gaziantep": 3.2,
-        "Torku Konyaspor": 1.87,
-        "Draw": 3.1
-      },
-      "Winamax (FR)": {
-        "Gazişehir Gaziantep": 3.4,
-        "Torku Konyaspor": 1.88,
-        "Draw": 3.2
-      },
-      "Codere (IT)": {
-        "Gazişehir Gaziantep": 4.0,
-        "Torku Konyaspor": 1.89,
-        "Draw": 3.4
+        "Benevento": 46.0,
+        "Juve Stabia": 1.01,
+        "Draw": 5.75
       },
       "Nordic Bet": {
-        "Gazişehir Gaziantep": 3.9,
-        "Torku Konyaspor": 1.88,
-        "Draw": 3.4
+        "Benevento": 5.45,
+        "Juve Stabia": 6.2,
+        "Draw": 1.27
       },
-      "Unibet (SE)": {
-        "Gazişehir Gaziantep": 3.35,
-        "Torku Konyaspor": 1.97,
+      "Unibet (FR)": {
+        "Benevento": 55.0,
+        "Juve Stabia": 1.07,
+        "Draw": 4.4
+      },
+      "Betclic (FR)": {
+        "Benevento": 3.53,
+        "Juve Stabia": 4.65,
+        "Draw": 1.51
+      },
+      "Winamax (DE)": {
+        "Benevento": 48.0,
+        "Juve Stabia": 1.11,
+        "Draw": 5.7
+      },
+      "Winamax (FR)": {
+        "Benevento": 46.0,
+        "Juve Stabia": 1.09,
+        "Draw": 5.2
+      },
+      "Coolbet": {
+        "Benevento": 6.0,
+        "Juve Stabia": 7.0,
+        "Draw": 1.33
+      },
+      "Pinnacle": {
+        "Benevento": 3.79,
+        "Juve Stabia": 4.6,
+        "Draw": 1.73
+      },
+      "Marathon Bet": {
+        "Benevento": 5.6,
+        "Juve Stabia": 6.7,
+        "Draw": 1.29
+      },
+      "888sport": {
+        "Benevento": 51.0,
+        "Juve Stabia": 1.12,
+        "Draw": 6.5
+      },
+      "Tipico": {
+        "Benevento": 25.0,
+        "Juve Stabia": 1.1,
+        "Draw": 6.5
+      },
+      "Matchbook": {
+        "Benevento": 75.0,
+        "Juve Stabia": 1.17,
+        "Draw": 7.2
+      },
+      "Betfair": {
+        "Benevento": 75.0,
+        "Juve Stabia": 1.17,
+        "Draw": 7.0
+      }
+    },
+    "ecfbbd9537f81d25746539e719d015a0:h2h": {
+      "Winamax (DE)": {
+        "AZ Alkmaar": 6.5,
+        "PSV Eindhoven": 1.48,
         "Draw": 3.25
       },
-      "Betsson": {
-        "Gazişehir Gaziantep": 3.9,
-        "Torku Konyaspor": 1.88,
-        "Draw": 3.4
-      },
-      "Winamax (DE)": {
-        "Gazişehir Gaziantep": 3.25,
-        "Torku Konyaspor": 1.9,
-        "Draw": 3.1
-      },
-      "Coolbet": {
-        "Gazişehir Gaziantep": 3.8,
-        "Torku Konyaspor": 2.0,
-        "Draw": 3.5
-      },
-      "1xBet": {
-        "Gazişehir Gaziantep": 4.21,
-        "Torku Konyaspor": 1.9,
-        "Draw": 3.6
-      },
-      "Betclic (FR)": {
-        "Gazişehir Gaziantep": 3.4,
-        "Torku Konyaspor": 1.79,
-        "Draw": 3.1
-      },
-      "Marathon Bet": {
-        "Gazişehir Gaziantep": 3.64,
-        "Torku Konyaspor": 1.95,
-        "Draw": 3.44
-      },
-      "Pinnacle": {
-        "Gazişehir Gaziantep": 4.29,
-        "Torku Konyaspor": 1.93,
-        "Draw": 3.58
-      },
-      "888sport": {
-        "Gazişehir Gaziantep": 3.5,
-        "Torku Konyaspor": 1.95,
-        "Draw": 3.1
-      },
-      "GTbets": {
-        "Gazişehir Gaziantep": 4.01,
-        "Torku Konyaspor": 1.93,
-        "Draw": 3.62
-      },
-      "Tipico": {
-        "Gazişehir Gaziantep": 3.8,
-        "Torku Konyaspor": 1.9,
-        "Draw": 3.4
-      },
-      "Betfair": {
-        "Gazişehir Gaziantep": 4.1,
-        "Torku Konyaspor": 2.04,
-        "Draw": 3.6
-      },
-      "BetOnline.ag": {
-        "Gazişehir Gaziantep": 4.15,
-        "Torku Konyaspor": 1.93,
-        "Draw": 3.45
-      },
-      "Matchbook": {
-        "Gazişehir Gaziantep": 3.95,
-        "Torku Konyaspor": 2.16,
-        "Draw": 3.45
-      }
-    },
-    "65a6a118f06bf7d5b5a8d3e15d2033b8:h2h": {
-      "1xBet": {
-        "1. FC Kaiserslautern": 1.92,
-        "Greuther Fürth": 3.63,
-        "Draw": 3.64
-      },
-      "Winamax (DE)": {
-        "1. FC Kaiserslautern": 1.88,
-        "Greuther Fürth": 3.55,
-        "Draw": 3.75
-      },
-      "Tipico": {
-        "1. FC Kaiserslautern": 1.9,
-        "Greuther Fürth": 3.8,
-        "Draw": 3.7
-      },
-      "Winamax (FR)": {
-        "1. FC Kaiserslautern": 1.8,
-        "Greuther Fürth": 3.3,
-        "Draw": 3.5
-      },
-      "Nordic Bet": {
-        "1. FC Kaiserslautern": 1.88,
-        "Greuther Fürth": 3.6,
-        "Draw": 3.5
-      },
-      "Betsson": {
-        "1. FC Kaiserslautern": 1.88,
-        "Greuther Fürth": 3.6,
-        "Draw": 3.5
-      },
-      "Unibet (FR)": {
-        "1. FC Kaiserslautern": 1.73,
-        "Greuther Fürth": 3.5,
-        "Draw": 3.5
-      },
-      "Marathon Bet": {
-        "1. FC Kaiserslautern": 1.9,
-        "Greuther Fürth": 3.64,
-        "Draw": 3.64
-      },
-      "Betclic (FR)": {
-        "1. FC Kaiserslautern": 1.79,
-        "Greuther Fürth": 3.6,
-        "Draw": 3.53
-      },
-      "Betfair": {
-        "1. FC Kaiserslautern": 1.99,
-        "Greuther Fürth": 4.1,
-        "Draw": 3.8
-      },
-      "Coolbet": {
-        "1. FC Kaiserslautern": 1.92,
-        "Greuther Fürth": 3.75,
-        "Draw": 3.6
-      },
-      "Unibet (NL)": {
-        "1. FC Kaiserslautern": 1.91,
-        "Greuther Fürth": 3.7,
-        "Draw": 3.7
-      },
-      "PMU (FR)": {
-        "1. FC Kaiserslautern": 1.81,
-        "Greuther Fürth": 3.5,
-        "Draw": 3.5
-      },
       "Unibet (SE)": {
-        "1. FC Kaiserslautern": 1.91,
-        "Greuther Fürth": 3.7,
-        "Draw": 3.7
+        "AZ Alkmaar": 9.0,
+        "PSV Eindhoven": 1.36,
+        "Draw": 4.25
+      },
+      "Marathon Bet": {
+        "AZ Alkmaar": 6.7,
+        "PSV Eindhoven": 1.49,
+        "Draw": 3.88
       },
       "LeoVegas (SE)": {
-        "1. FC Kaiserslautern": 1.83,
-        "Greuther Fürth": 3.55,
-        "Draw": 3.55
+        "AZ Alkmaar": 8.5,
+        "PSV Eindhoven": 1.32,
+        "Draw": 4.0
       },
-      "Pinnacle": {
-        "1. FC Kaiserslautern": 1.96,
-        "Greuther Fürth": 3.91,
-        "Draw": 3.75
-      },
-      "888sport": {
-        "1. FC Kaiserslautern": 1.91,
-        "Greuther Fürth": 3.6,
-        "Draw": 3.4
-      },
-      "Codere (IT)": {
-        "1. FC Kaiserslautern": 1.93,
-        "Greuther Fürth": 3.7,
-        "Draw": 3.55
-      },
-      "BetOnline.ag": {
-        "1. FC Kaiserslautern": 1.9,
-        "Greuther Fürth": 3.8,
-        "Draw": 3.81
-      },
-      "Matchbook": {
-        "1. FC Kaiserslautern": 1.99,
-        "Greuther Fürth": 4.0,
-        "Draw": 3.8
-      }
-    },
-    "dd678b08adbb539074969adeef43df79:h2h": {
-      "1xBet": {
-        "1. FC Nürnberg": 2.05,
-        "VfL Bochum": 3.31,
-        "Draw": 3.58
-      },
-      "Winamax (DE)": {
-        "1. FC Nürnberg": 2.05,
-        "VfL Bochum": 3.0,
-        "Draw": 3.5
-      },
-      "Tipico": {
-        "1. FC Nürnberg": 2.05,
-        "VfL Bochum": 3.4,
-        "Draw": 3.6
-      },
-      "Winamax (FR)": {
-        "1. FC Nürnberg": 1.98,
-        "VfL Bochum": 2.9,
-        "Draw": 3.35
-      },
-      "Nordic Bet": {
-        "1. FC Nürnberg": 2.08,
-        "VfL Bochum": 3.15,
-        "Draw": 3.4
-      },
-      "Betsson": {
-        "1. FC Nürnberg": 2.08,
-        "VfL Bochum": 3.15,
-        "Draw": 3.4
-      },
-      "Unibet (FR)": {
-        "1. FC Nürnberg": 1.9,
-        "VfL Bochum": 3.05,
-        "Draw": 3.4
-      },
-      "Marathon Bet": {
-        "1. FC Nürnberg": 2.03,
-        "VfL Bochum": 3.3,
-        "Draw": 3.58
-      },
-      "Betclic (FR)": {
-        "1. FC Nürnberg": 1.96,
-        "VfL Bochum": 3.05,
-        "Draw": 3.55
-      },
-      "Betfair": {
-        "1. FC Nürnberg": 2.16,
-        "VfL Bochum": 3.4,
+      "PMU (FR)": {
+        "AZ Alkmaar": 8.0,
+        "PSV Eindhoven": 1.27,
         "Draw": 3.9
       },
-      "Pinnacle": {
-        "1. FC Nürnberg": 2.17,
-        "VfL Bochum": 3.3,
-        "Draw": 3.75
-      },
-      "Coolbet": {
-        "1. FC Nürnberg": 2.1,
-        "VfL Bochum": 3.2,
-        "Draw": 3.6
-      },
-      "LeoVegas (SE)": {
-        "1. FC Nürnberg": 1.95,
-        "VfL Bochum": 3.15,
-        "Draw": 3.55
+      "888sport": {
+        "AZ Alkmaar": 6.5,
+        "PSV Eindhoven": 1.44,
+        "Draw": 3.7
       },
       "Unibet (NL)": {
-        "1. FC Nürnberg": 2.04,
-        "VfL Bochum": 3.3,
-        "Draw": 3.75
+        "AZ Alkmaar": 9.0,
+        "PSV Eindhoven": 1.36,
+        "Draw": 4.25
       },
+      "Unibet (FR)": {
+        "AZ Alkmaar": 6.0,
+        "PSV Eindhoven": 1.4,
+        "Draw": 3.1
+      },
+      "Winamax (FR)": {
+        "AZ Alkmaar": 6.25,
+        "PSV Eindhoven": 1.42,
+        "Draw": 3.1
+      },
+      "Betclic (FR)": {
+        "AZ Alkmaar": 5.75,
+        "PSV Eindhoven": 1.48,
+        "Draw": 3.25
+      },
+      "Betsson": {
+        "AZ Alkmaar": 6.8,
+        "PSV Eindhoven": 1.52,
+        "Draw": 3.4
+      },
+      "Nordic Bet": {
+        "AZ Alkmaar": 7.2,
+        "PSV Eindhoven": 1.47,
+        "Draw": 3.5
+      },
+      "Coolbet": {
+        "AZ Alkmaar": 8.0,
+        "PSV Eindhoven": 1.53,
+        "Draw": 3.8
+      },
+      "Tipico": {
+        "AZ Alkmaar": 8.0,
+        "PSV Eindhoven": 1.4,
+        "Draw": 4.0
+      },
+      "Pinnacle": {
+        "AZ Alkmaar": 6.67,
+        "PSV Eindhoven": 1.54,
+        "Draw": 3.84
+      },
+      "Betfair": {
+        "AZ Alkmaar": 7.2,
+        "PSV Eindhoven": 1.59,
+        "Draw": 4.1
+      },
+      "Matchbook": {
+        "AZ Alkmaar": 7.2,
+        "PSV Eindhoven": 1.59,
+        "Draw": 4.1
+      }
+    },
+    "ca0783557ab1f5c3f6a837bb731cd6d0:h2h": {
       "PMU (FR)": {
-        "1. FC Nürnberg": 1.93,
-        "VfL Bochum": 3.1,
+        "GKS Katowice": 6.75,
+        "Legia Warszawa": 1.32,
+        "Draw": 3.4
+      },
+      "LeoVegas (SE)": {
+        "GKS Katowice": 6.75,
+        "Legia Warszawa": 1.35,
         "Draw": 3.5
       },
       "Unibet (SE)": {
-        "1. FC Nürnberg": 2.04,
-        "VfL Bochum": 3.3,
-        "Draw": 3.75
-      },
-      "888sport": {
-        "1. FC Nürnberg": 2.1,
-        "VfL Bochum": 3.1,
-        "Draw": 3.5
-      },
-      "Codere (IT)": {
-        "1. FC Nürnberg": 2.13,
-        "VfL Bochum": 3.2,
-        "Draw": 3.45
-      },
-      "BetOnline.ag": {
-        "1. FC Nürnberg": 2.1,
-        "VfL Bochum": 3.3,
+        "GKS Katowice": 7.0,
+        "Legia Warszawa": 1.43,
         "Draw": 3.7
       },
+      "Unibet (NL)": {
+        "GKS Katowice": 7.0,
+        "Legia Warszawa": 1.43,
+        "Draw": 3.7
+      },
+      "Nordic Bet": {
+        "GKS Katowice": 7.7,
+        "Legia Warszawa": 1.42,
+        "Draw": 3.5
+      },
+      "Unibet (FR)": {
+        "GKS Katowice": 6.5,
+        "Legia Warszawa": 1.35,
+        "Draw": 3.1
+      },
+      "Betsson": {
+        "GKS Katowice": 7.7,
+        "Legia Warszawa": 1.42,
+        "Draw": 3.5
+      },
+      "Coolbet": {
+        "GKS Katowice": 7.75,
+        "Legia Warszawa": 1.4,
+        "Draw": 3.7
+      },
+      "Betclic (FR)": {
+        "GKS Katowice": 7.0,
+        "Legia Warszawa": 1.38,
+        "Draw": 3.32
+      },
+      "Winamax (DE)": {
+        "GKS Katowice": 7.25,
+        "Legia Warszawa": 1.4,
+        "Draw": 3.6
+      },
+      "Winamax (FR)": {
+        "GKS Katowice": 6.75,
+        "Legia Warszawa": 1.36,
+        "Draw": 3.4
+      },
+      "Marathon Bet": {
+        "GKS Katowice": 7.4,
+        "Legia Warszawa": 1.4,
+        "Draw": 3.88
+      },
+      "Tipico": {
+        "GKS Katowice": 8.5,
+        "Legia Warszawa": 1.35,
+        "Draw": 4.0
+      },
+      "Pinnacle": {
+        "GKS Katowice": 8.43,
+        "Legia Warszawa": 1.45,
+        "Draw": 3.87
+      },
+      "888sport": {
+        "GKS Katowice": 6.5,
+        "Legia Warszawa": 1.44,
+        "Draw": 3.8
+      },
+      "Betfair": {
+        "GKS Katowice": 9.4,
+        "Legia Warszawa": 1.5,
+        "Draw": 4.2
+      },
       "Matchbook": {
-        "1. FC Nürnberg": 2.16,
-        "VfL Bochum": 3.4,
-        "Draw": 3.85
+        "GKS Katowice": 9.4,
+        "Legia Warszawa": 1.5,
+        "Draw": 4.2
       }
     }
   },
@@ -1090,28 +1065,706 @@
       "confidence": 9,
       "alert_type": "value",
       "alerted_at": "2026-12-05T10:34:37.507300+00:00"
+    },
+    {
+      "state_key": "58d8fa7cef8324ecf05ca1999b626968:h2h",
+      "event_id": "58d8fa7cef8324ecf05ca1999b626968",
+      "sport_key": "soccer",
+      "competition": "Austrian Football Bundesliga",
+      "home_team": "Rapid Wien",
+      "away_team": "LASK",
+      "commence_time": "2026-12-05T18:31:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rapid Wien",
+      "odds_at_alert": 41.0,
+      "stake_pct": 5.0,
+      "confidence": 34,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:28.263885+00:00"
+    },
+    {
+      "state_key": "58d8fa7cef8324ecf05ca1999b626968:h2h",
+      "event_id": "58d8fa7cef8324ecf05ca1999b626968",
+      "sport_key": "soccer",
+      "competition": "Austrian Football Bundesliga",
+      "home_team": "Rapid Wien",
+      "away_team": "LASK",
+      "commence_time": "2026-12-05T18:31:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rapid Wien",
+      "odds_at_alert": 41.0,
+      "stake_pct": 5.0,
+      "confidence": 34,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:28.660615+00:00"
+    },
+    {
+      "state_key": "58d8fa7cef8324ecf05ca1999b626968:h2h",
+      "event_id": "58d8fa7cef8324ecf05ca1999b626968",
+      "sport_key": "soccer",
+      "competition": "Austrian Football Bundesliga",
+      "home_team": "Rapid Wien",
+      "away_team": "LASK",
+      "commence_time": "2026-12-05T18:31:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rapid Wien",
+      "odds_at_alert": 36.0,
+      "stake_pct": 5.0,
+      "confidence": 17,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:29.036369+00:00"
+    },
+    {
+      "state_key": "58d8fa7cef8324ecf05ca1999b626968:h2h",
+      "event_id": "58d8fa7cef8324ecf05ca1999b626968",
+      "sport_key": "soccer",
+      "competition": "Austrian Football Bundesliga",
+      "home_team": "Rapid Wien",
+      "away_team": "LASK",
+      "commence_time": "2026-12-05T18:31:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rapid Wien",
+      "odds_at_alert": 36.0,
+      "stake_pct": 5.0,
+      "confidence": 17,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:29.481069+00:00"
+    },
+    {
+      "state_key": "58d8fa7cef8324ecf05ca1999b626968:h2h",
+      "event_id": "58d8fa7cef8324ecf05ca1999b626968",
+      "sport_key": "soccer",
+      "competition": "Austrian Football Bundesliga",
+      "home_team": "Rapid Wien",
+      "away_team": "LASK",
+      "commence_time": "2026-12-05T18:31:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rapid Wien",
+      "odds_at_alert": 38.0,
+      "stake_pct": 5.0,
+      "confidence": 24,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:29.875636+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 51.0,
+      "stake_pct": 5.0,
+      "confidence": 1170,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:30.448593+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 6.4,
+      "stake_pct": 5.0,
+      "confidence": 249,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:30.837708+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 5.0,
+      "stake_pct": 5.0,
+      "confidence": 25,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:31.215611+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Juve Stabia",
+      "odds_at_alert": 5.65,
+      "stake_pct": 5.0,
+      "confidence": 16,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:31.587439+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 56.0,
+      "stake_pct": 5.0,
+      "confidence": 1295,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:31.984395+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 6.25,
+      "stake_pct": 5.0,
+      "confidence": 241,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:32.382371+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 46.0,
+      "stake_pct": 5.0,
+      "confidence": 1046,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:32.737556+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 6.4,
+      "stake_pct": 5.0,
+      "confidence": 249,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:33.182079+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 46.0,
+      "stake_pct": 5.0,
+      "confidence": 1046,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:33.561163+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 5.75,
+      "stake_pct": 5.0,
+      "confidence": 214,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:33.931077+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 5.45,
+      "stake_pct": 5.0,
+      "confidence": 36,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:34.352555+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Juve Stabia",
+      "odds_at_alert": 6.2,
+      "stake_pct": 5.0,
+      "confidence": 27,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:34.731353+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 55.0,
+      "stake_pct": 5.0,
+      "confidence": 1270,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:35.169334+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.4,
+      "stake_pct": 5.0,
+      "confidence": 140,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:35.530328+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 48.0,
+      "stake_pct": 5.0,
+      "confidence": 1096,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:35.982434+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 5.7,
+      "stake_pct": 5.0,
+      "confidence": 211,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:36.372188+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 46.0,
+      "stake_pct": 5.0,
+      "confidence": 1046,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:36.764588+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 5.2,
+      "stake_pct": 5.0,
+      "confidence": 184,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:37.166890+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 6.0,
+      "stake_pct": 5.0,
+      "confidence": 49,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:37.546346+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Juve Stabia",
+      "odds_at_alert": 7.0,
+      "stake_pct": 5.0,
+      "confidence": 44,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:37.918314+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 5.6,
+      "stake_pct": 5.0,
+      "confidence": 39,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:38.309872+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Juve Stabia",
+      "odds_at_alert": 6.7,
+      "stake_pct": 5.0,
+      "confidence": 38,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:38.681720+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 51.0,
+      "stake_pct": 5.0,
+      "confidence": 1170,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:39.078567+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 6.5,
+      "stake_pct": 5.0,
+      "confidence": 255,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:39.482217+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 25.0,
+      "stake_pct": 5.0,
+      "confidence": 523,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:40.000257+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 6.5,
+      "stake_pct": 5.0,
+      "confidence": 255,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:40.384263+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 75.0,
+      "stake_pct": 5.0,
+      "confidence": 1768,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:40.860985+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 7.2,
+      "stake_pct": 5.0,
+      "confidence": 293,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:41.270164+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Benevento",
+      "odds_at_alert": 75.0,
+      "stake_pct": 5.0,
+      "confidence": 1768,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:41.671120+00:00"
+    },
+    {
+      "state_key": "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h",
+      "event_id": "758f0bf3d26e0f3ac74f0679e41cdfc0",
+      "sport_key": "soccer",
+      "competition": "Serie B - Italy",
+      "home_team": "Juve Stabia",
+      "away_team": "Benevento",
+      "commence_time": "2026-12-05T18:37:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 7.0,
+      "stake_pct": 5.0,
+      "confidence": 282,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:42.067163+00:00"
+    },
+    {
+      "state_key": "ecfbbd9537f81d25746539e719d015a0:h2h",
+      "event_id": "ecfbbd9537f81d25746539e719d015a0",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "AZ Alkmaar",
+      "away_team": "PSV Eindhoven",
+      "commence_time": "2026-12-05T19:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AZ Alkmaar",
+      "odds_at_alert": 9.0,
+      "stake_pct": 5.0,
+      "confidence": 27,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:42.569368+00:00"
+    },
+    {
+      "state_key": "ecfbbd9537f81d25746539e719d015a0:h2h",
+      "event_id": "ecfbbd9537f81d25746539e719d015a0",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "AZ Alkmaar",
+      "away_team": "PSV Eindhoven",
+      "commence_time": "2026-12-05T19:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AZ Alkmaar",
+      "odds_at_alert": 8.5,
+      "stake_pct": 5.0,
+      "confidence": 20,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:42.935680+00:00"
+    },
+    {
+      "state_key": "ecfbbd9537f81d25746539e719d015a0:h2h",
+      "event_id": "ecfbbd9537f81d25746539e719d015a0",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "AZ Alkmaar",
+      "away_team": "PSV Eindhoven",
+      "commence_time": "2026-12-05T19:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AZ Alkmaar",
+      "odds_at_alert": 8.0,
+      "stake_pct": 3.0,
+      "confidence": 13,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:43.329257+00:00"
+    },
+    {
+      "state_key": "ecfbbd9537f81d25746539e719d015a0:h2h",
+      "event_id": "ecfbbd9537f81d25746539e719d015a0",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "AZ Alkmaar",
+      "away_team": "PSV Eindhoven",
+      "commence_time": "2026-12-05T19:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AZ Alkmaar",
+      "odds_at_alert": 9.0,
+      "stake_pct": 5.0,
+      "confidence": 27,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:43.713978+00:00"
+    },
+    {
+      "state_key": "ecfbbd9537f81d25746539e719d015a0:h2h",
+      "event_id": "ecfbbd9537f81d25746539e719d015a0",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "AZ Alkmaar",
+      "away_team": "PSV Eindhoven",
+      "commence_time": "2026-12-05T19:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AZ Alkmaar",
+      "odds_at_alert": 8.0,
+      "stake_pct": 3.0,
+      "confidence": 13,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:44.120995+00:00"
+    },
+    {
+      "state_key": "ecfbbd9537f81d25746539e719d015a0:h2h",
+      "event_id": "ecfbbd9537f81d25746539e719d015a0",
+      "sport_key": "soccer",
+      "competition": "Dutch Eredivisie",
+      "home_team": "AZ Alkmaar",
+      "away_team": "PSV Eindhoven",
+      "commence_time": "2026-12-05T19:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AZ Alkmaar",
+      "odds_at_alert": 8.0,
+      "stake_pct": 3.0,
+      "confidence": 13,
+      "alert_type": "value",
+      "alerted_at": "2026-12-05T20:21:44.494270+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "56c8e2a62c106a6753d1216205dfe5c9:h2h|Matchbook|Torku Konyaspor",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|888sport|Draw",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|888sport|Perth Glory",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Betfair|Draw",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Betsson|Draw",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Betsson|Perth Glory",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Coolbet|Draw",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Coolbet|Perth Glory",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Marathon Bet|Draw",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Marathon Bet|Perth Glory",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Nordic Bet|Draw",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Nordic Bet|Perth Glory",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Unibet (FR)|Perth Glory",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Unibet (SE)|Draw",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Unibet (SE)|Perth Glory",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Winamax (DE)|Draw",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Winamax (DE)|Perth Glory",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Winamax (FR)|Draw",
-    "ceb0a94664f262f7ced8bac36a0c1dd2:h2h|Winamax (FR)|Perth Glory"
+    "58d8fa7cef8324ecf05ca1999b626968:h2h|LeoVegas (SE)|Rapid Wien",
+    "58d8fa7cef8324ecf05ca1999b626968:h2h|Matchbook|Rapid Wien",
+    "58d8fa7cef8324ecf05ca1999b626968:h2h|PMU (FR)|Rapid Wien",
+    "58d8fa7cef8324ecf05ca1999b626968:h2h|Unibet (NL)|Rapid Wien",
+    "58d8fa7cef8324ecf05ca1999b626968:h2h|Unibet (SE)|Rapid Wien",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|888sport|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|888sport|Draw",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Betfair|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Betfair|Draw",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Betsson|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Betsson|Juve Stabia",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Coolbet|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Coolbet|Juve Stabia",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|LeoVegas (SE)|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|LeoVegas (SE)|Draw",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Marathon Bet|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Marathon Bet|Juve Stabia",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Matchbook|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Matchbook|Draw",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Nordic Bet|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Nordic Bet|Juve Stabia",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|PMU (FR)|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|PMU (FR)|Draw",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Tipico|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Tipico|Draw",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Unibet (FR)|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Unibet (FR)|Draw",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Unibet (NL)|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Unibet (NL)|Draw",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Unibet (SE)|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Unibet (SE)|Draw",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Winamax (DE)|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Winamax (DE)|Draw",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Winamax (FR)|Benevento",
+    "758f0bf3d26e0f3ac74f0679e41cdfc0:h2h|Winamax (FR)|Draw",
+    "ecfbbd9537f81d25746539e719d015a0:h2h|Coolbet|AZ Alkmaar",
+    "ecfbbd9537f81d25746539e719d015a0:h2h|LeoVegas (SE)|AZ Alkmaar",
+    "ecfbbd9537f81d25746539e719d015a0:h2h|PMU (FR)|AZ Alkmaar",
+    "ecfbbd9537f81d25746539e719d015a0:h2h|Tipico|AZ Alkmaar",
+    "ecfbbd9537f81d25746539e719d015a0:h2h|Unibet (NL)|AZ Alkmaar",
+    "ecfbbd9537f81d25746539e719d015a0:h2h|Unibet (SE)|AZ Alkmaar"
   ]
 }
