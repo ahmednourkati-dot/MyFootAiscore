@@ -1,266 +1,336 @@
 {
   "snapshots": {
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h": {
-      "Winamax (FR)": {
-        "AC Milan": 1.0,
-        "Parma": 1000.0,
-        "Draw": 26.0
-      },
-      "MyBookie.ag": {
-        "AC Milan": 1.03,
-        "Parma": 12.5,
-        "Draw": 9.25
-      },
-      "Winamax (DE)": {
-        "AC Milan": 1.02,
-        "Parma": 900.0,
-        "Draw": 25.0
-      },
-      "Tipico": {
-        "AC Milan": 1.02,
-        "Parma": 120.0,
-        "Draw": 10.0
-      },
-      "Unibet (FR)": {
-        "AC Milan": 1.01,
-        "Parma": 40.0,
-        "Draw": 8.5
-      },
+    "dd6f60688fd28286733ae79557024f8d:h2h": {
       "888sport": {
-        "AC Milan": 1.02,
-        "Parma": 151.0,
-        "Draw": 19.0
-      },
-      "Pinnacle": {
-        "AC Milan": 2.57,
-        "Parma": 15.37,
-        "Draw": 1.68
-      },
-      "Betclic (FR)": {
-        "AC Milan": 1.0,
-        "Parma": 100.0,
-        "Draw": 30.0
-      },
-      "Nordic Bet": {
-        "AC Milan": 1.0,
-        "Parma": 101.0,
-        "Draw": 19.0
-      },
-      "Betsson": {
-        "AC Milan": 1.01,
-        "Parma": 180.0,
-        "Draw": 15.0
+        "Guadalajara": 1.4,
+        "Monterrey": 9.5,
+        "Draw": 3.0
       },
       "Betfair": {
-        "AC Milan": 1.03,
-        "Parma": 100.0,
-        "Draw": 30.0
+        "Guadalajara": 1.51,
+        "Monterrey": 11.0,
+        "Draw": 3.85
+      },
+      "Betclic (FR)": {
+        "Guadalajara": 1.39,
+        "Monterrey": 8.75,
+        "Draw": 3.08
+      },
+      "Pinnacle": {
+        "Guadalajara": 1.5,
+        "Monterrey": 11.94,
+        "Draw": 3.21
       },
       "Coolbet": {
-        "AC Milan": 1.0,
-        "Parma": 300.0,
-        "Draw": 25.0
-      }
-    },
-    "2c07c0c3ca22cd045e140f4054b91323:h2h": {
-      "Pinnacle": {
-        "Marseille": 4.81,
-        "Nice": 6.04,
-        "Draw": 1.47
-      },
-      "888sport": {
-        "Marseille": 11.0,
-        "Nice": 17.0,
-        "Draw": 1.08
-      },
-      "Tipico": {
-        "Marseille": 1.01,
-        "Nice": 400.0,
-        "Draw": 25.0
-      },
-      "Unibet (FR)": {
-        "Marseille": 6.75,
-        "Nice": 22.0,
-        "Draw": 1.01
-      },
-      "Winamax (DE)": {
-        "Marseille": 19.0,
-        "Nice": 26.0,
-        "Draw": 1.05
-      },
-      "Winamax (FR)": {
-        "Marseille": 16.0,
-        "Nice": 24.0,
-        "Draw": 1.02
-      },
-      "Betclic (FR)": {
-        "Marseille": 1.0,
-        "Nice": 100.0,
-        "Draw": 40.0
-      },
-      "Betfair": {
-        "Marseille": 1.01,
-        "Nice": 1.01,
-        "Draw": 1.01
-      },
-      "Unibet (NL)": {
-        "Marseille": 19.0,
-        "Nice": 25.0,
-        "Draw": 1.03
-      },
-      "Unibet (SE)": {
-        "Marseille": 19.0,
-        "Nice": 25.0,
-        "Draw": 1.03
-      },
-      "PMU (FR)": {
-        "Marseille": 9.5,
-        "Nice": 20.0,
-        "Draw": 1.03
-      },
-      "LeoVegas (SE)": {
-        "Marseille": 18.0,
-        "Nice": 25.0,
-        "Draw": 1.01
-      },
-      "Betsson": {
-        "Marseille": 14.0,
-        "Nice": 17.5,
-        "Draw": 1.04
-      },
-      "Nordic Bet": {
-        "Marseille": 15.0,
-        "Nice": 21.0,
-        "Draw": 1.05
-      },
-      "Coolbet": {
-        "Marseille": 18.0,
-        "Nice": 25.0,
-        "Draw": 1.06
-      }
-    },
-    "24d5861f7f820bd4e070deaaa063fac9:h2h": {
-      "Winamax (DE)": {
-        "Atlético Madrid": 1.14,
-        "Real Betis": 44.0,
-        "Draw": 6.0
-      },
-      "Tipico": {
-        "Atlético Madrid": 1.13,
-        "Real Betis": 45.0,
-        "Draw": 5.5
-      },
-      "Winamax (FR)": {
-        "Atlético Madrid": 1.09,
-        "Real Betis": 40.0,
-        "Draw": 5.5
-      },
-      "Pinnacle": {
-        "Atlético Madrid": 2.36,
-        "Real Betis": 7.08,
-        "Draw": 2.06
-      },
-      "Unibet (NL)": {
-        "Atlético Madrid": 1.1,
-        "Real Betis": 51.0,
-        "Draw": 7.5
-      },
-      "PMU (FR)": {
-        "Atlético Madrid": 1.06,
-        "Real Betis": 41.0,
-        "Draw": 6.4
-      },
-      "LeoVegas (SE)": {
-        "Atlético Madrid": 1.09,
-        "Real Betis": 41.0,
-        "Draw": 6.75
-      },
-      "Unibet (SE)": {
-        "Atlético Madrid": 1.1,
-        "Real Betis": 51.0,
-        "Draw": 7.5
-      },
-      "Marathon Bet": {
-        "Atlético Madrid": 1.13,
-        "Real Betis": 41.0,
-        "Draw": 7.0
-      },
-      "Betclic (FR)": {
-        "Atlético Madrid": 1.04,
-        "Real Betis": 26.0,
-        "Draw": 5.75
-      },
-      "Betfair": {
-        "Atlético Madrid": 1.17,
-        "Real Betis": 70.0,
-        "Draw": 7.2
-      },
-      "Nordic Bet": {
-        "Atlético Madrid": 1.12,
-        "Real Betis": 36.0,
-        "Draw": 5.8
-      },
-      "Betsson": {
-        "Atlético Madrid": 1.1,
-        "Real Betis": 39.0,
-        "Draw": 6.3
+        "Guadalajara": 1.5,
+        "Monterrey": 13.75,
+        "Draw": 3.15
       },
       "Matchbook": {
-        "Atlético Madrid": 1.2,
-        "Real Betis": 60.0,
-        "Draw": 6.6
+        "Guadalajara": 1.51,
+        "Monterrey": 11.5,
+        "Draw": 3.9
       },
-      "Coolbet": {
-        "Atlético Madrid": 1.16,
-        "Real Betis": 50.0,
-        "Draw": 6.5
-      }
-    },
-    "8d1d5f61668e6dc81c86d25d541c77e4:h2h": {
-      "Betsson": {
-        "Girona FC": 1.05,
-        "Real Valladolid CF": 65.0,
-        "Draw": 7.7
+      "PMU (FR)": {
+        "Guadalajara": 1.35,
+        "Monterrey": 8.0,
+        "Draw": 2.9
       },
-      "Unibet (FR)": {
-        "Girona FC": 1.04,
-        "Real Valladolid CF": 80.0,
-        "Draw": 4.75
+      "LeoVegas (SE)": {
+        "Guadalajara": 1.43,
+        "Monterrey": 8.5,
+        "Draw": 3.05
       },
-      "Nordic Bet": {
-        "Girona FC": 1.04,
-        "Real Valladolid CF": 65.0,
-        "Draw": 8.2
+      "Unibet (NL)": {
+        "Guadalajara": 1.49,
+        "Monterrey": 9.5,
+        "Draw": 3.3
       },
-      "Betclic (FR)": {
-        "Girona FC": 1.01,
-        "Real Valladolid CF": 175.0,
-        "Draw": 7.0
-      },
-      "Winamax (DE)": {
-        "Girona FC": 1.05,
-        "Real Valladolid CF": 65.0,
-        "Draw": 8.0
-      },
-      "Winamax (FR)": {
-        "Girona FC": 1.04,
-        "Real Valladolid CF": 65.0,
-        "Draw": 7.5
+      "Unibet (SE)": {
+        "Guadalajara": 1.5,
+        "Monterrey": 9.5,
+        "Draw": 3.25
       },
       "Marathon Bet": {
-        "Girona FC": 1.02,
-        "Real Valladolid CF": 51.0,
-        "Draw": 9.4
+        "Guadalajara": 1.44,
+        "Monterrey": 10.0,
+        "Draw": 3.24
+      },
+      "Nordic Bet": {
+        "Guadalajara": 1.45,
+        "Monterrey": 9.6,
+        "Draw": 3.3
+      },
+      "Betsson": {
+        "Guadalajara": 1.45,
+        "Monterrey": 10.5,
+        "Draw": 3.2
+      }
+    },
+    "d84bf17ca31482b6b20feaa5aa30a394:h2h": {
+      "Betfair": {
+        "Abha Club": 3.25,
+        "Al-Kholood": 2.32,
+        "Draw": 3.5
+      },
+      "888sport": {
+        "Abha Club": 2.9,
+        "Al-Kholood": 2.15,
+        "Draw": 3.1
+      },
+      "Unibet (NL)": {
+        "Abha Club": 2.95,
+        "Al-Kholood": 2.2,
+        "Draw": 3.3
+      },
+      "LeoVegas (SE)": {
+        "Abha Club": 2.88,
+        "Al-Kholood": 2.14,
+        "Draw": 3.2
+      },
+      "PMU (FR)": {
+        "Abha Club": 2.8,
+        "Al-Kholood": 2.07,
+        "Draw": 3.1
+      },
+      "1xBet": {
+        "Abha Club": 2.98,
+        "Al-Kholood": 2.28,
+        "Draw": 3.38
+      },
+      "Unibet (SE)": {
+        "Abha Club": 2.95,
+        "Al-Kholood": 2.2,
+        "Draw": 3.3
+      },
+      "William Hill": {
+        "Abha Club": 2.9,
+        "Al-Kholood": 2.15,
+        "Draw": 3.1
+      },
+      "Unibet (FR)": {
+        "Abha Club": 2.65,
+        "Al-Kholood": 2.2,
+        "Draw": 3.1
+      },
+      "Betclic (FR)": {
+        "Abha Club": 3.02,
+        "Al-Kholood": 2.05,
+        "Draw": 3.42
+      },
+      "Winamax (DE)": {
+        "Abha Club": 2.85,
+        "Al-Kholood": 2.1,
+        "Draw": 3.65
+      },
+      "Winamax (FR)": {
+        "Abha Club": 2.8,
+        "Al-Kholood": 2.05,
+        "Draw": 3.55
+      },
+      "Tipico": {
+        "Abha Club": 3.1,
+        "Al-Kholood": 2.1,
+        "Draw": 3.4
+      },
+      "Pinnacle": {
+        "Abha Club": 3.2,
+        "Al-Kholood": 2.24,
+        "Draw": 3.46
+      }
+    },
+    "102c3c9356ec9be6892ac45b6bf1dd84:h2h": {
+      "Unibet (NL)": {
+        "Burgos CF": 1.81,
+        "Cádiz CF": 4.2,
+        "Draw": 3.35
+      },
+      "LeoVegas (SE)": {
+        "Burgos CF": 1.76,
+        "Cádiz CF": 4.0,
+        "Draw": 3.25
+      },
+      "Unibet (SE)": {
+        "Burgos CF": 1.81,
+        "Cádiz CF": 4.2,
+        "Draw": 3.35
+      },
+      "PMU (FR)": {
+        "Burgos CF": 1.7,
+        "Cádiz CF": 3.9,
+        "Draw": 3.15
+      },
+      "Unibet (FR)": {
+        "Burgos CF": 1.78,
+        "Cádiz CF": 3.65,
+        "Draw": 3.1
+      },
+      "Nordic Bet": {
+        "Burgos CF": 1.95,
+        "Cádiz CF": 3.8,
+        "Draw": 3.2
+      },
+      "Betclic (FR)": {
+        "Burgos CF": 1.8,
+        "Cádiz CF": 3.78,
+        "Draw": 3.15
+      },
+      "Betsson": {
+        "Burgos CF": 1.95,
+        "Cádiz CF": 3.8,
+        "Draw": 3.2
+      },
+      "Codere (IT)": {
+        "Burgos CF": 1.93,
+        "Cádiz CF": 3.75,
+        "Draw": 3.2
+      },
+      "Winamax (DE)": {
+        "Burgos CF": 1.92,
+        "Cádiz CF": 3.65,
+        "Draw": 3.3
+      },
+      "Winamax (FR)": {
+        "Burgos CF": 1.86,
+        "Cádiz CF": 3.45,
+        "Draw": 3.1
+      },
+      "1xBet": {
+        "Burgos CF": 1.95,
+        "Cádiz CF": 4.04,
+        "Draw": 3.55
+      },
+      "Pinnacle": {
+        "Burgos CF": 2.02,
+        "Cádiz CF": 4.03,
+        "Draw": 3.4
+      },
+      "Tipico": {
+        "Burgos CF": 1.8,
+        "Cádiz CF": 4.0,
+        "Draw": 3.3
+      },
+      "BetOnline.ag": {
+        "Burgos CF": 1.99,
+        "Cádiz CF": 4.0,
+        "Draw": 3.25
       },
       "Coolbet": {
-        "Girona FC": 1.06,
-        "Real Valladolid CF": 80.0,
-        "Draw": 8.5
+        "Burgos CF": 1.98,
+        "Cádiz CF": 4.0,
+        "Draw": 3.4
       },
       "Betfair": {
-        "Girona FC": 1.01,
-        "Real Valladolid CF": 6.0,
-        "Draw": 40.0
+        "Burgos CF": 2.08,
+        "Cádiz CF": 4.1,
+        "Draw": 3.45
+      },
+      "Marathon Bet": {
+        "Burgos CF": 1.89,
+        "Cádiz CF": 3.92,
+        "Draw": 3.44
+      },
+      "Matchbook": {
+        "Burgos CF": 2.08,
+        "Cádiz CF": 4.2,
+        "Draw": 3.45
+      },
+      "BetAnything": {
+        "Burgos CF": 1.99,
+        "Cádiz CF": 4.0,
+        "Draw": 3.25
+      }
+    },
+    "3462be3b074af1dfbf0e92b6ff4bb411:h2h": {
+      "Pinnacle": {
+        "Atromitos Athens": 2.23,
+        "Panetolikos Agrinio": 3.56,
+        "Draw": 3.2
+      },
+      "Unibet (FR)": {
+        "Atromitos Athens": 1.94,
+        "Panetolikos Agrinio": 3.2,
+        "Draw": 3.0
+      },
+      "Betsson": {
+        "Atromitos Athens": 2.18,
+        "Panetolikos Agrinio": 3.45,
+        "Draw": 3.2
+      },
+      "Betclic (FR)": {
+        "Atromitos Athens": 2.0,
+        "Panetolikos Agrinio": 3.3,
+        "Draw": 2.98
+      },
+      "Winamax (FR)": {
+        "Atromitos Athens": 2.0,
+        "Panetolikos Agrinio": 3.1,
+        "Draw": 3.05
+      },
+      "Nordic Bet": {
+        "Atromitos Athens": 2.15,
+        "Panetolikos Agrinio": 3.4,
+        "Draw": 3.1
+      },
+      "Winamax (DE)": {
+        "Atromitos Athens": 2.1,
+        "Panetolikos Agrinio": 3.25,
+        "Draw": 3.2
+      },
+      "1xBet": {
+        "Atromitos Athens": 2.15,
+        "Panetolikos Agrinio": 3.37,
+        "Draw": 3.24
+      },
+      "Tipico": {
+        "Atromitos Athens": 2.2,
+        "Panetolikos Agrinio": 3.5,
+        "Draw": 2.8
+      },
+      "Betfair": {
+        "Atromitos Athens": 2.28,
+        "Panetolikos Agrinio": 3.6,
+        "Draw": 3.3
+      },
+      "Coolbet": {
+        "Atromitos Athens": 2.2,
+        "Panetolikos Agrinio": 3.5,
+        "Draw": 3.25
+      },
+      "LeoVegas (SE)": {
+        "Atromitos Athens": 2.15,
+        "Panetolikos Agrinio": 3.0,
+        "Draw": 3.0
+      },
+      "Unibet (NL)": {
+        "Atromitos Athens": 2.28,
+        "Panetolikos Agrinio": 3.15,
+        "Draw": 3.2
+      },
+      "Unibet (SE)": {
+        "Atromitos Athens": 2.28,
+        "Panetolikos Agrinio": 3.15,
+        "Draw": 3.2
+      },
+      "PMU (FR)": {
+        "Atromitos Athens": 2.08,
+        "Panetolikos Agrinio": 2.88,
+        "Draw": 2.9
+      },
+      "Codere (IT)": {
+        "Atromitos Athens": 2.11,
+        "Panetolikos Agrinio": 3.3,
+        "Draw": 3.1
+      },
+      "888sport": {
+        "Atromitos Athens": 2.15,
+        "Panetolikos Agrinio": 3.4,
+        "Draw": 3.0
+      },
+      "BetOnline.ag": {
+        "Atromitos Athens": 2.18,
+        "Panetolikos Agrinio": 3.5,
+        "Draw": 3.1
       }
     }
   },
@@ -3689,84 +3759,60 @@
       "confidence": 200,
       "alert_type": "value",
       "alerted_at": "2026-12-06T21:47:37.980345+00:00"
+    },
+    {
+      "state_key": "dd6f60688fd28286733ae79557024f8d:h2h",
+      "event_id": "dd6f60688fd28286733ae79557024f8d",
+      "sport_key": "soccer",
+      "competition": "Liga MX",
+      "home_team": "Guadalajara",
+      "away_team": "Monterrey",
+      "commence_time": "2026-12-07T02:09:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 3.85,
+      "stake_pct": 3.0,
+      "confidence": 13,
+      "alert_type": "value",
+      "alerted_at": "2026-12-07T03:21:55.594859+00:00"
+    },
+    {
+      "state_key": "dd6f60688fd28286733ae79557024f8d:h2h",
+      "event_id": "dd6f60688fd28286733ae79557024f8d",
+      "sport_key": "soccer",
+      "competition": "Liga MX",
+      "home_team": "Guadalajara",
+      "away_team": "Monterrey",
+      "commence_time": "2026-12-07T02:09:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Monterrey",
+      "odds_at_alert": 13.75,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-12-07T03:21:56.069205+00:00"
+    },
+    {
+      "state_key": "dd6f60688fd28286733ae79557024f8d:h2h",
+      "event_id": "dd6f60688fd28286733ae79557024f8d",
+      "sport_key": "soccer",
+      "competition": "Liga MX",
+      "home_team": "Guadalajara",
+      "away_team": "Monterrey",
+      "commence_time": "2026-12-07T02:09:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 3.9,
+      "stake_pct": 3.0,
+      "confidence": 14,
+      "alert_type": "value",
+      "alerted_at": "2026-12-07T03:21:56.561735+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Betclic (FR)|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Betclic (FR)|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Betfair|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Betfair|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Betsson|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Betsson|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Coolbet|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Coolbet|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|LeoVegas (SE)|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|LeoVegas (SE)|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Marathon Bet|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Marathon Bet|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Matchbook|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Matchbook|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Nordic Bet|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Nordic Bet|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|PMU (FR)|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|PMU (FR)|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Tipico|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Tipico|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Unibet (NL)|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Unibet (NL)|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Unibet (SE)|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Unibet (SE)|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Winamax (DE)|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Winamax (DE)|Real Betis",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Winamax (FR)|Draw",
-    "24d5861f7f820bd4e070deaaa063fac9:h2h|Winamax (FR)|Real Betis",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|888sport|Marseille",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|888sport|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Betclic (FR)|Draw",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Betclic (FR)|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Betsson|Marseille",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Betsson|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Coolbet|Marseille",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Coolbet|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|LeoVegas (SE)|Marseille",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|LeoVegas (SE)|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Nordic Bet|Marseille",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Nordic Bet|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|PMU (FR)|Marseille",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|PMU (FR)|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Tipico|Draw",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Tipico|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Unibet (FR)|Marseille",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Unibet (FR)|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Unibet (NL)|Marseille",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Unibet (NL)|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Unibet (SE)|Marseille",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Unibet (SE)|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Winamax (DE)|Marseille",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Winamax (DE)|Nice",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Winamax (FR)|Marseille",
-    "2c07c0c3ca22cd045e140f4054b91323:h2h|Winamax (FR)|Nice",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|888sport|Draw",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|888sport|Parma",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Betclic (FR)|Draw",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Betclic (FR)|Parma",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Betfair|Draw",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Betfair|Parma",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Betsson|Draw",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Betsson|Parma",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Coolbet|Draw",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Coolbet|Parma",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|MyBookie.ag|Draw",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Nordic Bet|Draw",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Nordic Bet|Parma",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Tipico|Draw",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Tipico|Parma",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Unibet (FR)|Draw",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Unibet (FR)|Parma",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Winamax (DE)|Draw",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Winamax (DE)|Parma",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Winamax (FR)|Draw",
-    "c392b1fa1b32963c5daf3a415a0dfc2a:h2h|Winamax (FR)|Parma"
+    "dd6f60688fd28286733ae79557024f8d:h2h|Betfair|Draw",
+    "dd6f60688fd28286733ae79557024f8d:h2h|Coolbet|Monterrey",
+    "dd6f60688fd28286733ae79557024f8d:h2h|Matchbook|Draw"
   ]
 }
