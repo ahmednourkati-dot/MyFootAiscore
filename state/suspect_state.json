@@ -1,169 +1,92 @@
 {
   "snapshots": {
-    "dd6f60688fd28286733ae79557024f8d:h2h": {
-      "888sport": {
-        "Guadalajara": 1.4,
-        "Monterrey": 9.5,
-        "Draw": 3.0
-      },
-      "Betfair": {
-        "Guadalajara": 1.51,
-        "Monterrey": 11.0,
-        "Draw": 3.85
-      },
-      "Betclic (FR)": {
-        "Guadalajara": 1.39,
-        "Monterrey": 8.75,
-        "Draw": 3.08
-      },
-      "Pinnacle": {
-        "Guadalajara": 1.5,
-        "Monterrey": 11.94,
-        "Draw": 3.21
-      },
-      "Coolbet": {
-        "Guadalajara": 1.5,
-        "Monterrey": 13.75,
-        "Draw": 3.15
-      },
-      "Matchbook": {
-        "Guadalajara": 1.51,
-        "Monterrey": 11.5,
-        "Draw": 3.9
-      },
-      "PMU (FR)": {
-        "Guadalajara": 1.35,
-        "Monterrey": 8.0,
-        "Draw": 2.9
-      },
-      "LeoVegas (SE)": {
-        "Guadalajara": 1.43,
-        "Monterrey": 8.5,
-        "Draw": 3.05
-      },
-      "Unibet (NL)": {
-        "Guadalajara": 1.49,
-        "Monterrey": 9.5,
-        "Draw": 3.3
-      },
-      "Unibet (SE)": {
-        "Guadalajara": 1.5,
-        "Monterrey": 9.5,
-        "Draw": 3.25
-      },
-      "Marathon Bet": {
-        "Guadalajara": 1.44,
-        "Monterrey": 10.0,
-        "Draw": 3.24
-      },
-      "Nordic Bet": {
-        "Guadalajara": 1.45,
-        "Monterrey": 9.6,
-        "Draw": 3.3
-      },
-      "Betsson": {
-        "Guadalajara": 1.45,
-        "Monterrey": 10.5,
-        "Draw": 3.2
-      }
-    },
     "d84bf17ca31482b6b20feaa5aa30a394:h2h": {
       "Betfair": {
-        "Abha Club": 3.25,
-        "Al-Kholood": 2.32,
-        "Draw": 3.5
+        "Abha Club": 5.2,
+        "Al-Kholood": 3.7,
+        "Draw": 1.81
       },
       "888sport": {
-        "Abha Club": 2.9,
-        "Al-Kholood": 2.15,
-        "Draw": 3.1
+        "Abha Club": 4.0,
+        "Al-Kholood": 3.1,
+        "Draw": 1.7
       },
       "Unibet (NL)": {
-        "Abha Club": 2.95,
-        "Al-Kholood": 2.2,
-        "Draw": 3.3
+        "Abha Club": 5.25,
+        "Al-Kholood": 2.63,
+        "Draw": 1.8
       },
       "LeoVegas (SE)": {
-        "Abha Club": 2.88,
-        "Al-Kholood": 2.14,
-        "Draw": 3.2
+        "Abha Club": 5.2,
+        "Al-Kholood": 2.6,
+        "Draw": 1.78
       },
       "PMU (FR)": {
-        "Abha Club": 2.8,
-        "Al-Kholood": 2.07,
-        "Draw": 3.1
-      },
-      "1xBet": {
-        "Abha Club": 2.98,
-        "Al-Kholood": 2.28,
-        "Draw": 3.38
+        "Abha Club": 4.75,
+        "Al-Kholood": 2.55,
+        "Draw": 1.66
       },
       "Unibet (SE)": {
-        "Abha Club": 2.95,
-        "Al-Kholood": 2.2,
-        "Draw": 3.3
+        "Abha Club": 5.4,
+        "Al-Kholood": 2.75,
+        "Draw": 1.88
       },
       "William Hill": {
-        "Abha Club": 2.9,
-        "Al-Kholood": 2.15,
-        "Draw": 3.1
+        "Abha Club": 4.0,
+        "Al-Kholood": 3.1,
+        "Draw": 1.7
       },
       "Unibet (FR)": {
-        "Abha Club": 2.65,
-        "Al-Kholood": 2.2,
-        "Draw": 3.1
+        "Abha Club": 4.2,
+        "Al-Kholood": 3.15,
+        "Draw": 1.6
       },
       "Betclic (FR)": {
-        "Abha Club": 3.02,
-        "Al-Kholood": 2.05,
-        "Draw": 3.42
+        "Abha Club": 4.25,
+        "Al-Kholood": 3.3,
+        "Draw": 1.6
       },
       "Winamax (DE)": {
-        "Abha Club": 2.85,
-        "Al-Kholood": 2.1,
-        "Draw": 3.65
+        "Abha Club": 4.2,
+        "Al-Kholood": 3.25,
+        "Draw": 1.7
       },
       "Winamax (FR)": {
-        "Abha Club": 2.8,
-        "Al-Kholood": 2.05,
-        "Draw": 3.55
+        "Abha Club": 4.2,
+        "Al-Kholood": 3.25,
+        "Draw": 1.64
       },
       "Tipico": {
-        "Abha Club": 3.1,
-        "Al-Kholood": 2.1,
-        "Draw": 3.4
-      },
-      "Pinnacle": {
-        "Abha Club": 3.2,
-        "Al-Kholood": 2.24,
-        "Draw": 3.46
+        "Abha Club": 5.0,
+        "Al-Kholood": 3.2,
+        "Draw": 1.7
       }
     },
     "102c3c9356ec9be6892ac45b6bf1dd84:h2h": {
       "Unibet (NL)": {
-        "Burgos CF": 1.81,
-        "Cádiz CF": 4.2,
-        "Draw": 3.35
+        "Burgos CF": 1.83,
+        "Cádiz CF": 4.4,
+        "Draw": 3.4
       },
       "LeoVegas (SE)": {
-        "Burgos CF": 1.76,
-        "Cádiz CF": 4.0,
+        "Burgos CF": 1.75,
+        "Cádiz CF": 4.1,
         "Draw": 3.25
       },
       "Unibet (SE)": {
-        "Burgos CF": 1.81,
-        "Cádiz CF": 4.2,
-        "Draw": 3.35
+        "Burgos CF": 1.83,
+        "Cádiz CF": 4.4,
+        "Draw": 3.4
       },
       "PMU (FR)": {
-        "Burgos CF": 1.7,
-        "Cádiz CF": 3.9,
-        "Draw": 3.15
+        "Burgos CF": 1.68,
+        "Cádiz CF": 4.0,
+        "Draw": 3.1
       },
       "Unibet (FR)": {
-        "Burgos CF": 1.78,
-        "Cádiz CF": 3.65,
-        "Draw": 3.1
+        "Burgos CF": 1.77,
+        "Cádiz CF": 3.7,
+        "Draw": 3.0
       },
       "Nordic Bet": {
         "Burgos CF": 1.95,
@@ -171,9 +94,9 @@
         "Draw": 3.2
       },
       "Betclic (FR)": {
-        "Burgos CF": 1.8,
-        "Cádiz CF": 3.78,
-        "Draw": 3.15
+        "Burgos CF": 1.85,
+        "Cádiz CF": 3.6,
+        "Draw": 3.12
       },
       "Betsson": {
         "Burgos CF": 1.95,
@@ -186,34 +109,39 @@
         "Draw": 3.2
       },
       "Winamax (DE)": {
-        "Burgos CF": 1.92,
+        "Burgos CF": 1.86,
+        "Cádiz CF": 3.75,
+        "Draw": 3.4
+      },
+      "Winamax (FR)": {
+        "Burgos CF": 1.82,
         "Cádiz CF": 3.65,
         "Draw": 3.3
       },
-      "Winamax (FR)": {
-        "Burgos CF": 1.86,
-        "Cádiz CF": 3.45,
-        "Draw": 3.1
-      },
       "1xBet": {
-        "Burgos CF": 1.95,
+        "Burgos CF": 2.02,
         "Cádiz CF": 4.04,
-        "Draw": 3.55
+        "Draw": 3.23
       },
       "Pinnacle": {
         "Burgos CF": 2.02,
-        "Cádiz CF": 4.03,
-        "Draw": 3.4
+        "Cádiz CF": 4.12,
+        "Draw": 3.39
       },
       "Tipico": {
         "Burgos CF": 1.8,
         "Cádiz CF": 4.0,
         "Draw": 3.3
       },
+      "William Hill": {
+        "Burgos CF": 1.95,
+        "Cádiz CF": 3.9,
+        "Draw": 3.1
+      },
       "BetOnline.ag": {
-        "Burgos CF": 1.99,
-        "Cádiz CF": 4.0,
-        "Draw": 3.25
+        "Burgos CF": 1.93,
+        "Cádiz CF": 4.1,
+        "Draw": 3.35
       },
       "Coolbet": {
         "Burgos CF": 1.98,
@@ -221,8 +149,8 @@
         "Draw": 3.4
       },
       "Betfair": {
-        "Burgos CF": 2.08,
-        "Cádiz CF": 4.1,
+        "Burgos CF": 2.06,
+        "Cádiz CF": 4.3,
         "Draw": 3.45
       },
       "Marathon Bet": {
@@ -231,106 +159,218 @@
         "Draw": 3.44
       },
       "Matchbook": {
-        "Burgos CF": 2.08,
-        "Cádiz CF": 4.2,
+        "Burgos CF": 2.06,
+        "Cádiz CF": 4.3,
         "Draw": 3.45
       },
       "BetAnything": {
-        "Burgos CF": 1.99,
-        "Cádiz CF": 4.0,
-        "Draw": 3.25
+        "Burgos CF": 1.93,
+        "Cádiz CF": 4.1,
+        "Draw": 3.35
       }
     },
     "3462be3b074af1dfbf0e92b6ff4bb411:h2h": {
       "Pinnacle": {
-        "Atromitos Athens": 2.23,
-        "Panetolikos Agrinio": 3.56,
-        "Draw": 3.2
-      },
-      "Unibet (FR)": {
-        "Atromitos Athens": 1.94,
-        "Panetolikos Agrinio": 3.2,
-        "Draw": 3.0
-      },
-      "Betsson": {
-        "Atromitos Athens": 2.18,
-        "Panetolikos Agrinio": 3.45,
-        "Draw": 3.2
-      },
-      "Betclic (FR)": {
-        "Atromitos Athens": 2.0,
-        "Panetolikos Agrinio": 3.3,
+        "Atromitos Athens": 2.35,
+        "Panetolikos Agrinio": 3.63,
         "Draw": 2.98
       },
-      "Winamax (FR)": {
+      "Unibet (FR)": {
         "Atromitos Athens": 2.0,
-        "Panetolikos Agrinio": 3.1,
+        "Panetolikos Agrinio": 3.15,
+        "Draw": 2.9
+      },
+      "Betsson": {
+        "Atromitos Athens": 2.28,
+        "Panetolikos Agrinio": 3.45,
         "Draw": 3.05
       },
+      "Betclic (FR)": {
+        "Atromitos Athens": 2.17,
+        "Panetolikos Agrinio": 3.3,
+        "Draw": 2.83
+      },
+      "Winamax (FR)": {
+        "Atromitos Athens": 2.1,
+        "Panetolikos Agrinio": 3.05,
+        "Draw": 2.9
+      },
       "Nordic Bet": {
-        "Atromitos Athens": 2.15,
+        "Atromitos Athens": 2.22,
+        "Panetolikos Agrinio": 3.35,
+        "Draw": 2.95
+      },
+      "Winamax (DE)": {
+        "Atromitos Athens": 2.2,
+        "Panetolikos Agrinio": 3.2,
+        "Draw": 3.05
+      },
+      "1xBet": {
+        "Atromitos Athens": 2.22,
+        "Panetolikos Agrinio": 3.46,
+        "Draw": 3.02
+      },
+      "Tipico": {
+        "Atromitos Athens": 2.25,
+        "Panetolikos Agrinio": 3.6,
+        "Draw": 2.65
+      },
+      "Betfair": {
+        "Atromitos Athens": 2.36,
+        "Panetolikos Agrinio": 3.75,
+        "Draw": 3.1
+      },
+      "Coolbet": {
+        "Atromitos Athens": 2.3,
         "Panetolikos Agrinio": 3.4,
         "Draw": 3.1
       },
-      "Winamax (DE)": {
-        "Atromitos Athens": 2.1,
-        "Panetolikos Agrinio": 3.25,
-        "Draw": 3.2
-      },
-      "1xBet": {
-        "Atromitos Athens": 2.15,
-        "Panetolikos Agrinio": 3.37,
-        "Draw": 3.24
-      },
-      "Tipico": {
-        "Atromitos Athens": 2.2,
-        "Panetolikos Agrinio": 3.5,
-        "Draw": 2.8
-      },
-      "Betfair": {
-        "Atromitos Athens": 2.28,
-        "Panetolikos Agrinio": 3.6,
-        "Draw": 3.3
-      },
-      "Coolbet": {
-        "Atromitos Athens": 2.2,
-        "Panetolikos Agrinio": 3.5,
-        "Draw": 3.25
-      },
       "LeoVegas (SE)": {
-        "Atromitos Athens": 2.15,
+        "Atromitos Athens": 2.16,
         "Panetolikos Agrinio": 3.0,
-        "Draw": 3.0
+        "Draw": 2.95
       },
       "Unibet (NL)": {
         "Atromitos Athens": 2.28,
         "Panetolikos Agrinio": 3.15,
-        "Draw": 3.2
+        "Draw": 3.15
       },
       "Unibet (SE)": {
         "Atromitos Athens": 2.28,
         "Panetolikos Agrinio": 3.15,
-        "Draw": 3.2
+        "Draw": 3.15
       },
       "PMU (FR)": {
-        "Atromitos Athens": 2.08,
+        "Atromitos Athens": 2.1,
         "Panetolikos Agrinio": 2.88,
-        "Draw": 2.9
+        "Draw": 2.88
       },
       "Codere (IT)": {
-        "Atromitos Athens": 2.11,
-        "Panetolikos Agrinio": 3.3,
-        "Draw": 3.1
+        "Atromitos Athens": 2.21,
+        "Panetolikos Agrinio": 3.25,
+        "Draw": 2.95
       },
       "888sport": {
-        "Atromitos Athens": 2.15,
-        "Panetolikos Agrinio": 3.4,
-        "Draw": 3.0
+        "Atromitos Athens": 2.3,
+        "Panetolikos Agrinio": 3.25,
+        "Draw": 2.9
       },
       "BetOnline.ag": {
-        "Atromitos Athens": 2.18,
-        "Panetolikos Agrinio": 3.5,
+        "Atromitos Athens": 2.3,
+        "Panetolikos Agrinio": 3.55,
+        "Draw": 2.88
+      }
+    },
+    "151b28716c53b3d5493e572e3825abb9:h2h": {
+      "Nordic Bet": {
+        "Goztepe": 2.67,
+        "Kasimpasa SK": 2.55,
+        "Draw": 3.2
+      },
+      "Betsson": {
+        "Goztepe": 2.68,
+        "Kasimpasa SK": 2.55,
+        "Draw": 3.2
+      },
+      "Unibet (FR)": {
+        "Goztepe": 2.65,
+        "Kasimpasa SK": 2.25,
+        "Draw": 3.2
+      },
+      "Winamax (FR)": {
+        "Goztepe": 2.45,
+        "Kasimpasa SK": 2.4,
         "Draw": 3.1
+      },
+      "1xBet": {
+        "Goztepe": 2.76,
+        "Kasimpasa SK": 2.58,
+        "Draw": 3.56
+      },
+      "888sport": {
+        "Goztepe": 2.62,
+        "Kasimpasa SK": 2.5,
+        "Draw": 3.25
+      },
+      "Marathon Bet": {
+        "Goztepe": 2.65,
+        "Kasimpasa SK": 2.47,
+        "Draw": 3.42
+      },
+      "Winamax (DE)": {
+        "Goztepe": 2.55,
+        "Kasimpasa SK": 2.5,
+        "Draw": 3.25
+      },
+      "Betclic (FR)": {
+        "Goztepe": 2.62,
+        "Kasimpasa SK": 2.35,
+        "Draw": 3.2
+      },
+      "Codere (IT)": {
+        "Goztepe": 2.75,
+        "Kasimpasa SK": 2.5,
+        "Draw": 3.25
+      },
+      "Pinnacle": {
+        "Goztepe": 2.83,
+        "Kasimpasa SK": 2.65,
+        "Draw": 3.35
+      },
+      "Unibet (NL)": {
+        "Goztepe": 2.8,
+        "Kasimpasa SK": 2.43,
+        "Draw": 3.4
+      },
+      "PMU (FR)": {
+        "Goztepe": 2.63,
+        "Kasimpasa SK": 2.3,
+        "Draw": 3.2
+      },
+      "Unibet (SE)": {
+        "Goztepe": 2.8,
+        "Kasimpasa SK": 2.43,
+        "Draw": 3.4
+      },
+      "Coolbet": {
+        "Goztepe": 2.7,
+        "Kasimpasa SK": 2.55,
+        "Draw": 3.4
+      },
+      "LeoVegas (SE)": {
+        "Goztepe": 2.7,
+        "Kasimpasa SK": 2.35,
+        "Draw": 3.25
+      },
+      "Tipico": {
+        "Goztepe": 2.7,
+        "Kasimpasa SK": 2.45,
+        "Draw": 3.4
+      },
+      "GTbets": {
+        "Goztepe": 2.67,
+        "Kasimpasa SK": 2.52,
+        "Draw": 3.46
+      },
+      "Betfair": {
+        "Goztepe": 2.86,
+        "Kasimpasa SK": 2.68,
+        "Draw": 3.5
+      },
+      "BetOnline.ag": {
+        "Goztepe": 2.73,
+        "Kasimpasa SK": 2.6,
+        "Draw": 3.35
+      },
+      "Matchbook": {
+        "Goztepe": 2.86,
+        "Kasimpasa SK": 2.68,
+        "Draw": 3.5
+      },
+      "William Hill": {
+        "Goztepe": 2.62,
+        "Kasimpasa SK": 2.5,
+        "Draw": 3.25
       }
     }
   },
@@ -3810,9 +3850,5 @@
     }
   ],
   "results_history": [],
-  "value_alerted": [
-    "dd6f60688fd28286733ae79557024f8d:h2h|Betfair|Draw",
-    "dd6f60688fd28286733ae79557024f8d:h2h|Coolbet|Monterrey",
-    "dd6f60688fd28286733ae79557024f8d:h2h|Matchbook|Draw"
-  ]
+  "value_alerted": []
 }
