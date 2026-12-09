@@ -1,426 +1,396 @@
 {
   "snapshots": {
-    "0da97ff00aab5214a380b8f0b487e59f:h2h": {
-      "Unibet (FR)": {
-        "Benevento": 1.39,
-        "Padova": 5.4,
-        "Draw": 3.85
+    "6b005c6f652c952cf103cebe389a3de4:h2h": {
+      "Pinnacle": {
+        "Gwangju FC": 2.65,
+        "Seoul E-Land FC": 2.77,
+        "Draw": 3.36
       },
-      "Unibet (NL)": {
-        "Benevento": 1.42,
-        "Padova": 6.25,
-        "Draw": 4.25
+      "Marathon Bet": {
+        "Gwangju FC": 2.57,
+        "Seoul E-Land FC": 2.65,
+        "Draw": 3.24
+      },
+      "Unibet (FR)": {
+        "Gwangju FC": 2.25,
+        "Seoul E-Land FC": 2.5,
+        "Draw": 3.05
+      },
+      "Betsson": {
+        "Gwangju FC": 2.52,
+        "Seoul E-Land FC": 2.62,
+        "Draw": 3.15
+      },
+      "1xBet": {
+        "Gwangju FC": 2.57,
+        "Seoul E-Land FC": 2.65,
+        "Draw": 3.24
       },
       "Nordic Bet": {
-        "Benevento": 1.49,
-        "Padova": 5.9,
-        "Draw": 4.05
+        "Gwangju FC": 2.52,
+        "Seoul E-Land FC": 2.62,
+        "Draw": 3.15
       },
-      "PMU (FR)": {
-        "Benevento": 1.34,
-        "Padova": 6.0,
+      "Betclic (FR)": {
+        "Gwangju FC": 2.43,
+        "Seoul E-Land FC": 2.57,
+        "Draw": 3.13
+      },
+      "Winamax (FR)": {
+        "Gwangju FC": 2.4,
+        "Seoul E-Land FC": 2.45,
+        "Draw": 3.1
+      },
+      "Winamax (DE)": {
+        "Gwangju FC": 2.5,
+        "Seoul E-Land FC": 2.55,
+        "Draw": 3.25
+      },
+      "William Hill": {
+        "Gwangju FC": 2.5,
+        "Seoul E-Land FC": 2.62,
+        "Draw": 3.1
+      }
+    },
+    "8742d72bd33f03a724809542a766f7d4:h2h": {
+      "GTbets": {
+        "Como": 2.54,
+        "Real Betis": 2.58,
+        "Draw": 3.63
+      },
+      "Unibet (FR)": {
+        "Como": 2.5,
+        "Real Betis": 2.35,
+        "Draw": 3.55
+      },
+      "Winamax (DE)": {
+        "Como": 2.45,
+        "Real Betis": 2.4,
+        "Draw": 3.8
+      },
+      "Betsson": {
+        "Como": 2.62,
+        "Real Betis": 2.52,
+        "Draw": 3.65
+      },
+      "Nordic Bet": {
+        "Como": 2.65,
+        "Real Betis": 2.55,
+        "Draw": 3.7
+      },
+      "Marathon Bet": {
+        "Como": 2.59,
+        "Real Betis": 2.6,
+        "Draw": 3.82
+      },
+      "MyBookie.ag": {
+        "Como": 2.57,
+        "Real Betis": 2.49,
+        "Draw": 3.7
+      },
+      "Codere (IT)": {
+        "Como": 2.6,
+        "Real Betis": 2.5,
+        "Draw": 3.6
+      },
+      "Winamax (FR)": {
+        "Como": 2.4,
+        "Real Betis": 2.35,
+        "Draw": 3.7
+      },
+      "Betclic (FR)": {
+        "Como": 2.42,
+        "Real Betis": 2.53,
         "Draw": 4.0
       },
       "1xBet": {
-        "Benevento": 1.48,
-        "Padova": 6.42,
-        "Draw": 4.2
-      },
-      "Unibet (SE)": {
-        "Benevento": 1.42,
-        "Padova": 6.25,
-        "Draw": 4.25
-      },
-      "Betsson": {
-        "Benevento": 1.49,
-        "Padova": 5.9,
-        "Draw": 4.05
-      },
-      "Betclic (FR)": {
-        "Benevento": 1.43,
-        "Padova": 5.25,
-        "Draw": 3.98
-      },
-      "LeoVegas (SE)": {
-        "Benevento": 1.4,
-        "Padova": 6.1,
-        "Draw": 4.1
-      },
-      "Winamax (DE)": {
-        "Benevento": 1.48,
-        "Padova": 5.5,
-        "Draw": 4.2
-      },
-      "Winamax (FR)": {
-        "Benevento": 1.44,
-        "Padova": 5.1,
-        "Draw": 3.95
-      },
-      "Coolbet": {
-        "Benevento": 1.52,
-        "Padova": 6.5,
-        "Draw": 4.2
-      },
-      "BetOnline.ag": {
-        "Benevento": 1.52,
-        "Padova": 5.9,
-        "Draw": 4.1
-      },
-      "Matchbook": {
-        "Benevento": 1.57,
-        "Padova": 6.8,
-        "Draw": 4.3
-      },
-      "Pinnacle": {
-        "Benevento": 1.55,
-        "Padova": 6.41,
-        "Draw": 4.31
-      },
-      "Marathon Bet": {
-        "Benevento": 1.47,
-        "Padova": 6.4,
-        "Draw": 4.2
-      },
-      "Betfair": {
-        "Benevento": 1.57,
-        "Padova": 6.8,
-        "Draw": 4.3
-      },
-      "Tipico": {
-        "Benevento": 1.42,
-        "Padova": 6.0,
-        "Draw": 4.2
-      },
-      "Codere (IT)": {
-        "Benevento": 1.53,
-        "Padova": 6.0,
-        "Draw": 4.1
+        "Como": 2.63,
+        "Real Betis": 2.64,
+        "Draw": 3.88
       },
       "888sport": {
-        "Benevento": 1.53,
-        "Padova": 5.75,
-        "Draw": 3.9
-      },
-      "William Hill": {
-        "Benevento": 1.53,
-        "Padova": 5.8,
-        "Draw": 3.9
-      }
-    },
-    "5b4e1e4f77c3839a764c7143d4b87b00:h2h": {
-      "Unibet (FR)": {
-        "Carrarese": 2.45,
-        "Pisa": 2.35,
-        "Draw": 3.0
-      },
-      "LeoVegas (SE)": {
-        "Carrarese": 2.7,
-        "Pisa": 2.3,
-        "Draw": 3.15
-      },
-      "PMU (FR)": {
-        "Carrarese": 2.6,
-        "Pisa": 2.2,
-        "Draw": 3.0
-      },
-      "William Hill": {
-        "Carrarese": 2.62,
-        "Pisa": 2.7,
-        "Draw": 2.9
-      },
-      "888sport": {
-        "Carrarese": 2.62,
-        "Pisa": 2.7,
-        "Draw": 2.9
-      },
-      "Betsson": {
-        "Carrarese": 2.65,
-        "Pisa": 2.55,
-        "Draw": 3.1
-      },
-      "Winamax (DE)": {
-        "Carrarese": 2.6,
-        "Pisa": 2.5,
-        "Draw": 3.2
-      },
-      "Nordic Bet": {
-        "Carrarese": 2.65,
-        "Pisa": 2.55,
-        "Draw": 3.1
-      },
-      "1xBet": {
-        "Carrarese": 2.7,
-        "Pisa": 2.58,
-        "Draw": 3.15
-      },
-      "Unibet (SE)": {
-        "Carrarese": 2.85,
-        "Pisa": 2.4,
-        "Draw": 3.3
-      },
-      "Unibet (NL)": {
-        "Carrarese": 2.85,
-        "Pisa": 2.4,
-        "Draw": 3.3
-      },
-      "Winamax (FR)": {
-        "Carrarese": 2.5,
-        "Pisa": 2.4,
-        "Draw": 3.05
-      },
-      "Betclic (FR)": {
-        "Carrarese": 2.57,
-        "Pisa": 2.5,
-        "Draw": 3.02
-      },
-      "Coolbet": {
-        "Carrarese": 2.75,
-        "Pisa": 2.65,
-        "Draw": 3.15
-      },
-      "Marathon Bet": {
-        "Carrarese": 2.7,
-        "Pisa": 2.58,
-        "Draw": 3.15
-      },
-      "Betfair": {
-        "Carrarese": 2.84,
-        "Pisa": 2.82,
-        "Draw": 3.25
-      },
-      "Matchbook": {
-        "Carrarese": 2.86,
-        "Pisa": 2.82,
-        "Draw": 3.25
-      },
-      "Pinnacle": {
-        "Carrarese": 2.83,
-        "Pisa": 2.8,
-        "Draw": 3.12
-      },
-      "Tipico": {
-        "Carrarese": 2.75,
-        "Pisa": 2.65,
-        "Draw": 2.75
-      },
-      "Codere (IT)": {
-        "Carrarese": 2.8,
-        "Pisa": 2.65,
-        "Draw": 3.1
-      }
-    },
-    "ba59a38c920baa3a944056d346f645ba:h2h": {
-      "Coolbet": {
-        "Mantova": 2.12,
-        "Vicenza": 3.3,
-        "Draw": 3.5
-      },
-      "William Hill": {
-        "Mantova": 2.05,
-        "Vicenza": 3.25,
-        "Draw": 3.3
-      },
-      "PMU (FR)": {
-        "Mantova": 2.02,
-        "Vicenza": 2.8,
-        "Draw": 3.1
-      },
-      "888sport": {
-        "Mantova": 2.05,
-        "Vicenza": 3.25,
-        "Draw": 3.3
-      },
-      "Nordic Bet": {
-        "Mantova": 2.05,
-        "Vicenza": 3.25,
-        "Draw": 3.35
-      },
-      "Betsson": {
-        "Mantova": 2.05,
-        "Vicenza": 3.25,
-        "Draw": 3.35
-      },
-      "Winamax (DE)": {
-        "Mantova": 2.05,
-        "Vicenza": 3.15,
-        "Draw": 3.45
-      },
-      "Unibet (SE)": {
-        "Mantova": 2.2,
-        "Vicenza": 3.05,
-        "Draw": 3.4
-      },
-      "1xBet": {
-        "Mantova": 2.09,
-        "Vicenza": 3.29,
-        "Draw": 3.48
-      },
-      "Unibet (NL)": {
-        "Mantova": 2.2,
-        "Vicenza": 3.05,
-        "Draw": 3.4
-      },
-      "Unibet (FR)": {
-        "Mantova": 1.88,
-        "Vicenza": 3.15,
-        "Draw": 3.25
-      },
-      "LeoVegas (SE)": {
-        "Mantova": 2.1,
-        "Vicenza": 2.9,
-        "Draw": 3.25
-      },
-      "Betclic (FR)": {
-        "Mantova": 1.93,
-        "Vicenza": 3.13,
-        "Draw": 3.32
-      },
-      "Winamax (FR)": {
-        "Mantova": 1.96,
-        "Vicenza": 3.0,
-        "Draw": 3.25
-      },
-      "Marathon Bet": {
-        "Mantova": 2.07,
-        "Vicenza": 3.28,
-        "Draw": 3.48
-      },
-      "Betfair": {
-        "Mantova": 2.16,
-        "Vicenza": 3.65,
-        "Draw": 3.6
-      },
-      "BetOnline.ag": {
-        "Mantova": 2.1,
-        "Vicenza": 3.0,
-        "Draw": 3.4
-      },
-      "Matchbook": {
-        "Mantova": 2.16,
-        "Vicenza": 3.65,
+        "Como": 2.5,
+        "Real Betis": 2.5,
         "Draw": 3.6
       },
       "Pinnacle": {
-        "Mantova": 2.14,
-        "Vicenza": 3.52,
-        "Draw": 3.56
+        "Como": 2.63,
+        "Real Betis": 2.54,
+        "Draw": 3.89
       },
-      "Tipico": {
-        "Mantova": 1.9,
-        "Vicenza": 3.5,
-        "Draw": 3.4
+      "William Hill": {
+        "Como": 2.5,
+        "Real Betis": 2.5,
+        "Draw": 3.6
       },
-      "Codere (IT)": {
-        "Mantova": 2.13,
-        "Vicenza": 3.4,
-        "Draw": 3.4
-      }
-    },
-    "275521b30cc4a1ffe23c19a8eb9788de:h2h": {
-      "Unibet (NL)": {
-        "Ascoli": 1.85,
-        "Juve Stabia": 4.1,
-        "Draw": 3.5
-      },
-      "Unibet (FR)": {
-        "Ascoli": 1.6,
-        "Juve Stabia": 4.05,
-        "Draw": 3.5
-      },
-      "LeoVegas (SE)": {
-        "Ascoli": 1.77,
-        "Juve Stabia": 3.9,
-        "Draw": 3.3
-      },
-      "Unibet (SE)": {
-        "Ascoli": 1.85,
-        "Juve Stabia": 4.1,
-        "Draw": 3.5
+      "Coolbet": {
+        "Como": 2.65,
+        "Real Betis": 2.55,
+        "Draw": 3.93
       },
       "PMU (FR)": {
-        "Ascoli": 1.7,
-        "Juve Stabia": 3.75,
-        "Draw": 3.2
+        "Como": 2.48,
+        "Real Betis": 2.28,
+        "Draw": 3.6
       },
-      "Nordic Bet": {
-        "Ascoli": 1.72,
-        "Juve Stabia": 4.3,
-        "Draw": 3.55
+      "Unibet (SE)": {
+        "Como": 2.7,
+        "Real Betis": 2.48,
+        "Draw": 4.0
       },
-      "Betsson": {
-        "Ascoli": 1.72,
-        "Juve Stabia": 4.3,
-        "Draw": 3.55
+      "Unibet (NL)": {
+        "Como": 2.7,
+        "Real Betis": 2.48,
+        "Draw": 4.0
       },
-      "Betclic (FR)": {
-        "Ascoli": 1.64,
-        "Juve Stabia": 4.4,
-        "Draw": 3.55
-      },
-      "Codere (IT)": {
-        "Ascoli": 1.75,
-        "Juve Stabia": 4.5,
+      "LeoVegas (SE)": {
+        "Como": 2.6,
+        "Real Betis": 2.38,
         "Draw": 3.8
       },
-      "1xBet": {
-        "Ascoli": 1.74,
-        "Juve Stabia": 4.22,
-        "Draw": 3.86
-      },
-      "Winamax (FR)": {
-        "Ascoli": 1.66,
-        "Juve Stabia": 3.9,
-        "Draw": 3.5
-      },
-      "Winamax (DE)": {
-        "Ascoli": 1.7,
-        "Juve Stabia": 4.1,
-        "Draw": 3.75
-      },
-      "Coolbet": {
-        "Ascoli": 1.78,
-        "Juve Stabia": 4.4,
-        "Draw": 3.75
-      },
-      "BetOnline.ag": {
-        "Ascoli": 1.78,
-        "Juve Stabia": 4.3,
-        "Draw": 3.65
-      },
       "Betfair": {
-        "Ascoli": 1.83,
-        "Juve Stabia": 4.7,
-        "Draw": 3.85
-      },
-      "Pinnacle": {
-        "Ascoli": 1.8,
-        "Juve Stabia": 4.62,
-        "Draw": 3.84
+        "Como": 2.68,
+        "Real Betis": 2.64,
+        "Draw": 3.95
       },
       "Matchbook": {
-        "Ascoli": 1.83,
-        "Juve Stabia": 4.7,
+        "Como": 2.68,
+        "Real Betis": 2.62,
+        "Draw": 3.9
+      },
+      "BetOnline.ag": {
+        "Como": 2.6,
+        "Real Betis": 2.53,
+        "Draw": 3.92
+      },
+      "BetAnything": {
+        "Como": 2.6,
+        "Real Betis": 2.53,
+        "Draw": 3.92
+      }
+    },
+    "02ef18ded1d7ed2c53c83802f1b260a4:h2h": {
+      "Winamax (DE)": {
+        "Shakhtar Donetsk": 1.6,
+        "ŠK Slovan Bratislava": 4.7,
+        "Draw": 4.0
+      },
+      "Codere (IT)": {
+        "Shakhtar Donetsk": 1.68,
+        "ŠK Slovan Bratislava": 4.9,
+        "Draw": 3.85
+      },
+      "Winamax (FR)": {
+        "Shakhtar Donetsk": 1.56,
+        "ŠK Slovan Bratislava": 4.6,
+        "Draw": 3.9
+      },
+      "Betsson": {
+        "Shakhtar Donetsk": 1.68,
+        "ŠK Slovan Bratislava": 5.0,
+        "Draw": 4.0
+      },
+      "1xBet": {
+        "Shakhtar Donetsk": 1.69,
+        "ŠK Slovan Bratislava": 5.18,
+        "Draw": 4.31
+      },
+      "Nordic Bet": {
+        "Shakhtar Donetsk": 1.68,
+        "ŠK Slovan Bratislava": 5.05,
+        "Draw": 4.05
+      },
+      "888sport": {
+        "Shakhtar Donetsk": 1.61,
+        "ŠK Slovan Bratislava": 4.6,
+        "Draw": 3.9
+      },
+      "Unibet (FR)": {
+        "Shakhtar Donetsk": 1.56,
+        "ŠK Slovan Bratislava": 4.7,
+        "Draw": 3.9
+      },
+      "Betclic (FR)": {
+        "Shakhtar Donetsk": 1.7,
+        "ŠK Slovan Bratislava": 5.0,
+        "Draw": 3.95
+      },
+      "MyBookie.ag": {
+        "Shakhtar Donetsk": 1.67,
+        "ŠK Slovan Bratislava": 4.8,
+        "Draw": 3.95
+      },
+      "William Hill": {
+        "Shakhtar Donetsk": 1.62,
+        "ŠK Slovan Bratislava": 4.6,
         "Draw": 3.9
       },
       "Marathon Bet": {
-        "Ascoli": 1.72,
-        "Juve Stabia": 4.25,
-        "Draw": 3.86
+        "Shakhtar Donetsk": 1.65,
+        "ŠK Slovan Bratislava": 5.05,
+        "Draw": 4.2
       },
-      "888sport": {
-        "Ascoli": 1.75,
-        "Juve Stabia": 4.2,
-        "Draw": 3.5
+      "Pinnacle": {
+        "Shakhtar Donetsk": 1.69,
+        "ŠK Slovan Bratislava": 5.02,
+        "Draw": 4.13
       },
-      "Tipico": {
-        "Ascoli": 1.62,
-        "Juve Stabia": 4.5,
+      "GTbets": {
+        "Shakhtar Donetsk": 1.65,
+        "ŠK Slovan Bratislava": 4.87,
+        "Draw": 4.1
+      },
+      "Coolbet": {
+        "Shakhtar Donetsk": 1.66,
+        "ŠK Slovan Bratislava": 5.35,
+        "Draw": 4.25
+      },
+      "PMU (FR)": {
+        "Shakhtar Donetsk": 1.56,
+        "ŠK Slovan Bratislava": 4.7,
+        "Draw": 3.8
+      },
+      "Unibet (NL)": {
+        "Shakhtar Donetsk": 1.67,
+        "ŠK Slovan Bratislava": 5.3,
+        "Draw": 4.25
+      },
+      "Unibet (SE)": {
+        "Shakhtar Donetsk": 1.67,
+        "ŠK Slovan Bratislava": 5.3,
+        "Draw": 4.25
+      },
+      "LeoVegas (SE)": {
+        "Shakhtar Donetsk": 1.62,
+        "ŠK Slovan Bratislava": 5.0,
+        "Draw": 4.0
+      },
+      "Betfair": {
+        "Shakhtar Donetsk": 1.71,
+        "ŠK Slovan Bratislava": 5.4,
+        "Draw": 4.2
+      },
+      "Matchbook": {
+        "Shakhtar Donetsk": 1.71,
+        "ŠK Slovan Bratislava": 5.3,
+        "Draw": 4.2
+      },
+      "BetOnline.ag": {
+        "Shakhtar Donetsk": 1.69,
+        "ŠK Slovan Bratislava": 5.0,
+        "Draw": 4.12
+      },
+      "BetAnything": {
+        "Shakhtar Donetsk": 1.69,
+        "ŠK Slovan Bratislava": 5.0,
+        "Draw": 4.12
+      }
+    },
+    "c72f172e46ac68493438b53f78b525aa:h2h": {
+      "Winamax (DE)": {
+        "Avellino": 4.1,
+        "Hellas Verona": 1.7,
         "Draw": 3.7
       },
+      "Nordic Bet": {
+        "Avellino": 4.3,
+        "Hellas Verona": 1.72,
+        "Draw": 3.55
+      },
+      "Coolbet": {
+        "Avellino": 4.5,
+        "Hellas Verona": 1.78,
+        "Draw": 3.75
+      },
+      "LeoVegas (SE)": {
+        "Avellino": 4.7,
+        "Hellas Verona": 1.57,
+        "Draw": 3.6
+      },
+      "1xBet": {
+        "Avellino": 4.42,
+        "Hellas Verona": 1.74,
+        "Draw": 3.74
+      },
+      "Betsson": {
+        "Avellino": 4.3,
+        "Hellas Verona": 1.72,
+        "Draw": 3.55
+      },
+      "Unibet (FR)": {
+        "Avellino": 4.0,
+        "Hellas Verona": 1.58,
+        "Draw": 3.4
+      },
       "William Hill": {
-        "Ascoli": 1.75,
-        "Juve Stabia": 4.2,
+        "Avellino": 4.4,
+        "Hellas Verona": 1.75,
+        "Draw": 3.4
+      },
+      "PMU (FR)": {
+        "Avellino": 4.5,
+        "Hellas Verona": 1.51,
+        "Draw": 3.45
+      },
+      "Unibet (NL)": {
+        "Avellino": 5.0,
+        "Hellas Verona": 1.65,
+        "Draw": 3.8
+      },
+      "Unibet (SE)": {
+        "Avellino": 5.0,
+        "Hellas Verona": 1.65,
+        "Draw": 3.8
+      },
+      "Winamax (FR)": {
+        "Avellino": 3.9,
+        "Hellas Verona": 1.64,
         "Draw": 3.5
+      },
+      "888sport": {
+        "Avellino": 4.4,
+        "Hellas Verona": 1.75,
+        "Draw": 3.4
+      },
+      "Betclic (FR)": {
+        "Avellino": 4.4,
+        "Hellas Verona": 1.61,
+        "Draw": 3.43
+      },
+      "BetOnline.ag": {
+        "Avellino": 4.5,
+        "Hellas Verona": 1.77,
+        "Draw": 3.6
+      },
+      "Marathon Bet": {
+        "Avellino": 4.45,
+        "Hellas Verona": 1.72,
+        "Draw": 3.74
+      },
+      "Tipico": {
+        "Avellino": 4.5,
+        "Hellas Verona": 1.62,
+        "Draw": 3.7
+      },
+      "Pinnacle": {
+        "Avellino": 4.78,
+        "Hellas Verona": 1.79,
+        "Draw": 3.71
+      },
+      "Matchbook": {
+        "Avellino": 4.9,
+        "Hellas Verona": 1.81,
+        "Draw": 3.8
+      },
+      "Betfair": {
+        "Avellino": 4.9,
+        "Hellas Verona": 1.81,
+        "Draw": 3.8
+      },
+      "Codere (IT)": {
+        "Avellino": 4.5,
+        "Hellas Verona": 1.77,
+        "Draw": 3.65
       }
     }
   },
