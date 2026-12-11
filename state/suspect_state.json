@@ -1,331 +1,376 @@
 {
   "snapshots": {
-    "b679cfcc96d8272d4eb39b36a1fd7afe:h2h": {
-      "Unibet (SE)": {
-        "Adelaide United": 2.35,
-        "Macarthur FC": 2.6,
-        "Draw": 3.6
-      },
-      "Unibet (FR)": {
-        "Adelaide United": 2.2,
-        "Macarthur FC": 2.4,
-        "Draw": 3.5
+    "a60226165031fbc1245d74aab1891436:h2h": {
+      "PMU (FR)": {
+        "Auckland FC": 2.2,
+        "Sydney FC": 2.8,
+        "Draw": 3.1
       },
       "LeoVegas (SE)": {
-        "Adelaide United": 2.35,
-        "Macarthur FC": 2.6,
-        "Draw": 3.55
+        "Auckland FC": 2.28,
+        "Sydney FC": 2.95,
+        "Draw": 3.25
+      },
+      "Unibet (FR)": {
+        "Auckland FC": 2.15,
+        "Sydney FC": 2.65,
+        "Draw": 3.15
+      },
+      "Unibet (NL)": {
+        "Auckland FC": 2.3,
+        "Sydney FC": 2.95,
+        "Draw": 3.25
+      },
+      "Nordic Bet": {
+        "Auckland FC": 2.42,
+        "Sydney FC": 2.8,
+        "Draw": 3.2
+      },
+      "Winamax (FR)": {
+        "Auckland FC": 2.25,
+        "Sydney FC": 2.55,
+        "Draw": 3.2
+      },
+      "Winamax (DE)": {
+        "Auckland FC": 2.35,
+        "Sydney FC": 2.7,
+        "Draw": 3.35
+      },
+      "Betsson": {
+        "Auckland FC": 2.42,
+        "Sydney FC": 2.8,
+        "Draw": 3.2
+      },
+      "Unibet (SE)": {
+        "Auckland FC": 2.3,
+        "Sydney FC": 2.95,
+        "Draw": 3.25
       },
       "Marathon Bet": {
-        "Adelaide United": 2.49,
-        "Macarthur FC": 2.5,
-        "Draw": 3.65
+        "Auckland FC": 2.36,
+        "Sydney FC": 2.75,
+        "Draw": 3.48
       },
       "888sport": {
-        "Adelaide United": 2.45,
-        "Macarthur FC": 2.5,
+        "Auckland FC": 2.4,
+        "Sydney FC": 2.75,
+        "Draw": 3.2
+      },
+      "GTbets": {
+        "Auckland FC": 2.39,
+        "Sydney FC": 2.8,
+        "Draw": 3.52
+      },
+      "Coolbet": {
+        "Auckland FC": 2.45,
+        "Sydney FC": 2.85,
+        "Draw": 3.4
+      },
+      "Pinnacle": {
+        "Auckland FC": 2.52,
+        "Sydney FC": 2.92,
+        "Draw": 3.43
+      },
+      "Codere (IT)": {
+        "Auckland FC": 2.44,
+        "Sydney FC": 2.85,
+        "Draw": 3.25
+      },
+      "BetOnline.ag": {
+        "Auckland FC": 2.52,
+        "Sydney FC": 2.92,
+        "Draw": 3.38
+      },
+      "Betfair": {
+        "Auckland FC": 2.56,
+        "Sydney FC": 2.98,
+        "Draw": 3.6
+      },
+      "William Hill": {
+        "Auckland FC": 2.4,
+        "Sydney FC": 2.75,
+        "Draw": 3.2
+      },
+      "Matchbook": {
+        "Auckland FC": 2.54,
+        "Sydney FC": 2.94,
+        "Draw": 3.55
+      }
+    },
+    "ddd5770192db747d81516a247fedcbb8:h2h": {
+      "BetOnline.ag": {
+        "Cerezo Osaka": 4.1,
+        "FC Machida Zelvia": 1.9,
+        "Draw": 3.6
+      },
+      "Nordic Bet": {
+        "Cerezo Osaka": 3.95,
+        "FC Machida Zelvia": 1.82,
+        "Draw": 3.45
+      },
+      "Unibet (FR)": {
+        "Cerezo Osaka": 3.7,
+        "FC Machida Zelvia": 1.69,
+        "Draw": 3.35
+      },
+      "Coolbet": {
+        "Cerezo Osaka": 4.0,
+        "FC Machida Zelvia": 1.88,
+        "Draw": 3.6
+      },
+      "Betclic (FR)": {
+        "Cerezo Osaka": 3.9,
+        "FC Machida Zelvia": 1.73,
+        "Draw": 3.5
+      },
+      "Betsson": {
+        "Cerezo Osaka": 3.95,
+        "FC Machida Zelvia": 1.82,
+        "Draw": 3.45
+      },
+      "Pinnacle": {
+        "Cerezo Osaka": 4.16,
+        "FC Machida Zelvia": 1.91,
+        "Draw": 3.73
+      },
+      "Winamax (DE)": {
+        "Cerezo Osaka": 3.8,
+        "FC Machida Zelvia": 1.8,
+        "Draw": 3.6
+      },
+      "1xBet": {
+        "Cerezo Osaka": 3.9,
+        "FC Machida Zelvia": 1.92,
+        "Draw": 3.69
+      },
+      "Winamax (FR)": {
+        "Cerezo Osaka": 3.6,
+        "FC Machida Zelvia": 1.74,
+        "Draw": 3.4
+      },
+      "Marathon Bet": {
+        "Cerezo Osaka": 3.8,
+        "FC Machida Zelvia": 1.87,
+        "Draw": 3.6
+      },
+      "888sport": {
+        "Cerezo Osaka": 3.8,
+        "FC Machida Zelvia": 1.85,
+        "Draw": 3.4
+      },
+      "Tipico": {
+        "Cerezo Osaka": 4.2,
+        "FC Machida Zelvia": 1.75,
         "Draw": 3.5
       },
       "PMU (FR)": {
-        "Adelaide United": 2.28,
-        "Macarthur FC": 2.5,
-        "Draw": 3.4
-      },
-      "Betsson": {
-        "Adelaide United": 2.42,
-        "Macarthur FC": 2.55,
-        "Draw": 3.6
-      },
-      "Unibet (NL)": {
-        "Adelaide United": 2.35,
-        "Macarthur FC": 2.6,
-        "Draw": 3.6
-      },
-      "Nordic Bet": {
-        "Adelaide United": 2.42,
-        "Macarthur FC": 2.55,
-        "Draw": 3.6
-      },
-      "Winamax (DE)": {
-        "Adelaide United": 2.4,
-        "Macarthur FC": 2.4,
-        "Draw": 3.75
-      },
-      "Winamax (FR)": {
-        "Adelaide United": 2.3,
-        "Macarthur FC": 2.3,
-        "Draw": 3.55
-      },
-      "GTbets": {
-        "Adelaide United": 2.47,
-        "Macarthur FC": 2.52,
-        "Draw": 3.73
-      },
-      "Pinnacle": {
-        "Adelaide United": 2.46,
-        "Macarthur FC": 2.71,
-        "Draw": 3.93
-      },
-      "BetOnline.ag": {
-        "Adelaide United": 2.46,
-        "Macarthur FC": 2.71,
-        "Draw": 3.86
-      },
-      "Codere (IT)": {
-        "Adelaide United": 2.5,
-        "Macarthur FC": 2.55,
-        "Draw": 3.6
-      },
-      "Betfair": {
-        "Adelaide United": 2.48,
-        "Macarthur FC": 2.8,
-        "Draw": 3.95
-      },
-      "William Hill": {
-        "Adelaide United": 2.45,
-        "Macarthur FC": 2.5,
-        "Draw": 3.5
-      },
-      "Matchbook": {
-        "Adelaide United": 2.48,
-        "Macarthur FC": 2.78,
-        "Draw": 3.9
-      }
-    },
-    "5eae2c0be463f641cb0115ba318b21ef:h2h": {
-      "Nordic Bet": {
-        "Melbourne City": 2.15,
-        "Perth Glory": 3.05,
-        "Draw": 3.4
-      },
-      "888sport": {
-        "Melbourne City": 2.15,
-        "Perth Glory": 3.0,
-        "Draw": 3.4
+        "Cerezo Osaka": 3.55,
+        "FC Machida Zelvia": 1.81,
+        "Draw": 3.25
       },
       "LeoVegas (SE)": {
-        "Melbourne City": 2.12,
-        "Perth Glory": 3.05,
-        "Draw": 3.45
+        "Cerezo Osaka": 3.75,
+        "FC Machida Zelvia": 1.89,
+        "Draw": 3.4
       },
-      "Marathon Bet": {
-        "Melbourne City": 2.17,
-        "Perth Glory": 2.99,
-        "Draw": 3.58
+      "Unibet (SE)": {
+        "Cerezo Osaka": 3.75,
+        "FC Machida Zelvia": 1.88,
+        "Draw": 3.4
+      },
+      "Unibet (NL)": {
+        "Cerezo Osaka": 3.75,
+        "FC Machida Zelvia": 1.88,
+        "Draw": 3.4
+      },
+      "William Hill": {
+        "Cerezo Osaka": 3.8,
+        "FC Machida Zelvia": 1.85,
+        "Draw": 3.4
+      },
+      "Betfair": {
+        "Cerezo Osaka": 4.3,
+        "FC Machida Zelvia": 1.93,
+        "Draw": 3.75
+      },
+      "Matchbook": {
+        "Cerezo Osaka": 4.3,
+        "FC Machida Zelvia": 1.93,
+        "Draw": 3.75
+      }
+    },
+    "2661b4e79227db0b8dc757ab7f156ec9:h2h": {
+      "Pinnacle": {
+        "Gwangju FC": 1.91,
+        "Seoul E-Land FC": 4.09,
+        "Draw": 3.72
+      },
+      "William Hill": {
+        "Gwangju FC": 1.95,
+        "Seoul E-Land FC": 3.6,
+        "Draw": 3.3
+      },
+      "Betsson": {
+        "Gwangju FC": 1.88,
+        "Seoul E-Land FC": 3.8,
+        "Draw": 3.3
+      },
+      "Betclic (FR)": {
+        "Gwangju FC": 1.82,
+        "Seoul E-Land FC": 3.73,
+        "Draw": 3.28
       },
       "Unibet (FR)": {
-        "Melbourne City": 1.94,
-        "Perth Glory": 2.9,
+        "Gwangju FC": 1.75,
+        "Seoul E-Land FC": 3.65,
+        "Draw": 3.2
+      },
+      "1xBet": {
+        "Gwangju FC": 1.94,
+        "Seoul E-Land FC": 3.73,
+        "Draw": 3.48
+      },
+      "Nordic Bet": {
+        "Gwangju FC": 1.88,
+        "Seoul E-Land FC": 3.8,
         "Draw": 3.3
       },
       "Winamax (FR)": {
-        "Melbourne City": 2.0,
-        "Perth Glory": 2.8,
-        "Draw": 3.35
-      },
-      "Unibet (NL)": {
-        "Melbourne City": 2.12,
-        "Perth Glory": 3.05,
-        "Draw": 3.5
-      },
-      "Unibet (SE)": {
-        "Melbourne City": 2.12,
-        "Perth Glory": 3.05,
-        "Draw": 3.5
-      },
-      "PMU (FR)": {
-        "Melbourne City": 2.05,
-        "Perth Glory": 2.95,
-        "Draw": 3.35
-      },
-      "Betsson": {
-        "Melbourne City": 2.15,
-        "Perth Glory": 3.05,
-        "Draw": 3.4
+        "Gwangju FC": 1.8,
+        "Seoul E-Land FC": 3.5,
+        "Draw": 3.25
       },
       "Winamax (DE)": {
-        "Melbourne City": 2.1,
-        "Perth Glory": 2.95,
-        "Draw": 3.55
-      },
-      "GTbets": {
-        "Melbourne City": 2.11,
-        "Perth Glory": 3.17,
-        "Draw": 3.7
-      },
-      "Pinnacle": {
-        "Melbourne City": 2.23,
-        "Perth Glory": 3.21,
-        "Draw": 3.69
-      },
-      "BetOnline.ag": {
-        "Melbourne City": 2.23,
-        "Perth Glory": 3.21,
-        "Draw": 3.63
-      },
-      "Codere (IT)": {
-        "Melbourne City": 2.19,
-        "Perth Glory": 3.1,
+        "Gwangju FC": 1.86,
+        "Seoul E-Land FC": 3.7,
         "Draw": 3.45
       },
-      "Betfair": {
-        "Melbourne City": 2.28,
-        "Perth Glory": 3.25,
-        "Draw": 3.8
+      "Marathon Bet": {
+        "Gwangju FC": 1.92,
+        "Seoul E-Land FC": 3.74,
+        "Draw": 3.48
       },
-      "William Hill": {
-        "Melbourne City": 2.15,
-        "Perth Glory": 3.0,
+      "PMU (FR)": {
+        "Gwangju FC": 1.8,
+        "Seoul E-Land FC": 3.35,
+        "Draw": 3.2
+      },
+      "LeoVegas (SE)": {
+        "Gwangju FC": 1.85,
+        "Seoul E-Land FC": 3.45,
+        "Draw": 3.3
+      },
+      "Unibet (SE)": {
+        "Gwangju FC": 1.87,
+        "Seoul E-Land FC": 3.5,
+        "Draw": 3.35
+      },
+      "Unibet (NL)": {
+        "Gwangju FC": 1.87,
+        "Seoul E-Land FC": 3.5,
+        "Draw": 3.35
+      }
+    },
+    "09eefccab6488b0c99f60cfcfef7c6f9:h2h": {
+      "Coolbet": {
+        "Shimizu S Pulse": 3.6,
+        "Vissel Kobe": 2.03,
         "Draw": 3.4
       },
+      "BetOnline.ag": {
+        "Shimizu S Pulse": 3.9,
+        "Vissel Kobe": 2.02,
+        "Draw": 3.4
+      },
+      "Betclic (FR)": {
+        "Shimizu S Pulse": 3.53,
+        "Vissel Kobe": 1.86,
+        "Draw": 3.13
+      },
+      "Nordic Bet": {
+        "Shimizu S Pulse": 3.65,
+        "Vissel Kobe": 1.98,
+        "Draw": 3.25
+      },
+      "Betsson": {
+        "Shimizu S Pulse": 3.65,
+        "Vissel Kobe": 1.98,
+        "Draw": 3.25
+      },
+      "Unibet (FR)": {
+        "Shimizu S Pulse": 3.45,
+        "Vissel Kobe": 1.82,
+        "Draw": 3.15
+      },
+      "1xBet": {
+        "Shimizu S Pulse": 3.8,
+        "Vissel Kobe": 2.02,
+        "Draw": 3.45
+      },
+      "Pinnacle": {
+        "Shimizu S Pulse": 3.92,
+        "Vissel Kobe": 2.03,
+        "Draw": 3.52
+      },
+      "Marathon Bet": {
+        "Shimizu S Pulse": 3.7,
+        "Vissel Kobe": 1.97,
+        "Draw": 3.36
+      },
+      "Winamax (DE)": {
+        "Shimizu S Pulse": 3.5,
+        "Vissel Kobe": 1.94,
+        "Draw": 3.35
+      },
+      "Winamax (FR)": {
+        "Shimizu S Pulse": 3.3,
+        "Vissel Kobe": 1.88,
+        "Draw": 3.2
+      },
+      "888sport": {
+        "Shimizu S Pulse": 3.6,
+        "Vissel Kobe": 1.95,
+        "Draw": 3.25
+      },
+      "Tipico": {
+        "Shimizu S Pulse": 3.9,
+        "Vissel Kobe": 1.87,
+        "Draw": 3.3
+      },
+      "PMU (FR)": {
+        "Shimizu S Pulse": 3.45,
+        "Vissel Kobe": 1.89,
+        "Draw": 3.1
+      },
+      "LeoVegas (SE)": {
+        "Shimizu S Pulse": 3.65,
+        "Vissel Kobe": 2.0,
+        "Draw": 3.25
+      },
+      "Unibet (SE)": {
+        "Shimizu S Pulse": 3.65,
+        "Vissel Kobe": 1.97,
+        "Draw": 3.25
+      },
+      "Unibet (NL)": {
+        "Shimizu S Pulse": 3.65,
+        "Vissel Kobe": 1.97,
+        "Draw": 3.25
+      },
+      "William Hill": {
+        "Shimizu S Pulse": 3.6,
+        "Vissel Kobe": 1.95,
+        "Draw": 3.25
+      },
+      "Betfair": {
+        "Shimizu S Pulse": 3.95,
+        "Vissel Kobe": 2.1,
+        "Draw": 3.55
+      },
       "Matchbook": {
-        "Melbourne City": 2.28,
-        "Perth Glory": 3.25,
-        "Draw": 3.75
-      }
-    },
-    "e1af9b3b5a52ad99101fffd9c52da516:h2h": {
-      "Unibet (NL)": {
-        "Al-Fateh": 9.5,
-        "Al-Qadsiah": 1.19,
-        "Draw": 6.5
-      },
-      "Unibet (SE)": {
-        "Al-Fateh": 9.5,
-        "Al-Qadsiah": 1.19,
-        "Draw": 6.5
-      },
-      "LeoVegas (SE)": {
-        "Al-Fateh": 9.5,
-        "Al-Qadsiah": 1.16,
-        "Draw": 6.4
-      },
-      "PMU (FR)": {
-        "Al-Fateh": 9.0,
-        "Al-Qadsiah": 1.12,
-        "Draw": 6.25
-      },
-      "Unibet (FR)": {
-        "Al-Fateh": 8.2,
-        "Al-Qadsiah": 1.14,
-        "Draw": 6.1
-      },
-      "Betclic (FR)": {
-        "Al-Fateh": 9.0,
-        "Al-Qadsiah": 1.18,
-        "Draw": 6.6
-      },
-      "Pinnacle": {
-        "Al-Fateh": 9.5,
-        "Al-Qadsiah": 1.23,
-        "Draw": 7.73
-      },
-      "Winamax (DE)": {
-        "Al-Fateh": 8.5,
-        "Al-Qadsiah": 1.18,
-        "Draw": 7.5
-      },
-      "Winamax (FR)": {
-        "Al-Fateh": 8.0,
-        "Al-Qadsiah": 1.17,
-        "Draw": 7.0
-      },
-      "1xBet": {
-        "Al-Fateh": 10.4,
-        "Al-Qadsiah": 1.19,
-        "Draw": 7.45
-      },
-      "William Hill": {
-        "Al-Fateh": 9.0,
-        "Al-Qadsiah": 1.2,
-        "Draw": 6.5
-      },
-      "888sport": {
-        "Al-Fateh": 9.0,
-        "Al-Qadsiah": 1.2,
-        "Draw": 6.5
-      },
-      "Tipico": {
-        "Al-Fateh": 10.0,
-        "Al-Qadsiah": 1.16,
-        "Draw": 7.5
-      },
-      "Betfair": {
-        "Al-Fateh": 11.5,
-        "Al-Qadsiah": 1.25,
-        "Draw": 7.8
-      }
-    },
-    "0ff3937768c1ddfcae79630ccd503397:h2h": {
-      "Unibet (SE)": {
-        "Al-Hilal": 1.19,
-        "Al-Kholood": 11.0,
-        "Draw": 6.1
-      },
-      "LeoVegas (SE)": {
-        "Al-Hilal": 1.16,
-        "Al-Kholood": 11.0,
-        "Draw": 6.0
-      },
-      "Unibet (NL)": {
-        "Al-Hilal": 1.19,
-        "Al-Kholood": 11.0,
-        "Draw": 6.1
-      },
-      "PMU (FR)": {
-        "Al-Hilal": 1.12,
-        "Al-Kholood": 10.5,
-        "Draw": 5.75
-      },
-      "Unibet (FR)": {
-        "Al-Hilal": 1.14,
-        "Al-Kholood": 8.9,
-        "Draw": 5.8
-      },
-      "Betclic (FR)": {
-        "Al-Hilal": 1.18,
-        "Al-Kholood": 9.75,
-        "Draw": 6.25
-      },
-      "Winamax (DE)": {
-        "Al-Hilal": 1.2,
-        "Al-Kholood": 9.0,
-        "Draw": 6.75
-      },
-      "Winamax (FR)": {
-        "Al-Hilal": 1.18,
-        "Al-Kholood": 8.5,
-        "Draw": 6.25
-      },
-      "Pinnacle": {
-        "Al-Hilal": 1.21,
-        "Al-Kholood": 11.0,
-        "Draw": 7.79
-      },
-      "1xBet": {
-        "Al-Hilal": 1.15,
-        "Al-Kholood": 13.3,
-        "Draw": 7.85
-      },
-      "Betfair": {
-        "Al-Hilal": 1.23,
-        "Al-Kholood": 13.0,
-        "Draw": 7.8
-      },
-      "888sport": {
-        "Al-Hilal": 1.18,
-        "Al-Kholood": 10.0,
-        "Draw": 6.0
-      },
-      "William Hill": {
-        "Al-Hilal": 1.18,
-        "Al-Kholood": 10.0,
-        "Draw": 6.0
-      },
-      "Tipico": {
-        "Al-Hilal": 1.14,
-        "Al-Kholood": 12.0,
-        "Draw": 7.2
+        "Shimizu S Pulse": 4.0,
+        "Vissel Kobe": 2.06,
+        "Draw": 3.5
       }
     }
   },
@@ -2173,9 +2218,5 @@
     }
   ],
   "results_history": [],
-  "value_alerted": [
-    "0ff3937768c1ddfcae79630ccd503397:h2h|1xBet|Al-Kholood",
-    "0ff3937768c1ddfcae79630ccd503397:h2h|Betfair|Al-Kholood",
-    "e1af9b3b5a52ad99101fffd9c52da516:h2h|Betfair|Al-Fateh"
-  ]
+  "value_alerted": []
 }
