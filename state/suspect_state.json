@@ -1,340 +1,366 @@
 {
   "snapshots": {
-    "a1038129623b94d229ca04b45497e33a:h2h": {
-      "Unibet (NL)": {
-        "Al-Taawoun": 41.0,
-        "Neom": 10.5,
-        "Draw": 1.01
-      },
-      "LeoVegas (SE)": {
-        "Al-Taawoun": 41.0,
-        "Neom": 10.0,
-        "Draw": 1.01
-      },
-      "PMU (FR)": {
-        "Al-Taawoun": 9.5,
-        "Neom": 6.5,
-        "Draw": 1.06
-      },
-      "Unibet (SE)": {
-        "Al-Taawoun": 91.0,
-        "Neom": 18.0,
-        "Draw": 1.02
-      },
-      "Unibet (FR)": {
-        "Al-Taawoun": 16.5,
-        "Neom": 7.5,
-        "Draw": 1.01
-      },
-      "Betclic (FR)": {
-        "Al-Taawoun": 29.0,
-        "Neom": 14.75,
-        "Draw": 1.02
+    "4abaeaafaee8a5fabb9fb3a5c2074b97:h2h": {
+      "Coolbet": {
+        "Hiroshima Sanfrecce FC": 2.63,
+        "Kashima Antlers": 4.0,
+        "Draw": 2.25
       },
       "Pinnacle": {
-        "Al-Taawoun": 7.38,
-        "Neom": 3.47,
-        "Draw": 1.54
+        "Hiroshima Sanfrecce FC": 2.69,
+        "Kashima Antlers": 3.43,
+        "Draw": 2.47
       },
-      "Winamax (DE)": {
-        "Al-Taawoun": 40.0,
-        "Neom": 22.0,
-        "Draw": 1.02
-      },
-      "Winamax (FR)": {
-        "Al-Taawoun": 40.0,
-        "Neom": 20.0,
-        "Draw": 1.03
-      },
-      "888sport": {
-        "Al-Taawoun": 21.0,
-        "Neom": 10.0,
-        "Draw": 1.06
-      },
-      "William Hill": {
-        "Al-Taawoun": 21.0,
-        "Neom": 10.0,
-        "Draw": 1.06
-      },
-      "Betfair": {
-        "Al-Taawoun": 1.01,
-        "Neom": 1.01
-      },
-      "Tipico": {
-        "Al-Taawoun": 35.0,
-        "Neom": 10.0,
-        "Draw": 1.02
-      }
-    },
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h": {
       "Nordic Bet": {
-        "Alanyaspor": 24.0,
-        "Samsunspor": 1.23,
-        "Draw": 4.2
-      },
-      "888sport": {
-        "Alanyaspor": 19.0,
-        "Samsunspor": 1.25,
-        "Draw": 4.2
+        "Hiroshima Sanfrecce FC": 2.6,
+        "Kashima Antlers": 3.5,
+        "Draw": 2.25
       },
       "Betsson": {
-        "Alanyaspor": 24.0,
-        "Samsunspor": 1.23,
-        "Draw": 4.2
+        "Hiroshima Sanfrecce FC": 2.6,
+        "Kashima Antlers": 3.5,
+        "Draw": 2.25
       },
       "Unibet (FR)": {
-        "Alanyaspor": 17.0,
-        "Samsunspor": 1.2,
-        "Draw": 3.7
+        "Hiroshima Sanfrecce FC": 2.45,
+        "Kashima Antlers": 3.45,
+        "Draw": 2.1
       },
       "Betclic (FR)": {
-        "Alanyaspor": 18.0,
-        "Samsunspor": 1.22,
-        "Draw": 3.85
-      },
-      "Marathon Bet": {
-        "Alanyaspor": 19.75,
-        "Samsunspor": 1.23,
-        "Draw": 4.65
-      },
-      "Winamax (FR)": {
-        "Alanyaspor": 23.0,
-        "Samsunspor": 1.25,
-        "Draw": 4.0
+        "Hiroshima Sanfrecce FC": 2.45,
+        "Kashima Antlers": 3.53,
+        "Draw": 2.13
       },
       "Winamax (DE)": {
-        "Alanyaspor": 22.0,
-        "Samsunspor": 1.24,
-        "Draw": 4.0
+        "Hiroshima Sanfrecce FC": 2.5,
+        "Kashima Antlers": 3.5,
+        "Draw": 2.2
       },
-      "Betfair": {
-        "Alanyaspor": 23.0,
-        "Samsunspor": 1.35,
-        "Draw": 4.5
+      "Winamax (FR)": {
+        "Hiroshima Sanfrecce FC": 2.45,
+        "Kashima Antlers": 3.45,
+        "Draw": 2.1
       },
-      "Coolbet": {
-        "Alanyaspor": 30.0,
-        "Samsunspor": 1.29,
-        "Draw": 4.5
+      "Marathon Bet": {
+        "Hiroshima Sanfrecce FC": 2.61,
+        "Kashima Antlers": 3.84,
+        "Draw": 2.18
       },
-      "PMU (FR)": {
-        "Alanyaspor": 18.0,
-        "Samsunspor": 1.17,
-        "Draw": 4.0
-      },
-      "Unibet (NL)": {
-        "Alanyaspor": 25.0,
-        "Samsunspor": 1.16,
-        "Draw": 5.2
-      },
-      "LeoVegas (SE)": {
-        "Alanyaspor": 18.0,
-        "Samsunspor": 1.17,
-        "Draw": 4.1
-      },
-      "Unibet (SE)": {
-        "Alanyaspor": 25.0,
-        "Samsunspor": 1.17,
-        "Draw": 5.0
-      },
-      "Pinnacle": {
-        "Alanyaspor": 14.72,
-        "Samsunspor": 1.35,
-        "Draw": 4.05
+      "888sport": {
+        "Hiroshima Sanfrecce FC": 2.62,
+        "Kashima Antlers": 3.5,
+        "Draw": 2.3
       },
       "Tipico": {
-        "Alanyaspor": 20.0,
-        "Samsunspor": 1.27,
-        "Draw": 4.0
+        "Hiroshima Sanfrecce FC": 2.7,
+        "Kashima Antlers": 3.3,
+        "Draw": 2.3
       },
       "William Hill": {
-        "Alanyaspor": 17.0,
-        "Samsunspor": 1.25,
-        "Draw": 4.0
+        "Hiroshima Sanfrecce FC": 2.62,
+        "Kashima Antlers": 3.5,
+        "Draw": 2.3
+      },
+      "Unibet (NL)": {
+        "Hiroshima Sanfrecce FC": 2.43,
+        "Kashima Antlers": 3.9,
+        "Draw": 2.25
+      },
+      "PMU (FR)": {
+        "Hiroshima Sanfrecce FC": 2.25,
+        "Kashima Antlers": 3.7,
+        "Draw": 2.17
+      },
+      "LeoVegas (SE)": {
+        "Hiroshima Sanfrecce FC": 2.35,
+        "Kashima Antlers": 3.8,
+        "Draw": 2.2
+      },
+      "Unibet (SE)": {
+        "Hiroshima Sanfrecce FC": 2.43,
+        "Kashima Antlers": 3.9,
+        "Draw": 2.28
+      },
+      "Betfair": {
+        "Hiroshima Sanfrecce FC": 2.68,
+        "Kashima Antlers": 3.85,
+        "Draw": 2.66
       },
       "Matchbook": {
-        "Alanyaspor": 28.0,
-        "Samsunspor": 1.31,
-        "Draw": 4.8
+        "Hiroshima Sanfrecce FC": 2.78,
+        "Kashima Antlers": 4.2,
+        "Draw": 2.4
       }
     },
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h": {
+    "c9dfa31ff38438af21ea9461de7cc449:h2h": {
+      "Coolbet": {
+        "JEF United Chiba": 1.08,
+        "Kyoto Purple Sanga": 28.0,
+        "Draw": 8.5
+      },
       "Pinnacle": {
-        "Alavés": 17.44,
-        "Levante": 1.33,
-        "Draw": 4.19
-      },
-      "Unibet (FR)": {
-        "Alavés": 22.0,
-        "Levante": 1.14,
-        "Draw": 4.2
-      },
-      "Betclic (FR)": {
-        "Alavés": 35.0,
-        "Levante": 1.15,
-        "Draw": 5.1
-      },
-      "Tipico": {
-        "Alavés": 25.0,
-        "Levante": 1.2,
-        "Draw": 4.7
-      },
-      "William Hill": {
-        "Alavés": 21.0,
-        "Levante": 1.22,
-        "Draw": 4.6
-      },
-      "Winamax (DE)": {
-        "Alavés": 36.0,
-        "Levante": 1.18,
-        "Draw": 5.2
-      },
-      "Winamax (FR)": {
-        "Alavés": 32.0,
-        "Levante": 1.15,
-        "Draw": 4.7
+        "JEF United Chiba": 1.11,
+        "Kyoto Purple Sanga": 29.58,
+        "Draw": 8.57
       },
       "Nordic Bet": {
-        "Alavés": 32.0,
-        "Levante": 1.16,
-        "Draw": 5.35
+        "JEF United Chiba": 1.07,
+        "Kyoto Purple Sanga": 26.0,
+        "Draw": 8.6
       },
       "Betsson": {
-        "Alavés": 32.0,
-        "Levante": 1.18,
-        "Draw": 4.85
+        "JEF United Chiba": 1.07,
+        "Kyoto Purple Sanga": 26.0,
+        "Draw": 8.6
       },
-      "Unibet (SE)": {
-        "Alavés": 26.0,
-        "Levante": 1.21,
-        "Draw": 4.9
-      },
-      "LeoVegas (SE)": {
-        "Alavés": 26.0,
-        "Levante": 1.19,
-        "Draw": 4.7
-      },
-      "Unibet (NL)": {
-        "Alavés": 29.0,
-        "Levante": 1.2,
-        "Draw": 5.0
-      },
-      "PMU (FR)": {
-        "Alavés": 26.0,
-        "Levante": 1.15,
-        "Draw": 4.5
-      },
-      "Marathon Bet": {
-        "Alavés": 31.0,
-        "Levante": 1.18,
-        "Draw": 5.65
-      },
-      "Betfair": {
-        "Alavés": 36.0,
-        "Levante": 1.25,
+      "Unibet (FR)": {
+        "JEF United Chiba": 1.05,
+        "Kyoto Purple Sanga": 20.0,
         "Draw": 5.5
       },
-      "Matchbook": {
-        "Alavés": 44.0,
-        "Levante": 1.22,
-        "Draw": 6.0
-      },
-      "Coolbet": {
-        "Alavés": 40.0,
-        "Levante": 1.2,
-        "Draw": 5.5
-      }
-    },
-    "ef0f6dfa55c5d6ca1154126ceff2cd79:h2h": {
-      "888sport": {
-        "Grenoble": 8.0,
-        "Red Star": 3.0,
-        "Draw": 1.57
-      },
-      "Marathon Bet": {
-        "Grenoble": 8.3,
-        "Red Star": 3.22,
-        "Draw": 1.49
+      "Betclic (FR)": {
+        "JEF United Chiba": 1.03,
+        "Kyoto Purple Sanga": 26.0,
+        "Draw": 6.4
       },
       "Winamax (DE)": {
-        "Grenoble": 8.0,
-        "Red Star": 2.85,
-        "Draw": 1.54
-      },
-      "Betsson": {
-        "Grenoble": 8.2,
-        "Red Star": 3.05,
-        "Draw": 1.55
+        "JEF United Chiba": 1.08,
+        "Kyoto Purple Sanga": 26.0,
+        "Draw": 8.5
       },
       "Winamax (FR)": {
-        "Grenoble": 7.75,
-        "Red Star": 2.85,
-        "Draw": 1.52
+        "JEF United Chiba": 1.07,
+        "Kyoto Purple Sanga": 26.0,
+        "Draw": 8.0
       },
-      "Nordic Bet": {
-        "Grenoble": 8.6,
-        "Red Star": 3.05,
-        "Draw": 1.52
+      "Marathon Bet": {
+        "JEF United Chiba": 1.06,
+        "Kyoto Purple Sanga": 24.0,
+        "Draw": 8.8
       },
-      "Unibet (FR)": {
-        "Grenoble": 8.25,
-        "Red Star": 2.9,
-        "Draw": 1.45
-      },
-      "Betclic (FR)": {
-        "Grenoble": 8.75,
-        "Red Star": 2.93,
-        "Draw": 1.55
-      },
-      "Pinnacle": {
-        "Grenoble": 8.33,
-        "Red Star": 2.99,
-        "Draw": 1.64
+      "888sport": {
+        "JEF United Chiba": 1.08,
+        "Kyoto Purple Sanga": 29.0,
+        "Draw": 8.5
       },
       "Tipico": {
-        "Grenoble": 10.0,
-        "Red Star": 2.8,
-        "Draw": 1.55
-      },
-      "Coolbet": {
-        "Grenoble": 9.0,
-        "Red Star": 3.14,
-        "Draw": 1.57
+        "JEF United Chiba": 1.04,
+        "Kyoto Purple Sanga": 30.0,
+        "Draw": 9.0
       },
       "William Hill": {
-        "Grenoble": 8.0,
-        "Red Star": 3.0,
-        "Draw": 1.57
+        "JEF United Chiba": 1.08,
+        "Kyoto Purple Sanga": 29.0,
+        "Draw": 8.5
       },
       "Unibet (NL)": {
-        "Grenoble": 7.0,
-        "Red Star": 3.5,
-        "Draw": 1.48
+        "JEF United Chiba": 1.08,
+        "Kyoto Purple Sanga": 20.0,
+        "Draw": 7.5
       },
       "LeoVegas (SE)": {
-        "Grenoble": 6.75,
-        "Red Star": 3.3,
-        "Draw": 1.38
+        "JEF United Chiba": 1.07,
+        "Kyoto Purple Sanga": 20.0,
+        "Draw": 7.0
       },
       "Unibet (SE)": {
-        "Grenoble": 7.0,
-        "Red Star": 3.5,
-        "Draw": 1.48
+        "JEF United Chiba": 1.1,
+        "Kyoto Purple Sanga": 20.0,
+        "Draw": 7.5
       },
       "PMU (FR)": {
-        "Grenoble": 7.0,
-        "Red Star": 3.35,
-        "Draw": 1.41
+        "JEF United Chiba": 1.03,
+        "Kyoto Purple Sanga": 18.0,
+        "Draw": 6.5
       },
       "Betfair": {
-        "Grenoble": 10.0,
-        "Red Star": 3.2,
-        "Draw": 1.68
+        "JEF United Chiba": 1.13,
+        "Kyoto Purple Sanga": 36.0,
+        "Draw": 9.6
+      }
+    },
+    "82bb8a111eb1d7a4f4b977168197721c:h2h": {
+      "Coolbet": {
+        "Fagiano Okayama": 5.5,
+        "Kashiwa Reysol": 2.38,
+        "Draw": 2.1
+      },
+      "Unibet (FR)": {
+        "Fagiano Okayama": 5.0,
+        "Kashiwa Reysol": 2.15,
+        "Draw": 1.95
+      },
+      "Nordic Bet": {
+        "Fagiano Okayama": 4.85,
+        "Kashiwa Reysol": 2.3,
+        "Draw": 2.1
+      },
+      "Betclic (FR)": {
+        "Fagiano Okayama": 5.0,
+        "Kashiwa Reysol": 2.13,
+        "Draw": 2.05
+      },
+      "Betsson": {
+        "Fagiano Okayama": 4.85,
+        "Kashiwa Reysol": 2.3,
+        "Draw": 2.1
+      },
+      "Pinnacle": {
+        "Fagiano Okayama": 5.29,
+        "Kashiwa Reysol": 2.31,
+        "Draw": 2.28
+      },
+      "Winamax (DE)": {
+        "Fagiano Okayama": 5.0,
+        "Kashiwa Reysol": 2.25,
+        "Draw": 2.0
+      },
+      "Winamax (FR)": {
+        "Fagiano Okayama": 4.9,
+        "Kashiwa Reysol": 2.2,
+        "Draw": 2.0
+      },
+      "Marathon Bet": {
+        "Fagiano Okayama": 5.45,
+        "Kashiwa Reysol": 2.3,
+        "Draw": 2.07
+      },
+      "888sport": {
+        "Fagiano Okayama": 5.0,
+        "Kashiwa Reysol": 2.3,
+        "Draw": 2.1
+      },
+      "Tipico": {
+        "Fagiano Okayama": 6.0,
+        "Kashiwa Reysol": 2.2,
+        "Draw": 2.1
+      },
+      "William Hill": {
+        "Fagiano Okayama": 5.0,
+        "Kashiwa Reysol": 2.3,
+        "Draw": 2.1
+      },
+      "PMU (FR)": {
+        "Fagiano Okayama": 4.5,
+        "Kashiwa Reysol": 2.25,
+        "Draw": 1.95
+      },
+      "Unibet (SE)": {
+        "Fagiano Okayama": 4.8,
+        "Kashiwa Reysol": 2.4,
+        "Draw": 2.08
+      },
+      "LeoVegas (SE)": {
+        "Fagiano Okayama": 4.6,
+        "Kashiwa Reysol": 2.32,
+        "Draw": 2.02
+      },
+      "Unibet (NL)": {
+        "Fagiano Okayama": 4.8,
+        "Kashiwa Reysol": 2.38,
+        "Draw": 2.07
+      },
+      "Betfair": {
+        "Fagiano Okayama": 5.8,
+        "Kashiwa Reysol": 2.4,
+        "Draw": 2.4
       },
       "Matchbook": {
-        "Grenoble": 11.0,
-        "Red Star": 3.3,
-        "Draw": 1.6
+        "Fagiano Okayama": 5.4,
+        "Kashiwa Reysol": 2.5,
+        "Draw": 2.3
+      }
+    },
+    "94aad591d2ad258595da052911bb88ad:h2h": {
+      "Coolbet": {
+        "Avispa Fukuoka": 5.5,
+        "FC Tokyo": 1.73,
+        "Draw": 3.25
+      },
+      "Nordic Bet": {
+        "Avispa Fukuoka": 4.85,
+        "FC Tokyo": 1.65,
+        "Draw": 3.1
+      },
+      "Unibet (FR)": {
+        "Avispa Fukuoka": 4.75,
+        "FC Tokyo": 1.6,
+        "Draw": 2.95
+      },
+      "Betclic (FR)": {
+        "Avispa Fukuoka": 4.75,
+        "FC Tokyo": 1.54,
+        "Draw": 3.37
+      },
+      "Betsson": {
+        "Avispa Fukuoka": 4.85,
+        "FC Tokyo": 1.65,
+        "Draw": 3.1
+      },
+      "Pinnacle": {
+        "Avispa Fukuoka": 5.59,
+        "FC Tokyo": 1.7,
+        "Draw": 3.41
+      },
+      "Winamax (DE)": {
+        "Avispa Fukuoka": 4.9,
+        "FC Tokyo": 1.68,
+        "Draw": 3.1
+      },
+      "Winamax (FR)": {
+        "Avispa Fukuoka": 4.7,
+        "FC Tokyo": 1.66,
+        "Draw": 3.0
+      },
+      "Marathon Bet": {
+        "Avispa Fukuoka": 5.25,
+        "FC Tokyo": 1.65,
+        "Draw": 3.26
+      },
+      "888sport": {
+        "Avispa Fukuoka": 5.0,
+        "FC Tokyo": 1.61,
+        "Draw": 3.5
+      },
+      "Tipico": {
+        "Avispa Fukuoka": 5.5,
+        "FC Tokyo": 1.6,
+        "Draw": 3.3
+      },
+      "William Hill": {
+        "Avispa Fukuoka": 5.0,
+        "FC Tokyo": 1.62,
+        "Draw": 3.5
+      },
+      "Unibet (NL)": {
+        "Avispa Fukuoka": 5.5,
+        "FC Tokyo": 1.57,
+        "Draw": 3.35
+      },
+      "Unibet (SE)": {
+        "Avispa Fukuoka": 5.5,
+        "FC Tokyo": 1.6,
+        "Draw": 3.35
+      },
+      "LeoVegas (SE)": {
+        "Avispa Fukuoka": 5.4,
+        "FC Tokyo": 1.54,
+        "Draw": 3.25
+      },
+      "PMU (FR)": {
+        "Avispa Fukuoka": 5.4,
+        "FC Tokyo": 1.45,
+        "Draw": 3.25
+      },
+      "Betfair": {
+        "Avispa Fukuoka": 6.0,
+        "FC Tokyo": 1.75,
+        "Draw": 3.6
+      },
+      "Matchbook": {
+        "Avispa Fukuoka": 6.2,
+        "FC Tokyo": 1.74,
+        "Draw": 3.55
       }
     }
   },
@@ -1667,89 +1693,145 @@
       "confidence": 24,
       "alert_type": "value",
       "alerted_at": "2026-12-12T14:42:03.522347+00:00"
+    },
+    {
+      "state_key": "4abaeaafaee8a5fabb9fb3a5c2074b97:h2h",
+      "event_id": "4abaeaafaee8a5fabb9fb3a5c2074b97",
+      "sport_key": "soccer",
+      "competition": "J League",
+      "home_team": "Hiroshima Sanfrecce FC",
+      "away_team": "Kashima Antlers",
+      "commence_time": "2026-12-13T05:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kashima Antlers",
+      "odds_at_alert": 4.0,
+      "stake_pct": 2.0,
+      "confidence": 9,
+      "alert_type": "value",
+      "alerted_at": "2026-12-13T06:22:41.354052+00:00"
+    },
+    {
+      "state_key": "4abaeaafaee8a5fabb9fb3a5c2074b97:h2h",
+      "event_id": "4abaeaafaee8a5fabb9fb3a5c2074b97",
+      "sport_key": "soccer",
+      "competition": "J League",
+      "home_team": "Hiroshima Sanfrecce FC",
+      "away_team": "Kashima Antlers",
+      "commence_time": "2026-12-13T05:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kashima Antlers",
+      "odds_at_alert": 3.9,
+      "stake_pct": 2.0,
+      "confidence": 6,
+      "alert_type": "value",
+      "alerted_at": "2026-12-13T06:22:41.874958+00:00"
+    },
+    {
+      "state_key": "4abaeaafaee8a5fabb9fb3a5c2074b97:h2h",
+      "event_id": "4abaeaafaee8a5fabb9fb3a5c2074b97",
+      "sport_key": "soccer",
+      "competition": "J League",
+      "home_team": "Hiroshima Sanfrecce FC",
+      "away_team": "Kashima Antlers",
+      "commence_time": "2026-12-13T05:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kashima Antlers",
+      "odds_at_alert": 3.9,
+      "stake_pct": 2.0,
+      "confidence": 6,
+      "alert_type": "value",
+      "alerted_at": "2026-12-13T06:22:42.385286+00:00"
+    },
+    {
+      "state_key": "4abaeaafaee8a5fabb9fb3a5c2074b97:h2h",
+      "event_id": "4abaeaafaee8a5fabb9fb3a5c2074b97",
+      "sport_key": "soccer",
+      "competition": "J League",
+      "home_team": "Hiroshima Sanfrecce FC",
+      "away_team": "Kashima Antlers",
+      "commence_time": "2026-12-13T05:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kashima Antlers",
+      "odds_at_alert": 3.85,
+      "stake_pct": 2.0,
+      "confidence": 5,
+      "alert_type": "value",
+      "alerted_at": "2026-12-13T06:22:44.062495+00:00"
+    },
+    {
+      "state_key": "4abaeaafaee8a5fabb9fb3a5c2074b97:h2h",
+      "event_id": "4abaeaafaee8a5fabb9fb3a5c2074b97",
+      "sport_key": "soccer",
+      "competition": "J League",
+      "home_team": "Hiroshima Sanfrecce FC",
+      "away_team": "Kashima Antlers",
+      "commence_time": "2026-12-13T05:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kashima Antlers",
+      "odds_at_alert": 4.2,
+      "stake_pct": 3.0,
+      "confidence": 15,
+      "alert_type": "value",
+      "alerted_at": "2026-12-13T06:22:44.666204+00:00"
+    },
+    {
+      "state_key": "c9dfa31ff38438af21ea9461de7cc449:h2h",
+      "event_id": "c9dfa31ff38438af21ea9461de7cc449",
+      "sport_key": "soccer",
+      "competition": "J League",
+      "home_team": "Kyoto Purple Sanga",
+      "away_team": "JEF United Chiba",
+      "commence_time": "2026-12-13T05:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kyoto Purple Sanga",
+      "odds_at_alert": 36.0,
+      "stake_pct": 5.0,
+      "confidence": 16,
+      "alert_type": "value",
+      "alerted_at": "2026-12-13T06:22:45.192504+00:00"
+    },
+    {
+      "state_key": "c9dfa31ff38438af21ea9461de7cc449:h2h",
+      "event_id": "c9dfa31ff38438af21ea9461de7cc449",
+      "sport_key": "soccer",
+      "competition": "J League",
+      "home_team": "Kyoto Purple Sanga",
+      "away_team": "JEF United Chiba",
+      "commence_time": "2026-12-13T05:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 9.6,
+      "stake_pct": 2.0,
+      "confidence": 7,
+      "alert_type": "value",
+      "alerted_at": "2026-12-13T06:22:45.709996+00:00"
+    },
+    {
+      "state_key": "82bb8a111eb1d7a4f4b977168197721c:h2h",
+      "event_id": "82bb8a111eb1d7a4f4b977168197721c",
+      "sport_key": "soccer",
+      "competition": "J League",
+      "home_team": "Fagiano Okayama",
+      "away_team": "Kashiwa Reysol",
+      "commence_time": "2026-12-13T05:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fagiano Okayama",
+      "odds_at_alert": 6.0,
+      "stake_pct": 2.0,
+      "confidence": 7,
+      "alert_type": "value",
+      "alerted_at": "2026-12-13T06:22:46.210863+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|888sport|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Betclic (FR)|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Betfair|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Betfair|Draw",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Betsson|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Coolbet|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Coolbet|Draw",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|LeoVegas (SE)|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Marathon Bet|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Marathon Bet|Draw",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Matchbook|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Matchbook|Draw",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Nordic Bet|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|PMU (FR)|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Tipico|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Unibet (FR)|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Unibet (NL)|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Unibet (NL)|Draw",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Unibet (SE)|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Unibet (SE)|Draw",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|William Hill|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Winamax (DE)|Alanyaspor",
-    "1ecd00743f9c036a5618d96b3a362bb8:h2h|Winamax (FR)|Alanyaspor",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Betclic (FR)|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Betclic (FR)|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Betfair|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Betfair|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Betsson|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Betsson|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Coolbet|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Coolbet|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|LeoVegas (SE)|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|LeoVegas (SE)|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Marathon Bet|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Marathon Bet|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Matchbook|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Matchbook|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Nordic Bet|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Nordic Bet|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|PMU (FR)|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Tipico|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Tipico|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Unibet (FR)|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Unibet (NL)|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Unibet (NL)|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Unibet (SE)|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Unibet (SE)|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|William Hill|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Winamax (DE)|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Winamax (DE)|Draw",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Winamax (FR)|Alavés",
-    "1f5686124b17d6802d5f8ed5cbbfa1b1:h2h|Winamax (FR)|Draw",
-    "a1038129623b94d229ca04b45497e33a:h2h|888sport|Al-Taawoun",
-    "a1038129623b94d229ca04b45497e33a:h2h|888sport|Neom",
-    "a1038129623b94d229ca04b45497e33a:h2h|Betclic (FR)|Al-Taawoun",
-    "a1038129623b94d229ca04b45497e33a:h2h|Betclic (FR)|Neom",
-    "a1038129623b94d229ca04b45497e33a:h2h|LeoVegas (SE)|Al-Taawoun",
-    "a1038129623b94d229ca04b45497e33a:h2h|LeoVegas (SE)|Neom",
-    "a1038129623b94d229ca04b45497e33a:h2h|PMU (FR)|Al-Taawoun",
-    "a1038129623b94d229ca04b45497e33a:h2h|PMU (FR)|Neom",
-    "a1038129623b94d229ca04b45497e33a:h2h|Tipico|Al-Taawoun",
-    "a1038129623b94d229ca04b45497e33a:h2h|Tipico|Neom",
-    "a1038129623b94d229ca04b45497e33a:h2h|Unibet (FR)|Al-Taawoun",
-    "a1038129623b94d229ca04b45497e33a:h2h|Unibet (FR)|Neom",
-    "a1038129623b94d229ca04b45497e33a:h2h|Unibet (NL)|Al-Taawoun",
-    "a1038129623b94d229ca04b45497e33a:h2h|Unibet (NL)|Neom",
-    "a1038129623b94d229ca04b45497e33a:h2h|Unibet (SE)|Al-Taawoun",
-    "a1038129623b94d229ca04b45497e33a:h2h|Unibet (SE)|Neom",
-    "a1038129623b94d229ca04b45497e33a:h2h|William Hill|Al-Taawoun",
-    "a1038129623b94d229ca04b45497e33a:h2h|William Hill|Neom",
-    "a1038129623b94d229ca04b45497e33a:h2h|Winamax (DE)|Al-Taawoun",
-    "a1038129623b94d229ca04b45497e33a:h2h|Winamax (DE)|Neom",
-    "a1038129623b94d229ca04b45497e33a:h2h|Winamax (FR)|Al-Taawoun",
-    "a1038129623b94d229ca04b45497e33a:h2h|Winamax (FR)|Neom",
-    "ef0f6dfa55c5d6ca1154126ceff2cd79:h2h|Betfair|Grenoble",
-    "ef0f6dfa55c5d6ca1154126ceff2cd79:h2h|Matchbook|Grenoble",
-    "ef0f6dfa55c5d6ca1154126ceff2cd79:h2h|PMU (FR)|Red Star",
-    "ef0f6dfa55c5d6ca1154126ceff2cd79:h2h|Tipico|Grenoble",
-    "ef0f6dfa55c5d6ca1154126ceff2cd79:h2h|Unibet (NL)|Red Star",
-    "ef0f6dfa55c5d6ca1154126ceff2cd79:h2h|Unibet (SE)|Red Star"
+    "4abaeaafaee8a5fabb9fb3a5c2074b97:h2h|Betfair|Kashima Antlers",
+    "4abaeaafaee8a5fabb9fb3a5c2074b97:h2h|Coolbet|Kashima Antlers",
+    "4abaeaafaee8a5fabb9fb3a5c2074b97:h2h|Matchbook|Kashima Antlers",
+    "4abaeaafaee8a5fabb9fb3a5c2074b97:h2h|Unibet (NL)|Kashima Antlers",
+    "4abaeaafaee8a5fabb9fb3a5c2074b97:h2h|Unibet (SE)|Kashima Antlers",
+    "82bb8a111eb1d7a4f4b977168197721c:h2h|Tipico|Fagiano Okayama",
+    "c9dfa31ff38438af21ea9461de7cc449:h2h|Betfair|Draw",
+    "c9dfa31ff38438af21ea9461de7cc449:h2h|Betfair|Kyoto Purple Sanga"
   ]
 }
