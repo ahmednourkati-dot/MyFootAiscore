@@ -1,117 +1,25 @@
 {
   "snapshots": {
-    "432b5acd90d1b4f45df5907ecb1c1289:h2h": {
-      "Betfair": {
-        "Cruz Azul": 3.65,
-        "Guadalajara": 2.14,
-        "Draw": 3.7
-      },
-      "GTbets": {
-        "Cruz Azul": 3.45,
-        "Guadalajara": 2.14,
-        "Draw": 3.36
-      },
-      "Betsson": {
-        "Cruz Azul": 3.35,
-        "Guadalajara": 2.12,
-        "Draw": 3.2
-      },
-      "Nordic Bet": {
-        "Cruz Azul": 3.35,
-        "Guadalajara": 2.12,
-        "Draw": 3.2
-      },
-      "Matchbook": {
-        "Cruz Azul": 3.7,
-        "Guadalajara": 2.14,
-        "Draw": 3.7
-      },
-      "Pinnacle": {
-        "Cruz Azul": 3.61,
-        "Guadalajara": 2.14,
-        "Draw": 3.49
-      },
-      "Marathon Bet": {
-        "Cruz Azul": 3.38,
-        "Guadalajara": 2.05,
-        "Draw": 3.3
-      },
-      "1xBet": {
-        "Cruz Azul": 3.4,
-        "Guadalajara": 2.07,
-        "Draw": 3.3
-      },
-      "Betclic (FR)": {
-        "Cruz Azul": 3.2,
-        "Guadalajara": 2.0,
-        "Draw": 3.23
-      },
-      "Coolbet": {
-        "Cruz Azul": 3.4,
-        "Guadalajara": 2.2,
-        "Draw": 3.3
-      },
-      "PMU (FR)": {
-        "Cruz Azul": 3.15,
-        "Guadalajara": 1.88,
-        "Draw": 3.1
-      },
-      "Unibet (SE)": {
-        "Cruz Azul": 3.4,
-        "Guadalajara": 2.02,
-        "Draw": 3.35
-      },
-      "LeoVegas (SE)": {
-        "Cruz Azul": 3.25,
-        "Guadalajara": 1.94,
-        "Draw": 3.2
-      },
-      "Unibet (NL)": {
-        "Cruz Azul": 3.4,
-        "Guadalajara": 2.02,
-        "Draw": 3.35
-      },
-      "BetOnline.ag": {
-        "Cruz Azul": 3.62,
-        "Guadalajara": 2.12,
-        "Draw": 3.48
-      },
-      "888sport": {
-        "Cruz Azul": 3.2,
-        "Guadalajara": 2.05,
-        "Draw": 3.1
-      },
-      "William Hill": {
-        "Cruz Azul": 3.2,
-        "Guadalajara": 2.05,
-        "Draw": 3.1
-      }
-    },
     "ffe5acf14de6464d0d863c750f77103c:h2h": {
       "Tipico": {
-        "1. FC Köln": 3.7,
-        "Bayer Leverkusen": 1.77,
-        "Draw": 3.6
-      },
-      "888sport": {
         "1. FC Köln": 3.5,
-        "Bayer Leverkusen": 1.85,
-        "Draw": 3.25
-      },
-      "1xBet": {
-        "1. FC Köln": 3.57,
-        "Bayer Leverkusen": 1.84,
+        "Bayer Leverkusen": 1.83,
         "Draw": 3.5
       },
-      "Pinnacle": {
-        "1. FC Köln": 3.59,
-        "Bayer Leverkusen": 1.91,
-        "Draw": 3.53
+      "888sport": {
+        "1. FC Köln": 3.3,
+        "Bayer Leverkusen": 1.95,
+        "Draw": 3.2
+      },
+      "1xBet": {
+        "1. FC Köln": 3.33,
+        "Bayer Leverkusen": 1.93,
+        "Draw": 3.45
       },
       "William Hill": {
-        "1. FC Köln": 3.5,
-        "Bayer Leverkusen": 1.85,
-        "Draw": 3.25
+        "1. FC Köln": 3.3,
+        "Bayer Leverkusen": 1.95,
+        "Draw": 3.2
       },
       "Unibet (SE)": {
         "1. FC Köln": 3.45,
@@ -130,64 +38,59 @@
       }
     },
     "c6f3d0ef3df7322d2f0ef392a84a9138:h2h": {
-      "Pinnacle": {
-        "AE Kifisia FC": 2.03,
-        "OFI Crete": 4.03,
-        "Draw": 3.32
-      },
       "Betsson": {
-        "AE Kifisia FC": 2.05,
+        "AE Kifisia FC": 2.02,
         "OFI Crete": 3.7,
-        "Draw": 3.3
+        "Draw": 3.45
       },
       "Betclic (FR)": {
-        "AE Kifisia FC": 1.82,
-        "OFI Crete": 3.78,
-        "Draw": 3.07
+        "AE Kifisia FC": 1.95,
+        "OFI Crete": 3.53,
+        "Draw": 3.1
       },
       "888sport": {
         "AE Kifisia FC": 2.05,
-        "OFI Crete": 3.6,
+        "OFI Crete": 3.4,
         "Draw": 3.1
       },
       "Nordic Bet": {
-        "AE Kifisia FC": 2.02,
+        "AE Kifisia FC": 1.98,
         "OFI Crete": 3.6,
-        "Draw": 3.2
+        "Draw": 3.3
       },
       "1xBet": {
-        "AE Kifisia FC": 1.99,
-        "OFI Crete": 3.78,
+        "AE Kifisia FC": 2.06,
+        "OFI Crete": 3.54,
         "Draw": 3.3
       },
       "Winamax (FR)": {
-        "AE Kifisia FC": 1.88,
-        "OFI Crete": 3.35,
+        "AE Kifisia FC": 1.94,
+        "OFI Crete": 3.25,
         "Draw": 3.15
       },
       "Unibet (FR)": {
-        "AE Kifisia FC": 1.83,
-        "OFI Crete": 3.45,
+        "AE Kifisia FC": 1.97,
+        "OFI Crete": 3.2,
         "Draw": 3.1
       },
       "Winamax (DE)": {
-        "AE Kifisia FC": 1.96,
-        "OFI Crete": 3.5,
+        "AE Kifisia FC": 2.0,
+        "OFI Crete": 3.4,
         "Draw": 3.3
       },
       "Tipico": {
-        "AE Kifisia FC": 1.9,
-        "OFI Crete": 3.7,
+        "AE Kifisia FC": 2.0,
+        "OFI Crete": 3.4,
         "Draw": 3.3
       },
       "Codere (IT)": {
-        "AE Kifisia FC": 1.97,
-        "OFI Crete": 3.55,
+        "AE Kifisia FC": 2.01,
+        "OFI Crete": 3.45,
         "Draw": 3.2
       },
       "William Hill": {
         "AE Kifisia FC": 2.05,
-        "OFI Crete": 3.6,
+        "OFI Crete": 3.4,
         "Draw": 3.1
       },
       "LeoVegas (SE)": {
@@ -211,26 +114,26 @@
         "Draw": 3.05
       },
       "Coolbet": {
-        "AE Kifisia FC": 2.05,
-        "OFI Crete": 3.75,
+        "AE Kifisia FC": 2.1,
+        "OFI Crete": 3.6,
         "Draw": 3.4
       },
       "BetOnline.ag": {
-        "AE Kifisia FC": 2.02,
-        "OFI Crete": 3.95,
-        "Draw": 3.2
+        "AE Kifisia FC": 2.06,
+        "OFI Crete": 3.5,
+        "Draw": 3.35
       },
       "Betfair": {
-        "AE Kifisia FC": 2.1,
-        "OFI Crete": 4.1,
-        "Draw": 3.35
+        "AE Kifisia FC": 2.2,
+        "OFI Crete": 3.8,
+        "Draw": 3.4
       }
     },
     "8d9df539be577e09b30caf4c40cf429b:h2h": {
       "Nordic Bet": {
-        "Besiktas JK": 1.5,
-        "Gazişehir Gaziantep": 5.45,
-        "Draw": 4.35
+        "Besiktas JK": 1.47,
+        "Gazişehir Gaziantep": 5.8,
+        "Draw": 4.39
       },
       "Marathon Bet": {
         "Besiktas JK": 1.49,
@@ -240,27 +143,27 @@
       "888sport": {
         "Besiktas JK": 1.5,
         "Gazişehir Gaziantep": 5.0,
-        "Draw": 4.2
+        "Draw": 4.33
       },
       "Betsson": {
-        "Besiktas JK": 1.5,
-        "Gazişehir Gaziantep": 5.5,
+        "Besiktas JK": 1.48,
+        "Gazişehir Gaziantep": 5.85,
         "Draw": 4.4
       },
       "Winamax (FR)": {
-        "Besiktas JK": 1.47,
-        "Gazişehir Gaziantep": 4.9,
-        "Draw": 4.5
-      },
-      "Winamax (DE)": {
-        "Besiktas JK": 1.48,
+        "Besiktas JK": 1.44,
         "Gazişehir Gaziantep": 5.0,
         "Draw": 4.6
       },
-      "Unibet (FR)": {
+      "Winamax (DE)": {
         "Besiktas JK": 1.45,
-        "Gazişehir Gaziantep": 4.85,
-        "Draw": 4.1
+        "Gazişehir Gaziantep": 5.1,
+        "Draw": 4.7
+      },
+      "Unibet (FR)": {
+        "Besiktas JK": 1.46,
+        "Gazişehir Gaziantep": 5.1,
+        "Draw": 4.2
       },
       "1xBet": {
         "Besiktas JK": 1.55,
@@ -268,29 +171,24 @@
         "Draw": 4.74
       },
       "Tipico": {
-        "Besiktas JK": 1.5,
-        "Gazişehir Gaziantep": 6.0,
-        "Draw": 4.4
-      },
-      "Betclic (FR)": {
-        "Besiktas JK": 1.46,
-        "Gazişehir Gaziantep": 5.0,
-        "Draw": 4.25
-      },
-      "Betfair": {
-        "Besiktas JK": 1.56,
-        "Gazişehir Gaziantep": 6.0,
+        "Besiktas JK": 1.47,
+        "Gazişehir Gaziantep": 5.8,
         "Draw": 4.8
       },
-      "Pinnacle": {
-        "Besiktas JK": 1.56,
-        "Gazişehir Gaziantep": 5.37,
-        "Draw": 4.68
+      "Betclic (FR)": {
+        "Besiktas JK": 1.47,
+        "Gazişehir Gaziantep": 5.25,
+        "Draw": 4.4
+      },
+      "Betfair": {
+        "Besiktas JK": 1.54,
+        "Gazişehir Gaziantep": 6.2,
+        "Draw": 5.0
       },
       "William Hill": {
         "Besiktas JK": 1.5,
         "Gazişehir Gaziantep": 5.0,
-        "Draw": 4.2
+        "Draw": 4.33
       },
       "Unibet (SE)": {
         "Besiktas JK": 1.55,
@@ -313,9 +211,9 @@
         "Draw": 3.9
       },
       "Codere (IT)": {
-        "Besiktas JK": 1.49,
-        "Gazişehir Gaziantep": 5.4,
-        "Draw": 4.6
+        "Besiktas JK": 1.47,
+        "Gazişehir Gaziantep": 5.6,
+        "Draw": 4.7
       },
       "GTbets": {
         "Besiktas JK": 1.49,
@@ -323,19 +221,141 @@
         "Draw": 4.63
       },
       "Coolbet": {
-        "Besiktas JK": 1.53,
-        "Gazişehir Gaziantep": 5.5,
+        "Besiktas JK": 1.52,
+        "Gazişehir Gaziantep": 5.75,
         "Draw": 4.5
       },
       "BetOnline.ag": {
-        "Besiktas JK": 1.54,
-        "Gazişehir Gaziantep": 5.35,
-        "Draw": 4.68
+        "Besiktas JK": 1.51,
+        "Gazişehir Gaziantep": 5.75,
+        "Draw": 4.7
       },
       "Matchbook": {
-        "Besiktas JK": 1.6,
-        "Gazişehir Gaziantep": 6.0,
-        "Draw": 4.6
+        "Besiktas JK": 1.54,
+        "Gazişehir Gaziantep": 6.2,
+        "Draw": 4.9
+      }
+    },
+    "782e788027c3b83404872cc28710d661:h2h": {
+      "Marathon Bet": {
+        "Atalanta BC": 1.82,
+        "Genoa": 4.25,
+        "Draw": 3.84
+      },
+      "888sport": {
+        "Atalanta BC": 1.8,
+        "Genoa": 4.0,
+        "Draw": 3.6
+      },
+      "William Hill": {
+        "Atalanta BC": 1.8,
+        "Genoa": 4.0,
+        "Draw": 3.6
+      },
+      "Winamax (DE)": {
+        "Atalanta BC": 1.74,
+        "Genoa": 3.9,
+        "Draw": 3.8
+      },
+      "Tipico": {
+        "Atalanta BC": 1.75,
+        "Genoa": 4.3,
+        "Draw": 3.9
+      },
+      "1xBet": {
+        "Atalanta BC": 1.87,
+        "Genoa": 4.38,
+        "Draw": 3.95
+      },
+      "Betclic (FR)": {
+        "Atalanta BC": 1.78,
+        "Genoa": 4.1,
+        "Draw": 3.93
+      },
+      "Unibet (FR)": {
+        "Atalanta BC": 1.73,
+        "Genoa": 3.9,
+        "Draw": 3.7
+      },
+      "MyBookie.ag": {
+        "Atalanta BC": 1.79,
+        "Genoa": 4.1,
+        "Draw": 3.9
+      },
+      "Winamax (FR)": {
+        "Atalanta BC": 1.72,
+        "Genoa": 3.8,
+        "Draw": 3.7
+      },
+      "Unibet (NL)": {
+        "Atalanta BC": 1.79,
+        "Genoa": 4.3,
+        "Draw": 3.9
+      },
+      "LeoVegas (SE)": {
+        "Atalanta BC": 1.74,
+        "Genoa": 4.1,
+        "Draw": 3.75
+      },
+      "Unibet (SE)": {
+        "Atalanta BC": 1.82,
+        "Genoa": 4.5,
+        "Draw": 4.0
+      },
+      "PMU (FR)": {
+        "Atalanta BC": 1.68,
+        "Genoa": 3.9,
+        "Draw": 3.6
+      },
+      "Nordic Bet": {
+        "Atalanta BC": 1.82,
+        "Genoa": 4.05,
+        "Draw": 3.75
+      },
+      "Betsson": {
+        "Atalanta BC": 1.85,
+        "Genoa": 4.1,
+        "Draw": 3.8
+      },
+      "Betfair": {
+        "Atalanta BC": 1.87,
+        "Genoa": 4.5,
+        "Draw": 4.0
+      },
+      "Codere (IT)": {
+        "Atalanta BC": 1.81,
+        "Genoa": 4.0,
+        "Draw": 3.85
+      },
+      "Coolbet": {
+        "Atalanta BC": 1.85,
+        "Genoa": 4.2,
+        "Draw": 4.0
+      },
+      "Everygame": {
+        "Atalanta BC": 1.8,
+        "Genoa": 4.1,
+        "Draw": 3.85
+      },
+      "Matchbook": {
+        "Atalanta BC": 1.87,
+        "Genoa": 4.5,
+        "Draw": 4.0
+      },
+      "GTbets": {
+        "Atalanta BC": 1.83,
+        "Genoa": 4.19,
+        "Draw": 3.8
+      },
+      "BetOnline.ag": {
+        "Atalanta BC": 1.83,
+        "Genoa": 4.28,
+        "Draw": 3.9
+      },
+      "BetAnything": {
+        "Atalanta BC": 1.83,
+        "Genoa": 4.15,
+        "Draw": 3.85
       }
     }
   },
