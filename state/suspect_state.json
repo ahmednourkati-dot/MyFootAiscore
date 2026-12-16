@@ -1,301 +1,361 @@
 {
   "snapshots": {
-    "170e32e5c0094c39ceb17301c4b73875:h2h": {
-      "PMU (FR)": {
-        "Al-Hazem": 6.25,
-        "Al-Qadsiah": 1.28,
-        "Draw": 4.6
-      },
+    "5cf5b8bf9b3afa4fc78c205a510a5181:h2h": {
       "Unibet (SE)": {
-        "Al-Hazem": 6.5,
-        "Al-Qadsiah": 1.35,
-        "Draw": 4.8
-      },
-      "LeoVegas (SE)": {
-        "Al-Hazem": 6.4,
-        "Al-Qadsiah": 1.32,
-        "Draw": 4.7
-      },
-      "Unibet (NL)": {
-        "Al-Hazem": 6.5,
-        "Al-Qadsiah": 1.35,
-        "Draw": 4.8
-      },
-      "Unibet (FR)": {
-        "Al-Hazem": 5.4,
-        "Al-Qadsiah": 1.33,
-        "Draw": 4.55
-      },
-      "Betclic (FR)": {
-        "Al-Hazem": 5.75,
-        "Al-Qadsiah": 1.39,
-        "Draw": 4.85
-      },
-      "Winamax (FR)": {
-        "Al-Hazem": 5.0,
-        "Al-Qadsiah": 1.34,
-        "Draw": 5.5
-      },
-      "Winamax (DE)": {
-        "Al-Hazem": 5.1,
-        "Al-Qadsiah": 1.36,
-        "Draw": 5.7
-      },
-      "1xBet": {
-        "Al-Hazem": 6.32,
-        "Al-Qadsiah": 1.37,
-        "Draw": 5.44
-      },
-      "Pinnacle": {
-        "Al-Hazem": 5.92,
-        "Al-Qadsiah": 1.41,
-        "Draw": 5.69
-      },
-      "Betfair": {
-        "Al-Hazem": 6.6,
-        "Al-Qadsiah": 1.45,
-        "Draw": 5.8
-      },
-      "888sport": {
-        "Al-Hazem": 5.5,
-        "Al-Qadsiah": 1.36,
-        "Draw": 4.8
-      },
-      "William Hill": {
-        "Al-Hazem": 5.5,
-        "Al-Qadsiah": 1.36,
-        "Draw": 4.8
-      },
-      "Tipico": {
-        "Al-Hazem": 6.0,
-        "Al-Qadsiah": 1.35,
-        "Draw": 5.2
-      }
-    },
-    "b5b06a1d5561eae0f11dbedb71a20bf0:h2h": {
-      "Unibet (SE)": {
-        "Al-Ahli": 1.38,
-        "Al-Ettifaq": 6.4,
-        "Draw": 4.6
-      },
-      "LeoVegas (SE)": {
-        "Al-Ahli": 1.35,
-        "Al-Ettifaq": 6.25,
-        "Draw": 4.5
-      },
-      "PMU (FR)": {
-        "Al-Ahli": 1.3,
-        "Al-Ettifaq": 6.1,
-        "Draw": 4.3
-      },
-      "Unibet (NL)": {
-        "Al-Ahli": 1.38,
-        "Al-Ettifaq": 6.4,
-        "Draw": 4.6
-      },
-      "Unibet (FR)": {
-        "Al-Ahli": 1.37,
-        "Al-Ettifaq": 5.4,
-        "Draw": 4.15
-      },
-      "Betclic (FR)": {
-        "Al-Ahli": 1.4,
-        "Al-Ettifaq": 6.0,
-        "Draw": 4.5
-      },
-      "Winamax (FR)": {
-        "Al-Ahli": 1.38,
-        "Al-Ettifaq": 5.6,
-        "Draw": 4.6
-      },
-      "Winamax (DE)": {
-        "Al-Ahli": 1.4,
-        "Al-Ettifaq": 5.8,
-        "Draw": 4.8
-      },
-      "1xBet": {
-        "Al-Ahli": 1.45,
-        "Al-Ettifaq": 6.24,
-        "Draw": 4.6
-      },
-      "Pinnacle": {
-        "Al-Ahli": 1.45,
-        "Al-Ettifaq": 6.32,
-        "Draw": 4.84
-      },
-      "888sport": {
-        "Al-Ahli": 1.4,
-        "Al-Ettifaq": 5.5,
-        "Draw": 4.2
-      },
-      "William Hill": {
-        "Al-Ahli": 1.4,
-        "Al-Ettifaq": 5.5,
-        "Draw": 4.2
-      },
-      "Betfair": {
-        "Al-Ahli": 1.5,
-        "Al-Ettifaq": 6.6,
-        "Draw": 5.0
-      },
-      "Tipico": {
-        "Al-Ahli": 1.35,
-        "Al-Ettifaq": 6.5,
-        "Draw": 4.9
-      }
-    },
-    "73092891c64fae82830a47ea5e80f5e5:h2h": {
-      "Pinnacle": {
-        "CE Europa": 3.1,
-        "Málaga": 2.29,
-        "Draw": 3.36
-      },
-      "Tipico": {
-        "CE Europa": 3.0,
-        "Málaga": 2.05,
-        "Draw": 3.4
-      },
-      "888sport": {
-        "CE Europa": 2.9,
-        "Málaga": 2.25,
-        "Draw": 3.2
-      },
-      "Betfair": {
-        "CE Europa": 3.2,
-        "Málaga": 2.34,
-        "Draw": 3.65
-      },
-      "Codere (IT)": {
-        "CE Europa": 2.95,
-        "Málaga": 2.28,
-        "Draw": 3.4
-      },
-      "Winamax (DE)": {
-        "CE Europa": 2.85,
-        "Málaga": 2.2,
-        "Draw": 3.45
-      },
-      "1xBet": {
-        "CE Europa": 3.07,
-        "Málaga": 2.32,
-        "Draw": 3.5
-      },
-      "William Hill": {
-        "CE Europa": 2.9,
-        "Málaga": 2.25,
-        "Draw": 3.2
-      },
-      "Winamax (FR)": {
-        "CE Europa": 2.8,
-        "Málaga": 2.15,
-        "Draw": 3.35
-      },
-      "Unibet (SE)": {
-        "CE Europa": 2.95,
-        "Málaga": 2.28,
-        "Draw": 3.5
-      },
-      "LeoVegas (SE)": {
-        "CE Europa": 2.8,
-        "Málaga": 2.23,
-        "Draw": 3.35
-      },
-      "Unibet (NL)": {
-        "CE Europa": 2.95,
-        "Málaga": 2.28,
-        "Draw": 3.5
-      },
-      "Unibet (FR)": {
-        "CE Europa": 2.9,
-        "Málaga": 2.1,
+        "FC Machida Zelvia": 2.65,
+        "Kashima Antlers": 2.48,
         "Draw": 3.25
       },
       "PMU (FR)": {
-        "CE Europa": 2.75,
-        "Málaga": 2.17,
-        "Draw": 3.3
-      },
-      "Betclic (FR)": {
-        "CE Europa": 2.9,
-        "Málaga": 2.25,
-        "Draw": 3.43
-      }
-    },
-    "28cddf51f8629ee5b6b8b9925cf57fc8:h2h": {
-      "Pinnacle": {
-        "Real Betis": 1.38,
-        "Zamora CF": 7.64,
-        "Draw": 4.94
-      },
-      "Tipico": {
-        "Real Betis": 1.28,
-        "Zamora CF": 7.8,
-        "Draw": 4.8
-      },
-      "888sport": {
-        "Real Betis": 1.36,
-        "Zamora CF": 7.0,
-        "Draw": 4.5
-      },
-      "Betfair": {
-        "Real Betis": 1.42,
-        "Zamora CF": 8.2,
-        "Draw": 5.5
-      },
-      "Codere (IT)": {
-        "Real Betis": 1.41,
-        "Zamora CF": 7.0,
-        "Draw": 4.6
-      },
-      "Winamax (DE)": {
-        "Real Betis": 1.38,
-        "Zamora CF": 6.75,
-        "Draw": 4.9
-      },
-      "1xBet": {
-        "Real Betis": 1.39,
-        "Zamora CF": 8.0,
-        "Draw": 5.05
-      },
-      "William Hill": {
-        "Real Betis": 1.36,
-        "Zamora CF": 7.0,
-        "Draw": 4.5
-      },
-      "Winamax (FR)": {
-        "Real Betis": 1.35,
-        "Zamora CF": 6.5,
-        "Draw": 4.6
-      },
-      "Unibet (SE)": {
-        "Real Betis": 1.36,
-        "Zamora CF": 8.0,
-        "Draw": 4.8
-      },
-      "LeoVegas (SE)": {
-        "Real Betis": 1.34,
-        "Zamora CF": 7.5,
-        "Draw": 4.6
+        "FC Machida Zelvia": 2.55,
+        "Kashima Antlers": 2.38,
+        "Draw": 3.1
       },
       "Unibet (NL)": {
-        "Real Betis": 1.36,
-        "Zamora CF": 8.0,
-        "Draw": 4.8
+        "FC Machida Zelvia": 2.65,
+        "Kashima Antlers": 2.48,
+        "Draw": 3.25
       },
-      "Unibet (FR)": {
-        "Real Betis": 1.34,
-        "Zamora CF": 6.5,
-        "Draw": 4.5
-      },
-      "PMU (FR)": {
-        "Real Betis": 1.32,
-        "Zamora CF": 7.0,
-        "Draw": 4.5
+      "LeoVegas (SE)": {
+        "FC Machida Zelvia": 2.65,
+        "Kashima Antlers": 2.5,
+        "Draw": 3.25
       },
       "Betclic (FR)": {
-        "Real Betis": 1.38,
-        "Zamora CF": 6.75,
-        "Draw": 4.75
+        "FC Machida Zelvia": 2.55,
+        "Kashima Antlers": 2.43,
+        "Draw": 3.17
+      },
+      "Coolbet": {
+        "FC Machida Zelvia": 2.7,
+        "Kashima Antlers": 2.6,
+        "Draw": 3.3
+      },
+      "Unibet (FR)": {
+        "FC Machida Zelvia": 2.5,
+        "Kashima Antlers": 2.35,
+        "Draw": 3.1
+      },
+      "BetOnline.ag": {
+        "FC Machida Zelvia": 2.72,
+        "Kashima Antlers": 2.66,
+        "Draw": 3.3
+      },
+      "Nordic Bet": {
+        "FC Machida Zelvia": 2.62,
+        "Kashima Antlers": 2.52,
+        "Draw": 3.2
+      },
+      "Betsson": {
+        "FC Machida Zelvia": 2.62,
+        "Kashima Antlers": 2.52,
+        "Draw": 3.2
+      },
+      "Pinnacle": {
+        "FC Machida Zelvia": 2.78,
+        "Kashima Antlers": 2.66,
+        "Draw": 3.39
+      },
+      "Winamax (DE)": {
+        "FC Machida Zelvia": 2.55,
+        "Kashima Antlers": 2.45,
+        "Draw": 3.3
+      },
+      "Winamax (FR)": {
+        "FC Machida Zelvia": 2.45,
+        "Kashima Antlers": 2.35,
+        "Draw": 3.15
+      },
+      "1xBet": {
+        "FC Machida Zelvia": 2.76,
+        "Kashima Antlers": 2.59,
+        "Draw": 3.35
+      },
+      "Marathon Bet": {
+        "FC Machida Zelvia": 2.69,
+        "Kashima Antlers": 2.52,
+        "Draw": 3.26
+      },
+      "888sport": {
+        "FC Machida Zelvia": 2.62,
+        "Kashima Antlers": 2.5,
+        "Draw": 3.1
+      },
+      "William Hill": {
+        "FC Machida Zelvia": 2.62,
+        "Kashima Antlers": 2.5,
+        "Draw": 3.1
+      },
+      "Tipico": {
+        "FC Machida Zelvia": 2.45,
+        "Kashima Antlers": 2.6,
+        "Draw": 3.3
+      },
+      "Betfair": {
+        "FC Machida Zelvia": 2.86,
+        "Kashima Antlers": 2.68,
+        "Draw": 3.45
+      },
+      "BetAnything": {
+        "FC Machida Zelvia": 2.72,
+        "Kashima Antlers": 2.66,
+        "Draw": 3.3
+      },
+      "Matchbook": {
+        "FC Machida Zelvia": 2.82,
+        "Kashima Antlers": 2.7,
+        "Draw": 3.45
+      }
+    },
+    "658c3c746551c326fdfd7dedeaa2928e:h2h": {
+      "Unibet (NL)": {
+        "Gamba Osaka": 3.45,
+        "Kashiwa Reysol": 1.91,
+        "Draw": 3.65
+      },
+      "LeoVegas (SE)": {
+        "Gamba Osaka": 3.5,
+        "Kashiwa Reysol": 1.92,
+        "Draw": 3.7
+      },
+      "Unibet (SE)": {
+        "Gamba Osaka": 3.45,
+        "Kashiwa Reysol": 1.91,
+        "Draw": 3.65
+      },
+      "PMU (FR)": {
+        "Gamba Osaka": 3.3,
+        "Kashiwa Reysol": 1.82,
+        "Draw": 3.5
+      },
+      "Betclic (FR)": {
+        "Gamba Osaka": 3.6,
+        "Kashiwa Reysol": 1.77,
+        "Draw": 3.63
+      },
+      "Coolbet": {
+        "Gamba Osaka": 3.6,
+        "Kashiwa Reysol": 1.9,
+        "Draw": 3.85
+      },
+      "Unibet (FR)": {
+        "Gamba Osaka": 3.4,
+        "Kashiwa Reysol": 1.81,
+        "Draw": 3.45
+      },
+      "BetOnline.ag": {
+        "Gamba Osaka": 3.7,
+        "Kashiwa Reysol": 1.96,
+        "Draw": 3.75
+      },
+      "Nordic Bet": {
+        "Gamba Osaka": 3.55,
+        "Kashiwa Reysol": 1.9,
+        "Draw": 3.5
+      },
+      "Betsson": {
+        "Gamba Osaka": 3.55,
+        "Kashiwa Reysol": 1.9,
+        "Draw": 3.5
+      },
+      "Pinnacle": {
+        "Gamba Osaka": 3.8,
+        "Kashiwa Reysol": 1.95,
+        "Draw": 3.88
+      },
+      "Winamax (DE)": {
+        "Gamba Osaka": 3.35,
+        "Kashiwa Reysol": 1.86,
+        "Draw": 3.65
+      },
+      "Winamax (FR)": {
+        "Gamba Osaka": 3.2,
+        "Kashiwa Reysol": 1.82,
+        "Draw": 3.5
+      },
+      "1xBet": {
+        "Gamba Osaka": 3.77,
+        "Kashiwa Reysol": 1.92,
+        "Draw": 3.82
+      },
+      "Marathon Bet": {
+        "Gamba Osaka": 3.68,
+        "Kashiwa Reysol": 1.87,
+        "Draw": 3.72
+      },
+      "888sport": {
+        "Gamba Osaka": 3.6,
+        "Kashiwa Reysol": 1.85,
+        "Draw": 3.5
+      },
+      "William Hill": {
+        "Gamba Osaka": 3.5,
+        "Kashiwa Reysol": 1.91,
+        "Draw": 3.5
+      },
+      "Tipico": {
+        "Gamba Osaka": 3.8,
+        "Kashiwa Reysol": 1.77,
+        "Draw": 3.7
+      },
+      "Betfair": {
+        "Gamba Osaka": 4.0,
+        "Kashiwa Reysol": 1.96,
+        "Draw": 4.0
+      },
+      "BetAnything": {
+        "Gamba Osaka": 3.8,
+        "Kashiwa Reysol": 1.93,
+        "Draw": 3.8
+      },
+      "Matchbook": {
+        "Gamba Osaka": 3.95,
+        "Kashiwa Reysol": 1.96,
+        "Draw": 3.95
+      }
+    },
+    "f83e7ae648d3630d3faf7754b8928b19:h2h": {
+      "Unibet (NL)": {
+        "Al-Fateh": 2.65,
+        "Al-Kholood": 2.32,
+        "Draw": 3.45
+      },
+      "LeoVegas (SE)": {
+        "Al-Fateh": 2.6,
+        "Al-Kholood": 2.25,
+        "Draw": 3.35
+      },
+      "PMU (FR)": {
+        "Al-Fateh": 2.5,
+        "Al-Kholood": 2.18,
+        "Draw": 3.25
+      },
+      "Unibet (SE)": {
+        "Al-Fateh": 2.65,
+        "Al-Kholood": 2.32,
+        "Draw": 3.45
+      },
+      "Betclic (FR)": {
+        "Al-Fateh": 2.67,
+        "Al-Kholood": 2.27,
+        "Draw": 3.55
+      },
+      "Winamax (FR)": {
+        "Al-Fateh": 2.4,
+        "Al-Kholood": 2.15,
+        "Draw": 3.5
+      },
+      "Winamax (DE)": {
+        "Al-Fateh": 2.5,
+        "Al-Kholood": 2.25,
+        "Draw": 3.6
+      },
+      "Unibet (FR)": {
+        "Al-Fateh": 2.55,
+        "Al-Kholood": 2.15,
+        "Draw": 3.35
+      },
+      "1xBet": {
+        "Al-Fateh": 2.69,
+        "Al-Kholood": 2.37,
+        "Draw": 3.62
+      },
+      "Pinnacle": {
+        "Al-Fateh": 2.76,
+        "Al-Kholood": 2.42,
+        "Draw": 3.7
+      },
+      "Betfair": {
+        "Al-Fateh": 2.86,
+        "Al-Kholood": 2.5,
+        "Draw": 3.8
+      },
+      "888sport": {
+        "Al-Fateh": 2.6,
+        "Al-Kholood": 2.3,
+        "Draw": 3.3
+      },
+      "William Hill": {
+        "Al-Fateh": 2.6,
+        "Al-Kholood": 2.3,
+        "Draw": 3.3
+      },
+      "Tipico": {
+        "Al-Fateh": 2.75,
+        "Al-Kholood": 2.2,
+        "Draw": 3.6
+      }
+    },
+    "3d7902323a983254952cd6eb8ea963f6:h2h": {
+      "PMU (FR)": {
+        "Al-Shabab": 1.93,
+        "Neom": 2.85,
+        "Draw": 3.35
+      },
+      "LeoVegas (SE)": {
+        "Al-Shabab": 2.0,
+        "Neom": 2.95,
+        "Draw": 3.45
+      },
+      "Unibet (SE)": {
+        "Al-Shabab": 2.06,
+        "Neom": 3.0,
+        "Draw": 3.55
+      },
+      "Unibet (NL)": {
+        "Al-Shabab": 2.06,
+        "Neom": 3.0,
+        "Draw": 3.55
+      },
+      "Betclic (FR)": {
+        "Al-Shabab": 1.98,
+        "Neom": 3.17,
+        "Draw": 3.55
+      },
+      "Unibet (FR)": {
+        "Al-Shabab": 1.88,
+        "Neom": 3.0,
+        "Draw": 3.35
+      },
+      "1xBet": {
+        "Al-Shabab": 2.08,
+        "Neom": 3.19,
+        "Draw": 3.63
+      },
+      "Pinnacle": {
+        "Al-Shabab": 2.18,
+        "Neom": 3.03,
+        "Draw": 3.86
+      },
+      "Winamax (FR)": {
+        "Al-Shabab": 1.9,
+        "Neom": 2.8,
+        "Draw": 3.5
+      },
+      "Winamax (DE)": {
+        "Al-Shabab": 2.0,
+        "Neom": 3.0,
+        "Draw": 3.6
+      },
+      "888sport": {
+        "Al-Shabab": 2.05,
+        "Neom": 2.9,
+        "Draw": 3.4
+      },
+      "William Hill": {
+        "Al-Shabab": 2.05,
+        "Neom": 2.9,
+        "Draw": 3.4
+      },
+      "Betfair": {
+        "Al-Shabab": 2.24,
+        "Neom": 3.2,
+        "Draw": 3.9
+      },
+      "Tipico": {
+        "Al-Shabab": 2.0,
+        "Neom": 3.1,
+        "Draw": 3.7
       }
     }
   },
@@ -1839,8 +1899,5 @@
     }
   ],
   "results_history": [],
-  "value_alerted": [
-    "170e32e5c0094c39ceb17301c4b73875:h2h|Betfair|Al-Hazem",
-    "28cddf51f8629ee5b6b8b9925cf57fc8:h2h|Betfair|Draw"
-  ]
+  "value_alerted": []
 }
