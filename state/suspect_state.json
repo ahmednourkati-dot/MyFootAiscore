@@ -1,261 +1,351 @@
 {
   "snapshots": {
-    "d9f1d1a0a6be2c51939a08e3889c018b:h2h": {
-      "Pinnacle": {
-        "Andorra CF": 1.31,
-        "Tenerife": 12.21,
-        "Draw": 4.57
-      },
-      "William Hill": {
-        "Andorra CF": 1.29,
-        "Tenerife": 11.0,
-        "Draw": 4.5
-      },
-      "Tipico": {
-        "Andorra CF": 1.22,
-        "Tenerife": 10.0,
-        "Draw": 5.2
-      },
-      "Winamax (FR)": {
-        "Andorra CF": 1.25,
-        "Tenerife": 10.5,
-        "Draw": 4.4
+    "19dc94fc421dfe372265f0bb40f38edd:h2h": {
+      "Nordic Bet": {
+        "Perth Glory": 4.65,
+        "Sydney FC": 1.62,
+        "Draw": 3.85
       },
       "888sport": {
-        "Andorra CF": 1.29,
-        "Tenerife": 11.0,
-        "Draw": 4.5
-      },
-      "Betclic (FR)": {
-        "Andorra CF": 1.21,
-        "Tenerife": 11.0,
-        "Draw": 4.3
-      },
-      "Unibet (FR)": {
-        "Andorra CF": 1.22,
-        "Tenerife": 10.5,
-        "Draw": 3.9
-      },
-      "Winamax (DE)": {
-        "Andorra CF": 1.27,
-        "Tenerife": 11.0,
-        "Draw": 4.5
-      },
-      "LeoVegas (SE)": {
-        "Andorra CF": 1.26,
-        "Tenerife": 11.5,
-        "Draw": 4.5
-      },
-      "Unibet (SE)": {
-        "Andorra CF": 1.26,
-        "Tenerife": 12.0,
-        "Draw": 4.5
-      },
-      "Unibet (NL)": {
-        "Andorra CF": 1.22,
-        "Tenerife": 11.5,
-        "Draw": 4.4
-      },
-      "Betfair": {
-        "Andorra CF": 1.3,
-        "Tenerife": 17.5,
-        "Draw": 5.7
-      }
-    },
-    "cf715b8d49523aaaf8c55f1373c3ad40:h2h": {
-      "Pinnacle": {
-        "HamKam": 9.33,
-        "Kongsvinger": 9.39,
-        "Draw": 1.17
-      },
-      "Betclic (FR)": {
-        "HamKam": 24.0,
-        "Kongsvinger": 40.0,
-        "Draw": 1.01
-      },
-      "Winamax (DE)": {
-        "HamKam": 14.5,
-        "Kongsvinger": 15.0,
-        "Draw": 1.06
-      },
-      "PMU (FR)": {
-        "HamKam": 8.0,
-        "Kongsvinger": 10.0,
-        "Draw": 1.03
-      },
-      "LeoVegas (SE)": {
-        "HamKam": 10.0,
-        "Kongsvinger": 12.0,
-        "Draw": 1.04
-      },
-      "Unibet (NL)": {
-        "HamKam": 18.0,
-        "Kongsvinger": 16.0,
-        "Draw": 1.01
-      },
-      "Unibet (SE)": {
-        "HamKam": 34.0,
-        "Kongsvinger": 41.0,
-        "Draw": 1.01
-      }
-    },
-    "1244853e66327766cb44cf0a9726fc5a:h2h": {
-      "Pinnacle": {
-        "Cádiz CF": 1.43,
-        "Sporting Gijón": 10.28,
-        "Draw": 3.7
-      },
-      "William Hill": {
-        "Cádiz CF": 1.44,
-        "Sporting Gijón": 8.0,
-        "Draw": 3.6
-      },
-      "Tipico": {
-        "Cádiz CF": 1.45,
-        "Sporting Gijón": 6.5,
+        "Perth Glory": 4.5,
+        "Sydney FC": 1.67,
         "Draw": 3.8
-      },
-      "Winamax (FR)": {
-        "Cádiz CF": 1.41,
-        "Sporting Gijón": 8.0,
-        "Draw": 3.35
-      },
-      "888sport": {
-        "Cádiz CF": 1.44,
-        "Sporting Gijón": 8.0,
-        "Draw": 3.6
-      },
-      "Winamax (DE)": {
-        "Cádiz CF": 1.44,
-        "Sporting Gijón": 8.5,
-        "Draw": 3.45
-      },
-      "Unibet (NL)": {
-        "Cádiz CF": 1.33,
-        "Sporting Gijón": 9.0,
-        "Draw": 3.65
-      },
-      "LeoVegas (SE)": {
-        "Cádiz CF": 1.38,
-        "Sporting Gijón": 9.0,
-        "Draw": 3.75
-      },
-      "Unibet (SE)": {
-        "Cádiz CF": 1.38,
-        "Sporting Gijón": 9.0,
-        "Draw": 3.75
-      },
-      "PMU (FR)": {
-        "Cádiz CF": 1.28,
-        "Sporting Gijón": 8.5,
-        "Draw": 3.55
-      },
-      "Betfair": {
-        "Cádiz CF": 1.52,
-        "Sporting Gijón": 10.0,
-        "Draw": 3.95
-      }
-    },
-    "f8821ff1f7b5f6b0db786c525cd06754:h2h": {
-      "Unibet (NL)": {
-        "Lech Poznań": 1.8,
-        "Wisła Płock": 4.0,
-        "Draw": 3.85
-      },
-      "LeoVegas (SE)": {
-        "Lech Poznań": 1.71,
-        "Wisła Płock": 3.75,
-        "Draw": 3.6
-      },
-      "PMU (FR)": {
-        "Lech Poznań": 1.71,
-        "Wisła Płock": 3.75,
-        "Draw": 3.6
-      },
-      "Unibet (SE)": {
-        "Lech Poznań": 1.8,
-        "Wisła Płock": 4.0,
-        "Draw": 3.85
       },
       "Betsson": {
-        "Lech Poznań": 1.9,
-        "Wisła Płock": 3.5,
-        "Draw": 3.6
-      },
-      "Unibet (FR)": {
-        "Lech Poznań": 1.72,
-        "Wisła Płock": 3.35,
-        "Draw": 3.55
-      },
-      "Nordic Bet": {
-        "Lech Poznań": 1.9,
-        "Wisła Płock": 3.5,
-        "Draw": 3.6
-      },
-      "Betclic (FR)": {
-        "Lech Poznań": 1.8,
-        "Wisła Płock": 3.32,
-        "Draw": 3.53
-      },
-      "1xBet": {
-        "Lech Poznań": 1.94,
-        "Wisła Płock": 3.56,
-        "Draw": 3.92
-      },
-      "Winamax (FR)": {
-        "Lech Poznań": 1.78,
-        "Wisła Płock": 3.1,
-        "Draw": 3.55
-      },
-      "Winamax (DE)": {
-        "Lech Poznań": 1.84,
-        "Wisła Płock": 3.25,
-        "Draw": 3.75
-      },
-      "Codere (IT)": {
-        "Lech Poznań": 1.89,
-        "Wisła Płock": 3.45,
-        "Draw": 3.7
-      },
-      "Coolbet": {
-        "Lech Poznań": 1.9,
-        "Wisła Płock": 3.6,
+        "Perth Glory": 4.65,
+        "Sydney FC": 1.62,
         "Draw": 3.85
       },
-      "BetOnline.ag": {
-        "Lech Poznań": 1.87,
-        "Wisła Płock": 3.6,
+      "Unibet (NL)": {
+        "Perth Glory": 4.35,
+        "Sydney FC": 1.7,
         "Draw": 3.85
       },
-      "Pinnacle": {
-        "Lech Poznań": 1.92,
-        "Wisła Płock": 3.76,
-        "Draw": 3.99
-      },
-      "Marathon Bet": {
-        "Lech Poznań": 1.85,
-        "Wisła Płock": 3.6,
-        "Draw": 3.74
-      },
-      "Tipico": {
-        "Lech Poznań": 1.72,
-        "Wisła Płock": 3.8,
+      "LeoVegas (SE)": {
+        "Perth Glory": 4.3,
+        "Sydney FC": 1.68,
         "Draw": 3.8
       },
-      "888sport": {
-        "Lech Poznań": 1.85,
-        "Wisła Płock": 3.5,
-        "Draw": 3.6
+      "William Hill": {
+        "Perth Glory": 4.5,
+        "Sydney FC": 1.67,
+        "Draw": 3.8
+      },
+      "Winamax (FR)": {
+        "Perth Glory": 4.0,
+        "Sydney FC": 1.6,
+        "Draw": 3.7
+      },
+      "Winamax (DE)": {
+        "Perth Glory": 4.2,
+        "Sydney FC": 1.64,
+        "Draw": 3.85
+      },
+      "Unibet (FR)": {
+        "Perth Glory": 4.45,
+        "Sydney FC": 1.56,
+        "Draw": 3.8
+      },
+      "PMU (FR)": {
+        "Perth Glory": 4.1,
+        "Sydney FC": 1.63,
+        "Draw": 3.65
+      },
+      "Marathon Bet": {
+        "Perth Glory": 4.7,
+        "Sydney FC": 1.64,
+        "Draw": 3.95
+      },
+      "Unibet (SE)": {
+        "Perth Glory": 4.35,
+        "Sydney FC": 1.7,
+        "Draw": 3.85
+      },
+      "GTbets": {
+        "Perth Glory": 4.58,
+        "Sydney FC": 1.68,
+        "Draw": 3.97
+      },
+      "Pinnacle": {
+        "Perth Glory": 4.89,
+        "Sydney FC": 1.7,
+        "Draw": 4.13
+      },
+      "Coolbet": {
+        "Perth Glory": 4.75,
+        "Sydney FC": 1.7,
+        "Draw": 4.0
+      },
+      "Codere (IT)": {
+        "Perth Glory": 4.6,
+        "Sydney FC": 1.7,
+        "Draw": 3.75
+      },
+      "BetOnline.ag": {
+        "Perth Glory": 5.0,
+        "Sydney FC": 1.68,
+        "Draw": 4.16
       },
       "Betfair": {
-        "Lech Poznań": 1.92,
-        "Wisła Płock": 4.1,
+        "Perth Glory": 5.2,
+        "Sydney FC": 1.7,
         "Draw": 4.1
       },
       "Matchbook": {
-        "Lech Poznań": 1.93,
-        "Wisła Płock": 4.0,
-        "Draw": 4.0
+        "Perth Glory": 5.1,
+        "Sydney FC": 1.7,
+        "Draw": 4.1
+      }
+    },
+    "031608049d93acb4e000b0a6b522003c:h2h": {
+      "LeoVegas (SE)": {
+        "Al-Faisaly KSA FC": 3.35,
+        "Al-Taawoun": 1.89,
+        "Draw": 3.3
+      },
+      "PMU (FR)": {
+        "Al-Faisaly KSA FC": 3.25,
+        "Al-Taawoun": 1.83,
+        "Draw": 3.2
+      },
+      "Unibet (SE)": {
+        "Al-Faisaly KSA FC": 3.45,
+        "Al-Taawoun": 1.94,
+        "Draw": 3.4
+      },
+      "Unibet (NL)": {
+        "Al-Faisaly KSA FC": 3.45,
+        "Al-Taawoun": 1.94,
+        "Draw": 3.4
+      },
+      "Unibet (FR)": {
+        "Al-Faisaly KSA FC": 3.25,
+        "Al-Taawoun": 1.81,
+        "Draw": 3.2
+      },
+      "Betclic (FR)": {
+        "Al-Faisaly KSA FC": 3.4,
+        "Al-Taawoun": 1.9,
+        "Draw": 3.33
+      },
+      "Winamax (FR)": {
+        "Al-Faisaly KSA FC": 2.95,
+        "Al-Taawoun": 1.84,
+        "Draw": 3.25
+      },
+      "Winamax (DE)": {
+        "Al-Faisaly KSA FC": 3.25,
+        "Al-Taawoun": 1.96,
+        "Draw": 3.35
+      },
+      "1xBet": {
+        "Al-Faisaly KSA FC": 3.45,
+        "Al-Taawoun": 2.01,
+        "Draw": 3.55
+      },
+      "Pinnacle": {
+        "Al-Faisaly KSA FC": 3.6,
+        "Al-Taawoun": 2.0,
+        "Draw": 3.62
+      },
+      "888sport": {
+        "Al-Faisaly KSA FC": 3.3,
+        "Al-Taawoun": 1.95,
+        "Draw": 3.2
+      },
+      "William Hill": {
+        "Al-Faisaly KSA FC": 3.3,
+        "Al-Taawoun": 1.95,
+        "Draw": 3.2
+      },
+      "Tipico": {
+        "Al-Faisaly KSA FC": 3.7,
+        "Al-Taawoun": 1.85,
+        "Draw": 3.5
+      },
+      "Betfair": {
+        "Al-Faisaly KSA FC": 3.75,
+        "Al-Taawoun": 2.06,
+        "Draw": 3.55
+      }
+    },
+    "d1f98c3fc3a70c5b287e38df88abfb23:h2h": {
+      "Betsson": {
+        "Amed SK": 2.2,
+        "Goztepe": 3.05,
+        "Draw": 3.45
+      },
+      "William Hill": {
+        "Amed SK": 2.15,
+        "Goztepe": 3.0,
+        "Draw": 3.4
+      },
+      "Winamax (DE)": {
+        "Amed SK": 2.15,
+        "Goztepe": 2.85,
+        "Draw": 3.45
+      },
+      "Betclic (FR)": {
+        "Amed SK": 2.08,
+        "Goztepe": 2.93,
+        "Draw": 3.35
+      },
+      "Winamax (FR)": {
+        "Amed SK": 2.05,
+        "Goztepe": 2.7,
+        "Draw": 3.35
+      },
+      "Nordic Bet": {
+        "Amed SK": 2.19,
+        "Goztepe": 3.01,
+        "Draw": 3.42
+      },
+      "Unibet (FR)": {
+        "Amed SK": 2.0,
+        "Goztepe": 2.95,
+        "Draw": 3.35
+      },
+      "888sport": {
+        "Amed SK": 2.15,
+        "Goztepe": 3.0,
+        "Draw": 3.4
+      },
+      "1xBet": {
+        "Amed SK": 2.27,
+        "Goztepe": 3.15,
+        "Draw": 3.65
+      },
+      "Marathon Bet": {
+        "Amed SK": 2.18,
+        "Goztepe": 3.02,
+        "Draw": 3.5
+      },
+      "Unibet (NL)": {
+        "Amed SK": 2.17,
+        "Goztepe": 3.15,
+        "Draw": 3.5
+      },
+      "Unibet (SE)": {
+        "Amed SK": 2.17,
+        "Goztepe": 3.15,
+        "Draw": 3.5
+      },
+      "PMU (FR)": {
+        "Amed SK": 2.05,
+        "Goztepe": 2.95,
+        "Draw": 3.25
+      },
+      "LeoVegas (SE)": {
+        "Amed SK": 2.1,
+        "Goztepe": 3.05,
+        "Draw": 3.35
+      },
+      "GTbets": {
+        "Amed SK": 2.22,
+        "Goztepe": 3.2,
+        "Draw": 3.65
+      },
+      "Betfair": {
+        "Amed SK": 2.34,
+        "Goztepe": 3.1,
+        "Draw": 3.65
+      },
+      "Pinnacle": {
+        "Amed SK": 2.31,
+        "Goztepe": 3.12,
+        "Draw": 3.55
+      },
+      "Tipico": {
+        "Amed SK": 2.2,
+        "Goztepe": 3.1,
+        "Draw": 3.4
+      },
+      "Coolbet": {
+        "Amed SK": 2.25,
+        "Goztepe": 3.1,
+        "Draw": 3.5
+      },
+      "BetOnline.ag": {
+        "Amed SK": 2.25,
+        "Goztepe": 3.08,
+        "Draw": 3.56
+      },
+      "Codere (IT)": {
+        "Amed SK": 2.25,
+        "Goztepe": 3.05,
+        "Draw": 3.35
+      },
+      "Matchbook": {
+        "Amed SK": 2.34,
+        "Goztepe": 3.0,
+        "Draw": 3.55
+      }
+    },
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h": {
+      "Pinnacle": {
+        "Cannes": 2.68,
+        "Nîmes Olympique": 2.31,
+        "Draw": 3.27
+      },
+      "888sport": {
+        "Cannes": 2.62,
+        "Nîmes Olympique": 2.5,
+        "Draw": 3.3
+      },
+      "William Hill": {
+        "Cannes": 2.62,
+        "Nîmes Olympique": 2.5,
+        "Draw": 3.3
+      },
+      "Betfair": {
+        "Cannes": 2.78,
+        "Nîmes Olympique": 2.56,
+        "Draw": 3.35
+      },
+      "1xBet": {
+        "Cannes": 2.87,
+        "Nîmes Olympique": 2.62,
+        "Draw": 3.5
+      },
+      "Winamax (FR)": {
+        "Cannes": 2.5,
+        "Nîmes Olympique": 2.35,
+        "Draw": 3.4
+      },
+      "Winamax (DE)": {
+        "Cannes": 2.5,
+        "Nîmes Olympique": 2.4,
+        "Draw": 3.45
+      },
+      "Unibet (FR)": {
+        "Cannes": 2.45,
+        "Nîmes Olympique": 2.45,
+        "Draw": 3.3
+      },
+      "Codere (IT)": {
+        "Cannes": 2.55,
+        "Nîmes Olympique": 2.7,
+        "Draw": 3.25
+      },
+      "PMU (FR)": {
+        "Cannes": 2.6,
+        "Nîmes Olympique": 2.33,
+        "Draw": 3.25
+      },
+      "Unibet (SE)": {
+        "Cannes": 2.6,
+        "Nîmes Olympique": 2.33,
+        "Draw": 3.25
+      },
+      "LeoVegas (SE)": {
+        "Cannes": 2.6,
+        "Nîmes Olympique": 2.33,
+        "Draw": 3.25
+      },
+      "Tipico": {
+        "Cannes": 2.8,
+        "Nîmes Olympique": 2.3,
+        "Draw": 3.3
       }
     }
   },
@@ -2084,22 +2174,26 @@
       "confidence": 5,
       "alert_type": "value",
       "alerted_at": "2026-12-17T18:57:58.764889+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Nîmes Olympique",
+      "odds_at_alert": 2.7,
+      "stake_pct": 2.0,
+      "confidence": 5,
+      "alert_type": "value",
+      "alerted_at": "2026-12-17T23:33:53.072880+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "cf715b8d49523aaaf8c55f1373c3ad40:h2h|Betclic (FR)|HamKam",
-    "cf715b8d49523aaaf8c55f1373c3ad40:h2h|Betclic (FR)|Kongsvinger",
-    "cf715b8d49523aaaf8c55f1373c3ad40:h2h|LeoVegas (SE)|Kongsvinger",
-    "cf715b8d49523aaaf8c55f1373c3ad40:h2h|Unibet (NL)|HamKam",
-    "cf715b8d49523aaaf8c55f1373c3ad40:h2h|Unibet (NL)|Kongsvinger",
-    "cf715b8d49523aaaf8c55f1373c3ad40:h2h|Unibet (SE)|HamKam",
-    "cf715b8d49523aaaf8c55f1373c3ad40:h2h|Unibet (SE)|Kongsvinger",
-    "cf715b8d49523aaaf8c55f1373c3ad40:h2h|Winamax (DE)|HamKam",
-    "cf715b8d49523aaaf8c55f1373c3ad40:h2h|Winamax (DE)|Kongsvinger",
-    "d9f1d1a0a6be2c51939a08e3889c018b:h2h|Betfair|Draw",
-    "d9f1d1a0a6be2c51939a08e3889c018b:h2h|Betfair|Tenerife",
-    "d9f1d1a0a6be2c51939a08e3889c018b:h2h|Tipico|Draw",
-    "f8821ff1f7b5f6b0db786c525cd06754:h2h|Betfair|Wisła Płock"
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Codere (IT)|Nîmes Olympique"
   ]
 }
