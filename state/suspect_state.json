@@ -1,331 +1,241 @@
 {
   "snapshots": {
-    "031608049d93acb4e000b0a6b522003c:h2h": {
-      "LeoVegas (SE)": {
-        "Al-Faisaly KSA FC": 3.35,
-        "Al-Taawoun": 1.89,
-        "Draw": 3.3
-      },
-      "PMU (FR)": {
-        "Al-Faisaly KSA FC": 3.25,
-        "Al-Taawoun": 1.83,
-        "Draw": 3.2
-      },
-      "Unibet (SE)": {
-        "Al-Faisaly KSA FC": 3.45,
-        "Al-Taawoun": 1.94,
-        "Draw": 3.4
-      },
-      "Unibet (NL)": {
-        "Al-Faisaly KSA FC": 3.45,
-        "Al-Taawoun": 1.94,
-        "Draw": 3.4
-      },
-      "Unibet (FR)": {
-        "Al-Faisaly KSA FC": 3.1,
-        "Al-Taawoun": 1.94,
-        "Draw": 3.2
-      },
-      "Betclic (FR)": {
-        "Al-Faisaly KSA FC": 3.2,
-        "Al-Taawoun": 2.05,
-        "Draw": 3.32
-      },
-      "Winamax (FR)": {
-        "Al-Faisaly KSA FC": 3.0,
-        "Al-Taawoun": 2.05,
-        "Draw": 3.3
-      },
-      "Winamax (DE)": {
-        "Al-Faisaly KSA FC": 3.1,
-        "Al-Taawoun": 2.1,
-        "Draw": 3.4
-      },
-      "1xBet": {
-        "Al-Faisaly KSA FC": 3.29,
-        "Al-Taawoun": 2.1,
-        "Draw": 3.45
-      },
-      "Pinnacle": {
-        "Al-Faisaly KSA FC": 3.32,
-        "Al-Taawoun": 2.16,
-        "Draw": 3.52
-      },
-      "888sport": {
-        "Al-Faisaly KSA FC": 3.0,
-        "Al-Taawoun": 2.1,
-        "Draw": 3.1
-      },
-      "William Hill": {
-        "Al-Faisaly KSA FC": 3.0,
-        "Al-Taawoun": 2.1,
-        "Draw": 3.1
-      },
-      "Tipico": {
-        "Al-Faisaly KSA FC": 3.3,
-        "Al-Taawoun": 2.0,
-        "Draw": 3.4
-      },
-      "Betfair": {
-        "Al-Faisaly KSA FC": 3.45,
-        "Al-Taawoun": 2.24,
-        "Draw": 3.55
-      }
-    },
     "d1f98c3fc3a70c5b287e38df88abfb23:h2h": {
       "Betsson": {
-        "Amed SK": 2.32,
-        "Goztepe": 2.9,
-        "Draw": 3.35
-      },
-      "William Hill": {
-        "Amed SK": 2.3,
-        "Goztepe": 2.8,
-        "Draw": 3.3
-      },
-      "Winamax (DE)": {
-        "Amed SK": 2.2,
-        "Goztepe": 2.75,
-        "Draw": 3.35
+        "Amed SK": 1.0,
+        "Goztepe": 34.0,
+        "Draw": 29.0
       },
       "Betclic (FR)": {
-        "Amed SK": 2.25,
-        "Goztepe": 2.83,
-        "Draw": 3.32
-      },
-      "Winamax (FR)": {
-        "Amed SK": 2.1,
-        "Goztepe": 2.6,
-        "Draw": 3.3
+        "Amed SK": 1.0,
+        "Goztepe": 100.0,
+        "Draw": 100.0
       },
       "Nordic Bet": {
-        "Amed SK": 2.31,
-        "Goztepe": 2.88,
-        "Draw": 3.33
-      },
-      "Unibet (FR)": {
-        "Amed SK": 2.1,
-        "Goztepe": 2.85,
-        "Draw": 3.3
-      },
-      "888sport": {
-        "Amed SK": 2.3,
-        "Goztepe": 2.8,
-        "Draw": 3.3
-      },
-      "1xBet": {
-        "Amed SK": 2.36,
-        "Goztepe": 3.02,
-        "Draw": 3.62
-      },
-      "Marathon Bet": {
-        "Amed SK": 2.26,
-        "Goztepe": 2.9,
-        "Draw": 3.48
-      },
-      "Unibet (NL)": {
-        "Amed SK": 2.28,
-        "Goztepe": 3.0,
-        "Draw": 3.35
-      },
-      "Unibet (SE)": {
-        "Amed SK": 2.28,
-        "Goztepe": 3.0,
-        "Draw": 3.35
-      },
-      "PMU (FR)": {
-        "Amed SK": 2.16,
-        "Goztepe": 2.8,
-        "Draw": 3.15
-      },
-      "LeoVegas (SE)": {
-        "Amed SK": 2.2,
-        "Goztepe": 2.88,
-        "Draw": 3.2
-      },
-      "GTbets": {
-        "Amed SK": 2.34,
-        "Goztepe": 3.04,
-        "Draw": 3.46
-      },
-      "Betfair": {
-        "Amed SK": 2.44,
-        "Goztepe": 3.15,
-        "Draw": 3.55
-      },
-      "Pinnacle": {
-        "Amed SK": 2.37,
-        "Goztepe": 3.06,
-        "Draw": 3.56
-      },
-      "Tipico": {
-        "Amed SK": 2.25,
-        "Goztepe": 3.1,
-        "Draw": 3.3
-      },
-      "Coolbet": {
-        "Amed SK": 2.3,
-        "Goztepe": 2.9,
-        "Draw": 3.5
-      },
-      "BetOnline.ag": {
-        "Amed SK": 2.33,
-        "Goztepe": 3.0,
-        "Draw": 3.47
-      },
-      "Codere (IT)": {
-        "Amed SK": 2.35,
-        "Goztepe": 2.95,
-        "Draw": 3.3
-      },
-      "Matchbook": {
-        "Amed SK": 2.44,
-        "Goztepe": 3.15,
-        "Draw": 3.55
+        "Amed SK": 1.0,
+        "Goztepe": 34.0,
+        "Draw": 29.0
       }
     },
     "cf8deff15fa1c82529ac3ea26c0a79cc:h2h": {
       "Pinnacle": {
-        "Cannes": 2.45,
-        "Nîmes Olympique": 2.5,
-        "Draw": 3.31
+        "Cannes": 5.34,
+        "Nîmes Olympique": 4.91,
+        "Draw": 1.45
       },
       "888sport": {
-        "Cannes": 2.6,
-        "Nîmes Olympique": 2.62,
-        "Draw": 3.1
+        "Cannes": 7.0,
+        "Nîmes Olympique": 6.5,
+        "Draw": 1.25
       },
       "William Hill": {
-        "Cannes": 2.6,
-        "Nîmes Olympique": 2.62,
-        "Draw": 3.1
+        "Cannes": 7.0,
+        "Nîmes Olympique": 6.5,
+        "Draw": 1.25
       },
       "Betfair": {
-        "Cannes": 2.68,
-        "Nîmes Olympique": 2.8,
-        "Draw": 3.55
-      },
-      "1xBet": {
-        "Cannes": 2.7,
-        "Nîmes Olympique": 2.74,
-        "Draw": 3.58
+        "Cannes": 8.6,
+        "Nîmes Olympique": 8.4,
+        "Draw": 1.28
       },
       "Winamax (FR)": {
-        "Cannes": 2.4,
-        "Nîmes Olympique": 2.5,
-        "Draw": 3.3
+        "Cannes": 7.0,
+        "Nîmes Olympique": 6.0,
+        "Draw": 1.23
       },
       "Winamax (DE)": {
-        "Cannes": 2.45,
-        "Nîmes Olympique": 2.5,
-        "Draw": 3.4
+        "Cannes": 8.0,
+        "Nîmes Olympique": 7.0,
+        "Draw": 1.21
       },
       "Unibet (FR)": {
-        "Cannes": 2.4,
-        "Nîmes Olympique": 2.5,
-        "Draw": 3.3
-      },
-      "Codere (IT)": {
-        "Cannes": 2.6,
-        "Nîmes Olympique": 2.65,
-        "Draw": 3.2
+        "Cannes": 6.5,
+        "Nîmes Olympique": 6.25,
+        "Draw": 1.18
       },
       "Betclic (FR)": {
-        "Cannes": 2.52,
-        "Nîmes Olympique": 2.55,
-        "Draw": 3.43
+        "Cannes": 4.6,
+        "Nîmes Olympique": 4.15,
+        "Draw": 1.55
       },
       "PMU (FR)": {
-        "Cannes": 2.6,
-        "Nîmes Olympique": 2.35,
-        "Draw": 3.25
+        "Cannes": 8.0,
+        "Nîmes Olympique": 6.4,
+        "Draw": 1.12
       },
       "Unibet (SE)": {
-        "Cannes": 2.6,
-        "Nîmes Olympique": 2.35,
-        "Draw": 3.25
+        "Cannes": 9.0,
+        "Nîmes Olympique": 7.5,
+        "Draw": 1.16
       },
       "LeoVegas (SE)": {
-        "Cannes": 2.6,
-        "Nîmes Olympique": 2.35,
-        "Draw": 3.25
+        "Cannes": 8.0,
+        "Nîmes Olympique": 6.4,
+        "Draw": 1.12
       },
       "Tipico": {
-        "Cannes": 2.6,
-        "Nîmes Olympique": 2.45,
-        "Draw": 3.3
+        "Cannes": 7.5,
+        "Nîmes Olympique": 6.0,
+        "Draw": 1.22
       }
     },
-    "d0a65caff1589d6a80ace525aa25abba:h2h": {
-      "PMU (FR)": {
-        "Al-Khaleej": 2.63,
-        "Diriyah Club": 2.06,
-        "Draw": 3.3
-      },
-      "Unibet (SE)": {
-        "Al-Khaleej": 2.8,
-        "Diriyah Club": 2.18,
-        "Draw": 3.5
-      },
-      "LeoVegas (SE)": {
-        "Al-Khaleej": 2.7,
-        "Diriyah Club": 2.12,
-        "Draw": 3.45
-      },
-      "Unibet (NL)": {
-        "Al-Khaleej": 2.8,
-        "Diriyah Club": 2.18,
-        "Draw": 3.5
+    "81124b51924f3c37645c39f801e4c687:h2h": {
+      "Winamax (FR)": {
+        "FC Rouen": 11.0,
+        "Stade de Reims": 6.0,
+        "Draw": 1.15
       },
       "Unibet (FR)": {
-        "Al-Khaleej": 2.65,
-        "Diriyah Club": 2.1,
-        "Draw": 3.35
+        "FC Rouen": 11.0,
+        "Stade de Reims": 5.2,
+        "Draw": 1.14
+      },
+      "PMU (FR)": {
+        "FC Rouen": 13.0,
+        "Stade de Reims": 5.8,
+        "Draw": 1.08
       },
       "Winamax (DE)": {
-        "Al-Khaleej": 2.65,
-        "Diriyah Club": 2.25,
-        "Draw": 3.6
+        "FC Rouen": 12.5,
+        "Stade de Reims": 6.75,
+        "Draw": 1.15
       },
-      "Winamax (FR)": {
-        "Al-Khaleej": 2.55,
-        "Diriyah Club": 2.2,
-        "Draw": 3.5
+      "LeoVegas (SE)": {
+        "FC Rouen": 13.0,
+        "Stade de Reims": 5.8,
+        "Draw": 1.09
       },
-      "1xBet": {
-        "Al-Khaleej": 2.85,
-        "Diriyah Club": 2.3,
-        "Draw": 3.51
+      "Unibet (SE)": {
+        "FC Rouen": 14.0,
+        "Stade de Reims": 7.5,
+        "Draw": 1.12
       },
       "Betclic (FR)": {
-        "Al-Khaleej": 2.72,
-        "Diriyah Club": 2.25,
-        "Draw": 3.48
+        "FC Rouen": 7.25,
+        "Stade de Reims": 3.02,
+        "Draw": 1.6
       },
-      "Pinnacle": {
-        "Al-Khaleej": 2.92,
-        "Diriyah Club": 2.31,
-        "Draw": 3.69
-      },
-      "888sport": {
-        "Al-Khaleej": 2.7,
-        "Diriyah Club": 2.2,
-        "Draw": 3.3
-      },
-      "William Hill": {
-        "Al-Khaleej": 2.7,
-        "Diriyah Club": 2.2,
-        "Draw": 3.3
-      },
-      "Betfair": {
-        "Al-Khaleej": 3.0,
-        "Diriyah Club": 2.38,
-        "Draw": 3.9
+      "Unibet (NL)": {
+        "FC Rouen": 13.0,
+        "Stade de Reims": 6.75,
+        "Draw": 1.14
       },
       "Tipico": {
-        "Al-Khaleej": 2.7,
-        "Diriyah Club": 2.3,
-        "Draw": 3.4
+        "FC Rouen": 12.0,
+        "Stade de Reims": 6.0,
+        "Draw": 1.15
+      },
+      "888sport": {
+        "FC Rouen": 15.0,
+        "Stade de Reims": 6.0,
+        "Draw": 1.17
+      },
+      "William Hill": {
+        "FC Rouen": 12.0,
+        "Stade de Reims": 6.0,
+        "Draw": 1.18
+      },
+      "Betfair": {
+        "FC Rouen": 15.5,
+        "Stade de Reims": 6.4,
+        "Draw": 1.23
+      },
+      "Pinnacle": {
+        "FC Rouen": 8.33,
+        "Stade de Reims": 4.45,
+        "Draw": 1.39
+      }
+    },
+    "f29d1de5158ec45a01d328bf59624bf1:h2h": {
+      "Betclic (FR)": {
+        "Fenerbahce": 4.4,
+        "Kasimpasa SK": 11.5,
+        "Draw": 1.22
+      },
+      "Nordic Bet": {
+        "Fenerbahce": 4.85,
+        "Kasimpasa SK": 14.0,
+        "Draw": 1.23
+      },
+      "Winamax (DE)": {
+        "Fenerbahce": 4.5,
+        "Kasimpasa SK": 13.5,
+        "Draw": 1.25
+      },
+      "Betsson": {
+        "Fenerbahce": 4.6,
+        "Kasimpasa SK": 14.0,
+        "Draw": 1.26
+      },
+      "Marathon Bet": {
+        "Fenerbahce": 5.0,
+        "Kasimpasa SK": 15.5,
+        "Draw": 1.23
+      },
+      "Unibet (FR)": {
+        "Fenerbahce": 4.25,
+        "Kasimpasa SK": 11.0,
+        "Draw": 1.2
+      },
+      "888sport": {
+        "Fenerbahce": 4.8,
+        "Kasimpasa SK": 15.0,
+        "Draw": 1.22
+      },
+      "Winamax (FR)": {
+        "Fenerbahce": 4.4,
+        "Kasimpasa SK": 13.5,
+        "Draw": 1.25
+      },
+      "William Hill": {
+        "Fenerbahce": 4.0,
+        "Kasimpasa SK": 11.0,
+        "Draw": 1.33
+      },
+      "Unibet (SE)": {
+        "Fenerbahce": 4.6,
+        "Kasimpasa SK": 13.0,
+        "Draw": 1.24
+      },
+      "Unibet (NL)": {
+        "Fenerbahce": 4.6,
+        "Kasimpasa SK": 13.0,
+        "Draw": 1.24
+      },
+      "LeoVegas (SE)": {
+        "Fenerbahce": 4.35,
+        "Kasimpasa SK": 13.0,
+        "Draw": 1.16
+      },
+      "PMU (FR)": {
+        "Fenerbahce": 4.4,
+        "Kasimpasa SK": 13.0,
+        "Draw": 1.17
+      },
+      "Betfair": {
+        "Fenerbahce": 4.1,
+        "Kasimpasa SK": 17.0,
+        "Draw": 1.42
+      },
+      "Tipico": {
+        "Fenerbahce": 4.3,
+        "Kasimpasa SK": 15.0,
+        "Draw": 1.27
+      },
+      "Pinnacle": {
+        "Fenerbahce": 2.98,
+        "Kasimpasa SK": 9.08,
+        "Draw": 1.63
+      },
+      "Coolbet": {
+        "Fenerbahce": 5.0,
+        "Kasimpasa SK": 18.0,
+        "Draw": 1.29
+      },
+      "Matchbook": {
+        "Fenerbahce": 5.7,
+        "Kasimpasa SK": 17.0,
+        "Draw": 1.25
       }
     }
   },
@@ -890,10 +800,1319 @@
       "confidence": 5,
       "alert_type": "value",
       "alerted_at": "2026-12-17T23:33:53.072880+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cannes",
+      "odds_at_alert": 7.0,
+      "stake_pct": 5.0,
+      "confidence": 21,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:38.053676+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Nîmes Olympique",
+      "odds_at_alert": 6.5,
+      "stake_pct": 5.0,
+      "confidence": 23,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:38.584594+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cannes",
+      "odds_at_alert": 7.0,
+      "stake_pct": 5.0,
+      "confidence": 21,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:39.128346+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Nîmes Olympique",
+      "odds_at_alert": 6.5,
+      "stake_pct": 5.0,
+      "confidence": 23,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:39.660040+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cannes",
+      "odds_at_alert": 8.6,
+      "stake_pct": 5.0,
+      "confidence": 49,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:40.190220+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Nîmes Olympique",
+      "odds_at_alert": 8.4,
+      "stake_pct": 5.0,
+      "confidence": 58,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:40.743296+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cannes",
+      "odds_at_alert": 7.0,
+      "stake_pct": 5.0,
+      "confidence": 21,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:41.259588+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Nîmes Olympique",
+      "odds_at_alert": 6.0,
+      "stake_pct": 3.0,
+      "confidence": 13,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:41.785311+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cannes",
+      "odds_at_alert": 8.0,
+      "stake_pct": 5.0,
+      "confidence": 39,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:42.556436+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Nîmes Olympique",
+      "odds_at_alert": 7.0,
+      "stake_pct": 5.0,
+      "confidence": 32,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:43.076212+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cannes",
+      "odds_at_alert": 6.5,
+      "stake_pct": 3.0,
+      "confidence": 13,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:43.606086+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Nîmes Olympique",
+      "odds_at_alert": 6.25,
+      "stake_pct": 5.0,
+      "confidence": 18,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:44.151961+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cannes",
+      "odds_at_alert": 8.0,
+      "stake_pct": 5.0,
+      "confidence": 39,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:44.715656+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Nîmes Olympique",
+      "odds_at_alert": 6.4,
+      "stake_pct": 5.0,
+      "confidence": 21,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:45.455811+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cannes",
+      "odds_at_alert": 9.0,
+      "stake_pct": 5.0,
+      "confidence": 56,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:46.056297+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Nîmes Olympique",
+      "odds_at_alert": 7.5,
+      "stake_pct": 5.0,
+      "confidence": 41,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:46.591743+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cannes",
+      "odds_at_alert": 8.0,
+      "stake_pct": 5.0,
+      "confidence": 39,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:47.192616+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Nîmes Olympique",
+      "odds_at_alert": 6.4,
+      "stake_pct": 5.0,
+      "confidence": 21,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:47.763080+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Cannes",
+      "odds_at_alert": 7.5,
+      "stake_pct": 5.0,
+      "confidence": 30,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:48.392433+00:00"
+    },
+    {
+      "state_key": "cf8deff15fa1c82529ac3ea26c0a79cc:h2h",
+      "event_id": "cf8deff15fa1c82529ac3ea26c0a79cc",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Nîmes Olympique",
+      "away_team": "Cannes",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Nîmes Olympique",
+      "odds_at_alert": 6.0,
+      "stake_pct": 3.0,
+      "confidence": 13,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:48.979899+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Rouen",
+      "odds_at_alert": 11.0,
+      "stake_pct": 5.0,
+      "confidence": 24,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:49.576399+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Stade de Reims",
+      "odds_at_alert": 6.0,
+      "stake_pct": 5.0,
+      "confidence": 27,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:50.173537+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Rouen",
+      "odds_at_alert": 11.0,
+      "stake_pct": 5.0,
+      "confidence": 24,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:50.747711+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Stade de Reims",
+      "odds_at_alert": 5.2,
+      "stake_pct": 2.0,
+      "confidence": 10,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:51.281335+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Rouen",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 47,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:51.821856+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Stade de Reims",
+      "odds_at_alert": 5.8,
+      "stake_pct": 5.0,
+      "confidence": 22,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:52.340754+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Rouen",
+      "odds_at_alert": 12.5,
+      "stake_pct": 5.0,
+      "confidence": 41,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:52.857111+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Stade de Reims",
+      "odds_at_alert": 6.75,
+      "stake_pct": 5.0,
+      "confidence": 43,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:53.410542+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Rouen",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 47,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:53.944711+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Stade de Reims",
+      "odds_at_alert": 5.8,
+      "stake_pct": 5.0,
+      "confidence": 22,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:54.513306+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Rouen",
+      "odds_at_alert": 14.0,
+      "stake_pct": 5.0,
+      "confidence": 58,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:55.057570+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Stade de Reims",
+      "odds_at_alert": 7.5,
+      "stake_pct": 5.0,
+      "confidence": 58,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:55.618619+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 1.6,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:56.192325+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Rouen",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 47,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:56.748864+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Stade de Reims",
+      "odds_at_alert": 6.75,
+      "stake_pct": 5.0,
+      "confidence": 43,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:57.306770+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Rouen",
+      "odds_at_alert": 12.0,
+      "stake_pct": 5.0,
+      "confidence": 35,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:57.843002+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Stade de Reims",
+      "odds_at_alert": 6.0,
+      "stake_pct": 5.0,
+      "confidence": 27,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:58.366079+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Rouen",
+      "odds_at_alert": 15.0,
+      "stake_pct": 5.0,
+      "confidence": 69,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:58.899269+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Stade de Reims",
+      "odds_at_alert": 6.0,
+      "stake_pct": 5.0,
+      "confidence": 27,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:48:59.463287+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Rouen",
+      "odds_at_alert": 12.0,
+      "stake_pct": 5.0,
+      "confidence": 35,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:00.043798+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Stade de Reims",
+      "odds_at_alert": 6.0,
+      "stake_pct": 5.0,
+      "confidence": 27,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:00.594616+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Rouen",
+      "odds_at_alert": 15.5,
+      "stake_pct": 5.0,
+      "confidence": 75,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:01.155145+00:00"
+    },
+    {
+      "state_key": "81124b51924f3c37645c39f801e4c687:h2h",
+      "event_id": "81124b51924f3c37645c39f801e4c687",
+      "sport_key": "soccer",
+      "competition": "Coupe de France",
+      "home_team": "Stade de Reims",
+      "away_team": "FC Rouen",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Stade de Reims",
+      "odds_at_alert": 6.4,
+      "stake_pct": 5.0,
+      "confidence": 35,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:01.801092+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.4,
+      "stake_pct": 5.0,
+      "confidence": 39,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:03.313588+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 11.5,
+      "stake_pct": 5.0,
+      "confidence": 20,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:03.957435+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.85,
+      "stake_pct": 5.0,
+      "confidence": 54,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:04.508063+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 14.0,
+      "stake_pct": 5.0,
+      "confidence": 46,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:05.019678+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.5,
+      "stake_pct": 5.0,
+      "confidence": 43,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:05.567135+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 13.5,
+      "stake_pct": 5.0,
+      "confidence": 40,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:06.186920+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.6,
+      "stake_pct": 5.0,
+      "confidence": 46,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:06.721361+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 14.0,
+      "stake_pct": 5.0,
+      "confidence": 46,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:07.239782+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 5.0,
+      "stake_pct": 5.0,
+      "confidence": 58,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:07.802319+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 15.5,
+      "stake_pct": 5.0,
+      "confidence": 61,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:08.380806+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.25,
+      "stake_pct": 5.0,
+      "confidence": 35,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:09.046530+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 11.0,
+      "stake_pct": 3.0,
+      "confidence": 14,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:09.601145+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.8,
+      "stake_pct": 5.0,
+      "confidence": 52,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:10.134619+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 15.0,
+      "stake_pct": 5.0,
+      "confidence": 56,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:10.700029+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.4,
+      "stake_pct": 5.0,
+      "confidence": 39,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:12.399184+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 13.5,
+      "stake_pct": 5.0,
+      "confidence": 40,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:12.950167+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.0,
+      "stake_pct": 5.0,
+      "confidence": 27,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:13.491742+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 11.0,
+      "stake_pct": 3.0,
+      "confidence": 14,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:14.044080+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.6,
+      "stake_pct": 5.0,
+      "confidence": 46,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:14.764820+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 35,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:15.306768+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.6,
+      "stake_pct": 5.0,
+      "confidence": 46,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:15.830127+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 35,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:16.348152+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.35,
+      "stake_pct": 5.0,
+      "confidence": 38,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:16.898740+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 35,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:17.415001+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.4,
+      "stake_pct": 5.0,
+      "confidence": 39,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:17.955368+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 35,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:18.505280+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.1,
+      "stake_pct": 5.0,
+      "confidence": 30,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:19.050387+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 17.0,
+      "stake_pct": 5.0,
+      "confidence": 77,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:19.576034+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 4.3,
+      "stake_pct": 5.0,
+      "confidence": 36,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:20.137912+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 15.0,
+      "stake_pct": 5.0,
+      "confidence": 56,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:20.778603+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 5.0,
+      "stake_pct": 5.0,
+      "confidence": 58,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:21.440493+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 18.0,
+      "stake_pct": 5.0,
+      "confidence": 87,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:22.022244+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Fenerbahce",
+      "odds_at_alert": 5.7,
+      "stake_pct": 5.0,
+      "confidence": 81,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:22.556055+00:00"
+    },
+    {
+      "state_key": "f29d1de5158ec45a01d328bf59624bf1:h2h",
+      "event_id": "f29d1de5158ec45a01d328bf59624bf1",
+      "sport_key": "soccer",
+      "competition": "Turkey Super League",
+      "home_team": "Kasimpasa SK",
+      "away_team": "Fenerbahce",
+      "commence_time": "2026-12-18T17:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Kasimpasa SK",
+      "odds_at_alert": 17.0,
+      "stake_pct": 5.0,
+      "confidence": 77,
+      "alert_type": "value",
+      "alerted_at": "2026-12-18T18:49:23.129769+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Codere (IT)|Nîmes Olympique"
+    "81124b51924f3c37645c39f801e4c687:h2h|888sport|FC Rouen",
+    "81124b51924f3c37645c39f801e4c687:h2h|888sport|Stade de Reims",
+    "81124b51924f3c37645c39f801e4c687:h2h|Betclic (FR)|Draw",
+    "81124b51924f3c37645c39f801e4c687:h2h|Betfair|FC Rouen",
+    "81124b51924f3c37645c39f801e4c687:h2h|Betfair|Stade de Reims",
+    "81124b51924f3c37645c39f801e4c687:h2h|LeoVegas (SE)|FC Rouen",
+    "81124b51924f3c37645c39f801e4c687:h2h|LeoVegas (SE)|Stade de Reims",
+    "81124b51924f3c37645c39f801e4c687:h2h|PMU (FR)|FC Rouen",
+    "81124b51924f3c37645c39f801e4c687:h2h|PMU (FR)|Stade de Reims",
+    "81124b51924f3c37645c39f801e4c687:h2h|Tipico|FC Rouen",
+    "81124b51924f3c37645c39f801e4c687:h2h|Tipico|Stade de Reims",
+    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (FR)|FC Rouen",
+    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (FR)|Stade de Reims",
+    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (NL)|FC Rouen",
+    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (NL)|Stade de Reims",
+    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (SE)|FC Rouen",
+    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (SE)|Stade de Reims",
+    "81124b51924f3c37645c39f801e4c687:h2h|William Hill|FC Rouen",
+    "81124b51924f3c37645c39f801e4c687:h2h|William Hill|Stade de Reims",
+    "81124b51924f3c37645c39f801e4c687:h2h|Winamax (DE)|FC Rouen",
+    "81124b51924f3c37645c39f801e4c687:h2h|Winamax (DE)|Stade de Reims",
+    "81124b51924f3c37645c39f801e4c687:h2h|Winamax (FR)|FC Rouen",
+    "81124b51924f3c37645c39f801e4c687:h2h|Winamax (FR)|Stade de Reims",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|888sport|Cannes",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|888sport|Nîmes Olympique",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Betfair|Cannes",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Betfair|Nîmes Olympique",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Codere (IT)|Nîmes Olympique",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|LeoVegas (SE)|Cannes",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|LeoVegas (SE)|Nîmes Olympique",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|PMU (FR)|Cannes",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|PMU (FR)|Nîmes Olympique",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Tipico|Cannes",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Tipico|Nîmes Olympique",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Unibet (FR)|Cannes",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Unibet (FR)|Nîmes Olympique",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Unibet (SE)|Cannes",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Unibet (SE)|Nîmes Olympique",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|William Hill|Cannes",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|William Hill|Nîmes Olympique",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Winamax (DE)|Cannes",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Winamax (DE)|Nîmes Olympique",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Winamax (FR)|Cannes",
+    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Winamax (FR)|Nîmes Olympique",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|888sport|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|888sport|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betclic (FR)|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betclic (FR)|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betfair|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betfair|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betsson|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betsson|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Coolbet|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Coolbet|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|LeoVegas (SE)|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|LeoVegas (SE)|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Marathon Bet|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Marathon Bet|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Matchbook|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Matchbook|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Nordic Bet|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Nordic Bet|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|PMU (FR)|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|PMU (FR)|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Tipico|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Tipico|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (FR)|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (FR)|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (NL)|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (NL)|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (SE)|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (SE)|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|William Hill|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|William Hill|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Winamax (DE)|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Winamax (DE)|Kasimpasa SK",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Winamax (FR)|Fenerbahce",
+    "f29d1de5158ec45a01d328bf59624bf1:h2h|Winamax (FR)|Kasimpasa SK"
   ]
 }
