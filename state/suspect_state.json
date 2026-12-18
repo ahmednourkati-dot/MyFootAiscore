@@ -1,241 +1,421 @@
 {
   "snapshots": {
-    "d1f98c3fc3a70c5b287e38df88abfb23:h2h": {
-      "Betsson": {
-        "Amed SK": 1.0,
-        "Goztepe": 34.0,
-        "Draw": 29.0
-      },
-      "Betclic (FR)": {
-        "Amed SK": 1.0,
-        "Goztepe": 100.0,
-        "Draw": 100.0
-      },
-      "Nordic Bet": {
-        "Amed SK": 1.0,
-        "Goztepe": 34.0,
-        "Draw": 29.0
-      }
-    },
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h": {
+    "8b39ae8fd52ae532abb73b1a5e6e51cc:h2h": {
       "Pinnacle": {
-        "Cannes": 5.34,
-        "Nîmes Olympique": 4.91,
-        "Draw": 1.45
+        "New England Revolution": 6.04,
+        "Vancouver Whitecaps FC": 1.54,
+        "Draw": 4.58
       },
-      "888sport": {
-        "Cannes": 7.0,
-        "Nîmes Olympique": 6.5,
-        "Draw": 1.25
-      },
-      "William Hill": {
-        "Cannes": 7.0,
-        "Nîmes Olympique": 6.5,
-        "Draw": 1.25
-      },
-      "Betfair": {
-        "Cannes": 8.6,
-        "Nîmes Olympique": 8.4,
-        "Draw": 1.28
-      },
-      "Winamax (FR)": {
-        "Cannes": 7.0,
-        "Nîmes Olympique": 6.0,
-        "Draw": 1.23
-      },
-      "Winamax (DE)": {
-        "Cannes": 8.0,
-        "Nîmes Olympique": 7.0,
-        "Draw": 1.21
-      },
-      "Unibet (FR)": {
-        "Cannes": 6.5,
-        "Nîmes Olympique": 6.25,
-        "Draw": 1.18
-      },
-      "Betclic (FR)": {
-        "Cannes": 4.6,
-        "Nîmes Olympique": 4.15,
-        "Draw": 1.55
-      },
-      "PMU (FR)": {
-        "Cannes": 8.0,
-        "Nîmes Olympique": 6.4,
-        "Draw": 1.12
-      },
-      "Unibet (SE)": {
-        "Cannes": 9.0,
-        "Nîmes Olympique": 7.5,
-        "Draw": 1.16
-      },
-      "LeoVegas (SE)": {
-        "Cannes": 8.0,
-        "Nîmes Olympique": 6.4,
-        "Draw": 1.12
-      },
-      "Tipico": {
-        "Cannes": 7.5,
-        "Nîmes Olympique": 6.0,
-        "Draw": 1.22
-      }
-    },
-    "81124b51924f3c37645c39f801e4c687:h2h": {
-      "Winamax (FR)": {
-        "FC Rouen": 11.0,
-        "Stade de Reims": 6.0,
-        "Draw": 1.15
-      },
-      "Unibet (FR)": {
-        "FC Rouen": 11.0,
-        "Stade de Reims": 5.2,
-        "Draw": 1.14
-      },
-      "PMU (FR)": {
-        "FC Rouen": 13.0,
-        "Stade de Reims": 5.8,
-        "Draw": 1.08
-      },
-      "Winamax (DE)": {
-        "FC Rouen": 12.5,
-        "Stade de Reims": 6.75,
-        "Draw": 1.15
-      },
-      "LeoVegas (SE)": {
-        "FC Rouen": 13.0,
-        "Stade de Reims": 5.8,
-        "Draw": 1.09
-      },
-      "Unibet (SE)": {
-        "FC Rouen": 14.0,
-        "Stade de Reims": 7.5,
-        "Draw": 1.12
-      },
-      "Betclic (FR)": {
-        "FC Rouen": 7.25,
-        "Stade de Reims": 3.02,
-        "Draw": 1.6
-      },
-      "Unibet (NL)": {
-        "FC Rouen": 13.0,
-        "Stade de Reims": 6.75,
-        "Draw": 1.14
-      },
-      "Tipico": {
-        "FC Rouen": 12.0,
-        "Stade de Reims": 6.0,
-        "Draw": 1.15
-      },
-      "888sport": {
-        "FC Rouen": 15.0,
-        "Stade de Reims": 6.0,
-        "Draw": 1.17
-      },
-      "William Hill": {
-        "FC Rouen": 12.0,
-        "Stade de Reims": 6.0,
-        "Draw": 1.18
-      },
-      "Betfair": {
-        "FC Rouen": 15.5,
-        "Stade de Reims": 6.4,
-        "Draw": 1.23
-      },
-      "Pinnacle": {
-        "FC Rouen": 8.33,
-        "Stade de Reims": 4.45,
-        "Draw": 1.39
-      }
-    },
-    "f29d1de5158ec45a01d328bf59624bf1:h2h": {
-      "Betclic (FR)": {
-        "Fenerbahce": 4.4,
-        "Kasimpasa SK": 11.5,
-        "Draw": 1.22
-      },
-      "Nordic Bet": {
-        "Fenerbahce": 4.85,
-        "Kasimpasa SK": 14.0,
-        "Draw": 1.23
-      },
-      "Winamax (DE)": {
-        "Fenerbahce": 4.5,
-        "Kasimpasa SK": 13.5,
-        "Draw": 1.25
-      },
-      "Betsson": {
-        "Fenerbahce": 4.6,
-        "Kasimpasa SK": 14.0,
-        "Draw": 1.26
-      },
-      "Marathon Bet": {
-        "Fenerbahce": 5.0,
-        "Kasimpasa SK": 15.5,
-        "Draw": 1.23
-      },
-      "Unibet (FR)": {
-        "Fenerbahce": 4.25,
-        "Kasimpasa SK": 11.0,
-        "Draw": 1.2
-      },
-      "888sport": {
-        "Fenerbahce": 4.8,
-        "Kasimpasa SK": 15.0,
-        "Draw": 1.22
-      },
-      "Winamax (FR)": {
-        "Fenerbahce": 4.4,
-        "Kasimpasa SK": 13.5,
-        "Draw": 1.25
-      },
-      "William Hill": {
-        "Fenerbahce": 4.0,
-        "Kasimpasa SK": 11.0,
-        "Draw": 1.33
-      },
-      "Unibet (SE)": {
-        "Fenerbahce": 4.6,
-        "Kasimpasa SK": 13.0,
-        "Draw": 1.24
-      },
-      "Unibet (NL)": {
-        "Fenerbahce": 4.6,
-        "Kasimpasa SK": 13.0,
-        "Draw": 1.24
-      },
-      "LeoVegas (SE)": {
-        "Fenerbahce": 4.35,
-        "Kasimpasa SK": 13.0,
-        "Draw": 1.16
-      },
-      "PMU (FR)": {
-        "Fenerbahce": 4.4,
-        "Kasimpasa SK": 13.0,
-        "Draw": 1.17
-      },
-      "Betfair": {
-        "Fenerbahce": 4.1,
-        "Kasimpasa SK": 17.0,
-        "Draw": 1.42
-      },
-      "Tipico": {
-        "Fenerbahce": 4.3,
-        "Kasimpasa SK": 15.0,
-        "Draw": 1.27
-      },
-      "Pinnacle": {
-        "Fenerbahce": 2.98,
-        "Kasimpasa SK": 9.08,
-        "Draw": 1.63
+      "GTbets": {
+        "New England Revolution": 6.11,
+        "Vancouver Whitecaps FC": 1.55,
+        "Draw": 4.39
       },
       "Coolbet": {
-        "Fenerbahce": 5.0,
-        "Kasimpasa SK": 18.0,
-        "Draw": 1.29
+        "New England Revolution": 5.75,
+        "Vancouver Whitecaps FC": 1.52,
+        "Draw": 4.4
+      },
+      "1xBet": {
+        "New England Revolution": 6.2,
+        "Vancouver Whitecaps FC": 1.53,
+        "Draw": 4.59
+      },
+      "Marathon Bet": {
+        "New England Revolution": 5.95,
+        "Vancouver Whitecaps FC": 1.47,
+        "Draw": 4.4
+      },
+      "888sport": {
+        "New England Revolution": 5.5,
+        "Vancouver Whitecaps FC": 1.5,
+        "Draw": 4.0
+      },
+      "William Hill": {
+        "New England Revolution": 5.5,
+        "Vancouver Whitecaps FC": 1.5,
+        "Draw": 4.0
+      },
+      "Betclic (FR)": {
+        "New England Revolution": 5.1,
+        "Vancouver Whitecaps FC": 1.5,
+        "Draw": 4.15
+      },
+      "Unibet (FR)": {
+        "New England Revolution": 4.9,
+        "Vancouver Whitecaps FC": 1.46,
+        "Draw": 3.95
+      },
+      "Betfair": {
+        "New England Revolution": 6.2,
+        "Vancouver Whitecaps FC": 1.56,
+        "Draw": 4.7
+      },
+      "Winamax (FR)": {
+        "New England Revolution": 4.8,
+        "Vancouver Whitecaps FC": 1.52,
+        "Draw": 4.2
+      },
+      "Winamax (DE)": {
+        "New England Revolution": 4.9,
+        "Vancouver Whitecaps FC": 1.52,
+        "Draw": 4.3
+      },
+      "MyBookie.ag": {
+        "New England Revolution": 5.4,
+        "Vancouver Whitecaps FC": 1.55,
+        "Draw": 4.3
+      },
+      "PMU (FR)": {
+        "New England Revolution": 5.25,
+        "Vancouver Whitecaps FC": 1.43,
+        "Draw": 3.95
+      },
+      "LeoVegas (SE)": {
+        "New England Revolution": 6.1,
+        "Vancouver Whitecaps FC": 1.55,
+        "Draw": 4.5
+      },
+      "Unibet (NL)": {
+        "New England Revolution": 5.75,
+        "Vancouver Whitecaps FC": 1.51,
+        "Draw": 4.25
+      },
+      "Unibet (SE)": {
+        "New England Revolution": 5.75,
+        "Vancouver Whitecaps FC": 1.51,
+        "Draw": 4.25
+      },
+      "Codere (IT)": {
+        "New England Revolution": 5.4,
+        "Vancouver Whitecaps FC": 1.55,
+        "Draw": 4.1
+      },
+      "Nordic Bet": {
+        "New England Revolution": 5.9,
+        "Vancouver Whitecaps FC": 1.5,
+        "Draw": 4.3
+      },
+      "Betsson": {
+        "New England Revolution": 5.9,
+        "Vancouver Whitecaps FC": 1.5,
+        "Draw": 4.3
+      },
+      "BetOnline.ag": {
+        "New England Revolution": 6.2,
+        "Vancouver Whitecaps FC": 1.51,
+        "Draw": 4.7
+      },
+      "BetAnything": {
+        "New England Revolution": 6.2,
+        "Vancouver Whitecaps FC": 1.51,
+        "Draw": 4.7
       },
       "Matchbook": {
-        "Fenerbahce": 5.7,
-        "Kasimpasa SK": 17.0,
-        "Draw": 1.25
+        "New England Revolution": 6.2,
+        "Vancouver Whitecaps FC": 1.56,
+        "Draw": 4.7
+      }
+    },
+    "cffbbb74eef144fe28064521ac758928:h2h": {
+      "Winamax (DE)": {
+        "Auckland FC": 3.15,
+        "Wellington Phoenix FC": 2.0,
+        "Draw": 3.4
+      },
+      "Marathon Bet": {
+        "Auckland FC": 3.44,
+        "Wellington Phoenix FC": 2.04,
+        "Draw": 3.4
+      },
+      "Betsson": {
+        "Auckland FC": 3.55,
+        "Wellington Phoenix FC": 1.98,
+        "Draw": 3.4
+      },
+      "LeoVegas (SE)": {
+        "Auckland FC": 3.1,
+        "Wellington Phoenix FC": 2.14,
+        "Draw": 3.4
+      },
+      "Unibet (SE)": {
+        "Auckland FC": 3.1,
+        "Wellington Phoenix FC": 2.15,
+        "Draw": 3.4
+      },
+      "PMU (FR)": {
+        "Auckland FC": 2.95,
+        "Wellington Phoenix FC": 2.07,
+        "Draw": 3.25
+      },
+      "Unibet (NL)": {
+        "Auckland FC": 3.1,
+        "Wellington Phoenix FC": 2.15,
+        "Draw": 3.4
+      },
+      "Winamax (FR)": {
+        "Auckland FC": 3.0,
+        "Wellington Phoenix FC": 1.96,
+        "Draw": 3.25
+      },
+      "Unibet (FR)": {
+        "Auckland FC": 3.2,
+        "Wellington Phoenix FC": 1.9,
+        "Draw": 3.25
+      },
+      "888sport": {
+        "Auckland FC": 3.4,
+        "Wellington Phoenix FC": 2.0,
+        "Draw": 3.3
+      },
+      "William Hill": {
+        "Auckland FC": 3.4,
+        "Wellington Phoenix FC": 2.0,
+        "Draw": 3.3
+      },
+      "Nordic Bet": {
+        "Auckland FC": 3.55,
+        "Wellington Phoenix FC": 1.98,
+        "Draw": 3.4
+      },
+      "Coolbet": {
+        "Auckland FC": 3.5,
+        "Wellington Phoenix FC": 2.1,
+        "Draw": 3.5
+      },
+      "Pinnacle": {
+        "Auckland FC": 3.66,
+        "Wellington Phoenix FC": 2.08,
+        "Draw": 3.6
+      },
+      "Codere (IT)": {
+        "Auckland FC": 3.4,
+        "Wellington Phoenix FC": 2.11,
+        "Draw": 3.3
+      },
+      "BetOnline.ag": {
+        "Auckland FC": 3.65,
+        "Wellington Phoenix FC": 2.08,
+        "Draw": 3.57
+      },
+      "Betfair": {
+        "Auckland FC": 3.7,
+        "Wellington Phoenix FC": 2.14,
+        "Draw": 3.6
+      },
+      "Matchbook": {
+        "Auckland FC": 3.7,
+        "Wellington Phoenix FC": 2.12,
+        "Draw": 3.55
+      }
+    },
+    "c3c8b5c72e53fb3d2c14c80f663a40d7:h2h": {
+      "Coolbet": {
+        "Cerezo Osaka": 2.75,
+        "JEF United Chiba": 2.5,
+        "Draw": 3.4
+      },
+      "BetOnline.ag": {
+        "Cerezo Osaka": 2.78,
+        "JEF United Chiba": 2.54,
+        "Draw": 3.4
+      },
+      "Nordic Bet": {
+        "Cerezo Osaka": 2.65,
+        "JEF United Chiba": 2.45,
+        "Draw": 3.25
+      },
+      "Betsson": {
+        "Cerezo Osaka": 2.65,
+        "JEF United Chiba": 2.45,
+        "Draw": 3.25
+      },
+      "Unibet (FR)": {
+        "Cerezo Osaka": 2.6,
+        "JEF United Chiba": 2.2,
+        "Draw": 3.2
+      },
+      "Betclic (FR)": {
+        "Cerezo Osaka": 2.55,
+        "JEF United Chiba": 2.35,
+        "Draw": 3.3
+      },
+      "Pinnacle": {
+        "Cerezo Osaka": 2.83,
+        "JEF United Chiba": 2.56,
+        "Draw": 3.51
+      },
+      "Winamax (DE)": {
+        "Cerezo Osaka": 2.55,
+        "JEF United Chiba": 2.35,
+        "Draw": 3.35
+      },
+      "Winamax (FR)": {
+        "Cerezo Osaka": 2.45,
+        "JEF United Chiba": 2.3,
+        "Draw": 3.2
+      },
+      "1xBet": {
+        "Cerezo Osaka": 2.76,
+        "JEF United Chiba": 2.52,
+        "Draw": 3.46
+      },
+      "Marathon Bet": {
+        "Cerezo Osaka": 2.69,
+        "JEF United Chiba": 2.46,
+        "Draw": 3.38
+      },
+      "888sport": {
+        "Cerezo Osaka": 2.7,
+        "JEF United Chiba": 2.45,
+        "Draw": 3.25
+      },
+      "William Hill": {
+        "Cerezo Osaka": 2.7,
+        "JEF United Chiba": 2.45,
+        "Draw": 3.25
+      },
+      "Tipico": {
+        "Cerezo Osaka": 2.8,
+        "JEF United Chiba": 2.3,
+        "Draw": 3.3
+      },
+      "Unibet (SE)": {
+        "Cerezo Osaka": 2.45,
+        "JEF United Chiba": 2.6,
+        "Draw": 3.4
+      },
+      "Unibet (NL)": {
+        "Cerezo Osaka": 2.45,
+        "JEF United Chiba": 2.6,
+        "Draw": 3.4
+      },
+      "PMU (FR)": {
+        "Cerezo Osaka": 2.35,
+        "JEF United Chiba": 2.48,
+        "Draw": 3.25
+      },
+      "LeoVegas (SE)": {
+        "Cerezo Osaka": 2.48,
+        "JEF United Chiba": 2.6,
+        "Draw": 3.4
+      },
+      "Betfair": {
+        "Cerezo Osaka": 2.9,
+        "JEF United Chiba": 2.56,
+        "Draw": 3.55
+      },
+      "Matchbook": {
+        "Cerezo Osaka": 2.88,
+        "JEF United Chiba": 2.58,
+        "Draw": 3.5
+      }
+    },
+    "24548ca7d521e06caecf84c7e3068d34:h2h": {
+      "Coolbet": {
+        "Fagiano Okayama": 2.95,
+        "Kyoto Purple Sanga": 2.45,
+        "Draw": 3.2
+      },
+      "Unibet (FR)": {
+        "Fagiano Okayama": 2.75,
+        "Kyoto Purple Sanga": 2.15,
+        "Draw": 3.05
+      },
+      "BetOnline.ag": {
+        "Fagiano Okayama": 3.05,
+        "Kyoto Purple Sanga": 2.5,
+        "Draw": 3.1
+      },
+      "Nordic Bet": {
+        "Fagiano Okayama": 2.85,
+        "Kyoto Purple Sanga": 2.4,
+        "Draw": 3.1
+      },
+      "Betsson": {
+        "Fagiano Okayama": 2.85,
+        "Kyoto Purple Sanga": 2.4,
+        "Draw": 3.1
+      },
+      "Betclic (FR)": {
+        "Fagiano Okayama": 2.93,
+        "Kyoto Purple Sanga": 2.23,
+        "Draw": 3.02
+      },
+      "Pinnacle": {
+        "Fagiano Okayama": 3.13,
+        "Kyoto Purple Sanga": 2.52,
+        "Draw": 3.18
+      },
+      "Winamax (DE)": {
+        "Fagiano Okayama": 2.75,
+        "Kyoto Purple Sanga": 2.35,
+        "Draw": 3.2
+      },
+      "Winamax (FR)": {
+        "Fagiano Okayama": 2.65,
+        "Kyoto Purple Sanga": 2.25,
+        "Draw": 3.1
+      },
+      "1xBet": {
+        "Fagiano Okayama": 3.08,
+        "Kyoto Purple Sanga": 2.47,
+        "Draw": 3.14
+      },
+      "Marathon Bet": {
+        "Fagiano Okayama": 3.0,
+        "Kyoto Purple Sanga": 2.41,
+        "Draw": 3.06
+      },
+      "888sport": {
+        "Fagiano Okayama": 2.9,
+        "Kyoto Purple Sanga": 2.4,
+        "Draw": 3.0
+      },
+      "William Hill": {
+        "Fagiano Okayama": 2.9,
+        "Kyoto Purple Sanga": 2.4,
+        "Draw": 3.0
+      },
+      "Tipico": {
+        "Fagiano Okayama": 3.1,
+        "Kyoto Purple Sanga": 2.25,
+        "Draw": 3.1
+      },
+      "Unibet (SE)": {
+        "Fagiano Okayama": 2.85,
+        "Kyoto Purple Sanga": 2.38,
+        "Draw": 3.15
+      },
+      "Unibet (NL)": {
+        "Fagiano Okayama": 2.85,
+        "Kyoto Purple Sanga": 2.38,
+        "Draw": 3.15
+      },
+      "PMU (FR)": {
+        "Fagiano Okayama": 2.7,
+        "Kyoto Purple Sanga": 2.28,
+        "Draw": 3.05
+      },
+      "LeoVegas (SE)": {
+        "Fagiano Okayama": 2.85,
+        "Kyoto Purple Sanga": 2.38,
+        "Draw": 3.2
+      },
+      "Betfair": {
+        "Fagiano Okayama": 3.2,
+        "Kyoto Purple Sanga": 2.54,
+        "Draw": 3.3
+      },
+      "BetAnything": {
+        "Fagiano Okayama": 3.05,
+        "Kyoto Purple Sanga": 2.5,
+        "Draw": 3.1
+      },
+      "Matchbook": {
+        "Fagiano Okayama": 3.15,
+        "Kyoto Purple Sanga": 2.54,
+        "Draw": 3.25
       }
     }
   },
@@ -2035,84 +2215,5 @@
     }
   ],
   "results_history": [],
-  "value_alerted": [
-    "81124b51924f3c37645c39f801e4c687:h2h|888sport|FC Rouen",
-    "81124b51924f3c37645c39f801e4c687:h2h|888sport|Stade de Reims",
-    "81124b51924f3c37645c39f801e4c687:h2h|Betclic (FR)|Draw",
-    "81124b51924f3c37645c39f801e4c687:h2h|Betfair|FC Rouen",
-    "81124b51924f3c37645c39f801e4c687:h2h|Betfair|Stade de Reims",
-    "81124b51924f3c37645c39f801e4c687:h2h|LeoVegas (SE)|FC Rouen",
-    "81124b51924f3c37645c39f801e4c687:h2h|LeoVegas (SE)|Stade de Reims",
-    "81124b51924f3c37645c39f801e4c687:h2h|PMU (FR)|FC Rouen",
-    "81124b51924f3c37645c39f801e4c687:h2h|PMU (FR)|Stade de Reims",
-    "81124b51924f3c37645c39f801e4c687:h2h|Tipico|FC Rouen",
-    "81124b51924f3c37645c39f801e4c687:h2h|Tipico|Stade de Reims",
-    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (FR)|FC Rouen",
-    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (FR)|Stade de Reims",
-    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (NL)|FC Rouen",
-    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (NL)|Stade de Reims",
-    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (SE)|FC Rouen",
-    "81124b51924f3c37645c39f801e4c687:h2h|Unibet (SE)|Stade de Reims",
-    "81124b51924f3c37645c39f801e4c687:h2h|William Hill|FC Rouen",
-    "81124b51924f3c37645c39f801e4c687:h2h|William Hill|Stade de Reims",
-    "81124b51924f3c37645c39f801e4c687:h2h|Winamax (DE)|FC Rouen",
-    "81124b51924f3c37645c39f801e4c687:h2h|Winamax (DE)|Stade de Reims",
-    "81124b51924f3c37645c39f801e4c687:h2h|Winamax (FR)|FC Rouen",
-    "81124b51924f3c37645c39f801e4c687:h2h|Winamax (FR)|Stade de Reims",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|888sport|Cannes",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|888sport|Nîmes Olympique",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Betfair|Cannes",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Betfair|Nîmes Olympique",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Codere (IT)|Nîmes Olympique",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|LeoVegas (SE)|Cannes",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|LeoVegas (SE)|Nîmes Olympique",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|PMU (FR)|Cannes",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|PMU (FR)|Nîmes Olympique",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Tipico|Cannes",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Tipico|Nîmes Olympique",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Unibet (FR)|Cannes",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Unibet (FR)|Nîmes Olympique",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Unibet (SE)|Cannes",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Unibet (SE)|Nîmes Olympique",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|William Hill|Cannes",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|William Hill|Nîmes Olympique",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Winamax (DE)|Cannes",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Winamax (DE)|Nîmes Olympique",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Winamax (FR)|Cannes",
-    "cf8deff15fa1c82529ac3ea26c0a79cc:h2h|Winamax (FR)|Nîmes Olympique",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|888sport|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|888sport|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betclic (FR)|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betclic (FR)|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betfair|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betfair|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betsson|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Betsson|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Coolbet|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Coolbet|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|LeoVegas (SE)|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|LeoVegas (SE)|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Marathon Bet|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Marathon Bet|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Matchbook|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Matchbook|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Nordic Bet|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Nordic Bet|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|PMU (FR)|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|PMU (FR)|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Tipico|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Tipico|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (FR)|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (FR)|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (NL)|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (NL)|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (SE)|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Unibet (SE)|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|William Hill|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|William Hill|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Winamax (DE)|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Winamax (DE)|Kasimpasa SK",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Winamax (FR)|Fenerbahce",
-    "f29d1de5158ec45a01d328bf59624bf1:h2h|Winamax (FR)|Kasimpasa SK"
-  ]
+  "value_alerted": []
 }
