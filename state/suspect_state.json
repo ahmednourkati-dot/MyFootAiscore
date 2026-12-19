@@ -1,191 +1,361 @@
 {
   "snapshots": {
-    "ed0590fdbf26bab1770afd39ff6d7d12:h2h": {
-      "888sport": {
-        "Accrington Stanley": 1.0,
-        "Chesterfield FC": 151.0,
-        "Draw": 51.0
-      },
-      "William Hill": {
-        "Accrington Stanley": 1.0,
-        "Chesterfield FC": 151.0,
-        "Draw": 51.0
-      },
-      "Betfair": {
-        "Accrington Stanley": 1.01,
-        "Chesterfield FC": 340.0,
-        "Draw": 55.0
-      },
-      "Betsson": {
-        "Accrington Stanley": 1.0,
-        "Chesterfield FC": 34.0,
-        "Draw": 15.0
-      },
-      "Nordic Bet": {
-        "Accrington Stanley": 1.0,
-        "Chesterfield FC": 34.0,
-        "Draw": 15.0
-      }
-    },
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h": {
-      "Pinnacle": {
-        "Barnet": 4.85,
-        "Grimsby Town": 3.76,
-        "Draw": 1.66
-      },
-      "Coolbet": {
-        "Barnet": 14.0,
-        "Grimsby Town": 18.0,
-        "Draw": 1.04
-      },
-      "888sport": {
-        "Barnet": 8.5,
-        "Grimsby Town": 13.0,
-        "Draw": 1.12
-      },
-      "William Hill": {
-        "Barnet": 10.0,
-        "Grimsby Town": 15.0,
-        "Draw": 1.11
-      },
-      "Nordic Bet": {
-        "Barnet": 5.35,
-        "Grimsby Town": 8.6,
-        "Draw": 1.23
-      },
-      "Betsson": {
-        "Barnet": 5.35,
-        "Grimsby Town": 8.6,
-        "Draw": 1.23
+    "08766679f4ad8f95c34742dba38da9df:h2h": {
+      "Unibet (SE)": {
+        "1. FC Magdeburg": 4.75,
+        "VfL Bochum": 5.0,
+        "Draw": 1.43
       },
       "Tipico": {
-        "Barnet": 15.0,
-        "Grimsby Town": 30.0,
-        "Draw": 1.02
-      },
-      "Betfair": {
-        "Barnet": 1.01,
-        "Grimsby Town": 1.01,
-        "Draw": 1.01
+        "1. FC Magdeburg": 4.5,
+        "VfL Bochum": 5.0,
+        "Draw": 1.5
       },
       "Unibet (NL)": {
-        "Barnet": 17.0,
-        "Grimsby Town": 29.0,
-        "Draw": 1.02
-      },
-      "Unibet (SE)": {
-        "Barnet": 17.0,
-        "Grimsby Town": 29.0,
-        "Draw": 1.02
-      },
-      "LeoVegas (SE)": {
-        "Barnet": 7.0,
-        "Grimsby Town": 10.0,
-        "Draw": 1.1
-      }
-    },
-    "02ace7616ffddd2ba9e6334067f28600:h2h": {
-      "Unibet (FR)": {
-        "Blackburn Rovers": 50.0,
-        "Southampton": 1.01,
-        "Draw": 17.0
+        "1. FC Magdeburg": 4.75,
+        "VfL Bochum": 5.0,
+        "Draw": 1.43
       },
       "Betclic (FR)": {
-        "Blackburn Rovers": 100.0,
-        "Southampton": 1.0,
-        "Draw": 28.0
+        "1. FC Magdeburg": 4.25,
+        "VfL Bochum": 4.2,
+        "Draw": 1.45
       },
-      "Winamax (FR)": {
-        "Blackburn Rovers": 1000.0,
-        "Southampton": 1.0,
-        "Draw": 34.0
+      "PMU (FR)": {
+        "1. FC Magdeburg": 4.4,
+        "VfL Bochum": 4.7,
+        "Draw": 1.3
       },
-      "Winamax (DE)": {
-        "Blackburn Rovers": 1000.0,
-        "Southampton": 1.01,
-        "Draw": 34.0
+      "Unibet (FR)": {
+        "1. FC Magdeburg": 4.05,
+        "VfL Bochum": 4.25,
+        "Draw": 1.45
       },
       "Nordic Bet": {
-        "Blackburn Rovers": 101.0,
-        "Southampton": 1.0,
-        "Draw": 15.0
+        "1. FC Magdeburg": 4.85,
+        "VfL Bochum": 4.6,
+        "Draw": 1.47
+      },
+      "LeoVegas (SE)": {
+        "1. FC Magdeburg": 4.5,
+        "VfL Bochum": 4.8,
+        "Draw": 1.35
       },
       "Betsson": {
-        "Blackburn Rovers": 101.0,
-        "Southampton": 1.0,
-        "Draw": 15.0
+        "1. FC Magdeburg": 4.6,
+        "VfL Bochum": 4.6,
+        "Draw": 1.49
       },
-      "Betfair": {
-        "Blackburn Rovers": 100.0,
-        "Southampton": 1.01,
-        "Draw": 26.0
+      "Winamax (DE)": {
+        "1. FC Magdeburg": 4.2,
+        "VfL Bochum": 4.5,
+        "Draw": 1.54
       },
-      "888sport": {
-        "Blackburn Rovers": 151.0,
-        "Southampton": 1.01,
-        "Draw": 23.0
-      },
-      "William Hill": {
-        "Blackburn Rovers": 151.0,
-        "Southampton": 1.02,
-        "Draw": 17.0
-      },
-      "Tipico": {
-        "Blackburn Rovers": 400.0,
-        "Southampton": 1.01,
-        "Draw": 25.0
-      },
-      "Coolbet": {
-        "Blackburn Rovers": 400.0,
-        "Southampton": 1.01,
-        "Draw": 24.0
-      }
-    },
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h": {
-      "LeoVegas (SE)": {
-        "Blackpool": 71.0,
-        "Burton Albion": 1.02,
-        "Draw": 8.5
+      "Winamax (FR)": {
+        "1. FC Magdeburg": 4.2,
+        "VfL Bochum": 4.4,
+        "Draw": 1.49
       },
       "Pinnacle": {
-        "Blackpool": 16.58,
-        "Burton Albion": 1.33,
-        "Draw": 4.05
+        "1. FC Magdeburg": 4.41,
+        "VfL Bochum": 4.59,
+        "Draw": 1.64
+      },
+      "Marathon Bet": {
+        "1. FC Magdeburg": 4.6,
+        "VfL Bochum": 5.0,
+        "Draw": 1.46
       },
       "888sport": {
-        "Blackpool": 101.0,
-        "Burton Albion": 1.05,
+        "1. FC Magdeburg": 4.4,
+        "VfL Bochum": 4.6,
+        "Draw": 1.5
+      },
+      "William Hill": {
+        "1. FC Magdeburg": 4.2,
+        "VfL Bochum": 4.4,
+        "Draw": 1.57
+      },
+      "Betfair": {
+        "1. FC Magdeburg": 4.8,
+        "VfL Bochum": 4.9,
+        "Draw": 1.68
+      },
+      "Coolbet": {
+        "1. FC Magdeburg": 4.65,
+        "VfL Bochum": 4.95,
+        "Draw": 1.55
+      },
+      "Matchbook": {
+        "1. FC Magdeburg": 5.4,
+        "VfL Bochum": 5.4,
+        "Draw": 1.57
+      }
+    },
+    "609b2e14389497dc5d19d823b8afba64:h2h": {
+      "Unibet (FR)": {
+        "AS Roma": 40.0,
+        "Juventus": 1.06,
+        "Draw": 7.0
+      },
+      "Betclic (FR)": {
+        "AS Roma": 35.0,
+        "Juventus": 1.07,
+        "Draw": 10.0
+      },
+      "Coolbet": {
+        "AS Roma": 40.0,
+        "Juventus": 1.1,
+        "Draw": 10.0
+      },
+      "Winamax (DE)": {
+        "AS Roma": 32.0,
+        "Juventus": 1.08,
+        "Draw": 9.0
+      },
+      "Winamax (FR)": {
+        "AS Roma": 34.0,
+        "Juventus": 1.06,
+        "Draw": 9.0
+      },
+      "Pinnacle": {
+        "AS Roma": 31.27,
+        "Juventus": 1.12,
+        "Draw": 8.9
+      },
+      "MyBookie.ag": {
+        "AS Roma": 30.0,
+        "Juventus": 1.09,
+        "Draw": 7.75
+      },
+      "Tipico": {
+        "AS Roma": 22.0,
+        "Juventus": 1.1,
+        "Draw": 7.5
+      },
+      "Marathon Bet": {
+        "AS Roma": 29.0,
+        "Juventus": 1.08,
+        "Draw": 10.0
+      },
+      "Betfair": {
+        "AS Roma": 38.0,
+        "Juventus": 1.14,
+        "Draw": 10.0
+      },
+      "888sport": {
+        "AS Roma": 29.0,
+        "Juventus": 1.08,
+        "Draw": 9.5
+      },
+      "William Hill": {
+        "AS Roma": 29.0,
+        "Juventus": 1.08,
+        "Draw": 9.0
+      },
+      "LeoVegas (SE)": {
+        "AS Roma": 29.0,
+        "Juventus": 1.06,
+        "Draw": 9.0
+      },
+      "Unibet (NL)": {
+        "AS Roma": 29.0,
+        "Juventus": 1.08,
+        "Draw": 9.0
+      },
+      "Unibet (SE)": {
+        "AS Roma": 29.0,
+        "Juventus": 1.08,
+        "Draw": 9.0
+      },
+      "Betsson": {
+        "AS Roma": 30.0,
+        "Juventus": 1.06,
+        "Draw": 8.6
+      },
+      "Nordic Bet": {
+        "AS Roma": 30.0,
+        "Juventus": 1.06,
+        "Draw": 8.6
+      },
+      "Matchbook": {
+        "AS Roma": 46.0,
+        "Juventus": 1.13,
+        "Draw": 10.0
+      }
+    },
+    "ef29c53573487986c2c2eebe3ae368a1:h2h": {
+      "LeoVegas (SE)": {
+        "Charleroi": 36.0,
+        "Genk": 1.01,
+        "Draw": 11.5
+      },
+      "Unibet (NL)": {
+        "Charleroi": 36.0,
+        "Genk": 1.03,
+        "Draw": 11.5
+      },
+      "Unibet (SE)": {
+        "Charleroi": 41.0,
+        "Genk": 1.05,
+        "Draw": 12.0
+      },
+      "Betsson": {
+        "Charleroi": 30.0,
+        "Genk": 1.05,
+        "Draw": 8.6
+      },
+      "Betclic (FR)": {
+        "Charleroi": 30.0,
+        "Genk": 1.06,
+        "Draw": 8.75
+      },
+      "Nordic Bet": {
+        "Charleroi": 30.0,
+        "Genk": 1.05,
+        "Draw": 8.6
+      },
+      "Unibet (FR)": {
+        "Charleroi": 40.0,
+        "Genk": 1.04,
+        "Draw": 7.5
+      },
+      "Betfair": {
+        "Charleroi": 42.0,
+        "Genk": 1.11,
+        "Draw": 9.6
+      },
+      "Marathon Bet": {
+        "Charleroi": 34.0,
+        "Genk": 1.04,
+        "Draw": 12.0
+      },
+      "Winamax (DE)": {
+        "Charleroi": 40.0,
+        "Genk": 1.05,
+        "Draw": 10.0
+      },
+      "Winamax (FR)": {
+        "Charleroi": 40.0,
+        "Genk": 1.04,
+        "Draw": 10.0
+      },
+      "888sport": {
+        "Charleroi": 36.0,
+        "Genk": 1.06,
         "Draw": 10.0
       },
       "William Hill": {
-        "Blackpool": 101.0,
-        "Burton Albion": 1.05,
-        "Draw": 11.0
-      },
-      "Betfair": {
-        "Blackpool": 3.1,
-        "Burton Albion": 1.01,
-        "Draw": 1.18
-      },
-      "Betsson": {
-        "Blackpool": 50.0,
-        "Burton Albion": 1.05,
-        "Draw": 6.8
-      },
-      "Nordic Bet": {
-        "Blackpool": 47.0,
-        "Burton Albion": 1.06,
-        "Draw": 6.3
+        "Charleroi": 29.0,
+        "Genk": 1.07,
+        "Draw": 10.0
       },
       "Tipico": {
-        "Blackpool": 400.0,
-        "Burton Albion": 1.01,
-        "Draw": 20.0
+        "Charleroi": 40.0,
+        "Genk": 1.03,
+        "Draw": 11.0
       },
       "Coolbet": {
-        "Blackpool": 150.0,
-        "Burton Albion": 1.01,
-        "Draw": 13.0
+        "Charleroi": 50.0,
+        "Genk": 1.06,
+        "Draw": 12.0
+      },
+      "Matchbook": {
+        "Charleroi": 65.0,
+        "Genk": 1.09,
+        "Draw": 12.5
+      }
+    },
+    "ca9ff199a781912f8c0a2cd66b2d606a:h2h": {
+      "LeoVegas (SE)": {
+        "Lommel SK": 1.23,
+        "RAAL La Louvière": 13.0,
+        "Draw": 3.9
+      },
+      "Unibet (NL)": {
+        "Lommel SK": 1.3,
+        "RAAL La Louvière": 14.0,
+        "Draw": 4.1
+      },
+      "Unibet (SE)": {
+        "Lommel SK": 1.3,
+        "RAAL La Louvière": 14.0,
+        "Draw": 4.1
+      },
+      "PMU (FR)": {
+        "Lommel SK": 1.22,
+        "RAAL La Louvière": 13.0,
+        "Draw": 3.75
+      },
+      "Unibet (FR)": {
+        "Lommel SK": 1.25,
+        "RAAL La Louvière": 13.0,
+        "Draw": 3.6
+      },
+      "Betsson": {
+        "Lommel SK": 1.26,
+        "RAAL La Louvière": 16.0,
+        "Draw": 4.1
+      },
+      "Nordic Bet": {
+        "Lommel SK": 1.26,
+        "RAAL La Louvière": 16.0,
+        "Draw": 4.1
+      },
+      "Betclic (FR)": {
+        "Lommel SK": 1.24,
+        "RAAL La Louvière": 13.0,
+        "Draw": 3.78
+      },
+      "Winamax (FR)": {
+        "Lommel SK": 1.26,
+        "RAAL La Louvière": 15.0,
+        "Draw": 3.85
+      },
+      "Winamax (DE)": {
+        "Lommel SK": 1.28,
+        "RAAL La Louvière": 16.0,
+        "Draw": 4.0
+      },
+      "Pinnacle": {
+        "Lommel SK": 1.33,
+        "RAAL La Louvière": 15.3,
+        "Draw": 4.22
+      },
+      "Betfair": {
+        "Lommel SK": 1.32,
+        "RAAL La Louvière": 21.0,
+        "Draw": 4.9
+      },
+      "Marathon Bet": {
+        "Lommel SK": 1.28,
+        "RAAL La Louvière": 15.0,
+        "Draw": 4.35
+      },
+      "888sport": {
+        "Lommel SK": 1.29,
+        "RAAL La Louvière": 13.0,
+        "Draw": 4.0
+      },
+      "William Hill": {
+        "Lommel SK": 1.29,
+        "RAAL La Louvière": 13.0,
+        "Draw": 4.0
+      },
+      "Tipico": {
+        "Lommel SK": 1.25,
+        "RAAL La Louvière": 18.0,
+        "Draw": 4.3
+      },
+      "Coolbet": {
+        "Lommel SK": 1.29,
+        "RAAL La Louvière": 20.0,
+        "Draw": 4.5
+      },
+      "Matchbook": {
+        "Lommel SK": 1.32,
+        "RAAL La Louvière": 22.0,
+        "Draw": 4.9
       }
     }
   },
@@ -2942,39 +3112,315 @@
       "confidence": 203,
       "alert_type": "value",
       "alerted_at": "2026-12-19T16:56:21.605984+00:00"
+    },
+    {
+      "state_key": "08766679f4ad8f95c34742dba38da9df:h2h",
+      "event_id": "08766679f4ad8f95c34742dba38da9df",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "VfL Bochum",
+      "away_team": "1. FC Magdeburg",
+      "commence_time": "2026-12-19T19:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Magdeburg",
+      "odds_at_alert": 5.4,
+      "stake_pct": 5.0,
+      "confidence": 16,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:42.701552+00:00"
+    },
+    {
+      "state_key": "08766679f4ad8f95c34742dba38da9df:h2h",
+      "event_id": "08766679f4ad8f95c34742dba38da9df",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "VfL Bochum",
+      "away_team": "1. FC Magdeburg",
+      "commence_time": "2026-12-19T19:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "VfL Bochum",
+      "odds_at_alert": 5.4,
+      "stake_pct": 3.0,
+      "confidence": 12,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:43.047681+00:00"
+    },
+    {
+      "state_key": "609b2e14389497dc5d19d823b8afba64:h2h",
+      "event_id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AS Roma",
+      "odds_at_alert": 40.0,
+      "stake_pct": 5.0,
+      "confidence": 23,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:43.380944+00:00"
+    },
+    {
+      "state_key": "609b2e14389497dc5d19d823b8afba64:h2h",
+      "event_id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AS Roma",
+      "odds_at_alert": 35.0,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:43.709978+00:00"
+    },
+    {
+      "state_key": "609b2e14389497dc5d19d823b8afba64:h2h",
+      "event_id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 10.0,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:44.071062+00:00"
+    },
+    {
+      "state_key": "609b2e14389497dc5d19d823b8afba64:h2h",
+      "event_id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AS Roma",
+      "odds_at_alert": 40.0,
+      "stake_pct": 5.0,
+      "confidence": 23,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:47.722512+00:00"
+    },
+    {
+      "state_key": "609b2e14389497dc5d19d823b8afba64:h2h",
+      "event_id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 10.0,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:48.097865+00:00"
+    },
+    {
+      "state_key": "609b2e14389497dc5d19d823b8afba64:h2h",
+      "event_id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 10.0,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:48.427691+00:00"
+    },
+    {
+      "state_key": "609b2e14389497dc5d19d823b8afba64:h2h",
+      "event_id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AS Roma",
+      "odds_at_alert": 38.0,
+      "stake_pct": 5.0,
+      "confidence": 17,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:48.774331+00:00"
+    },
+    {
+      "state_key": "609b2e14389497dc5d19d823b8afba64:h2h",
+      "event_id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 10.0,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:49.124775+00:00"
+    },
+    {
+      "state_key": "609b2e14389497dc5d19d823b8afba64:h2h",
+      "event_id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "AS Roma",
+      "odds_at_alert": 46.0,
+      "stake_pct": 5.0,
+      "confidence": 42,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:49.439378+00:00"
+    },
+    {
+      "state_key": "609b2e14389497dc5d19d823b8afba64:h2h",
+      "event_id": "609b2e14389497dc5d19d823b8afba64",
+      "sport_key": "soccer",
+      "competition": "Serie A - Italy",
+      "home_team": "AS Roma",
+      "away_team": "Juventus",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 10.0,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:49.792330+00:00"
+    },
+    {
+      "state_key": "ca9ff199a781912f8c0a2cd66b2d606a:h2h",
+      "event_id": "ca9ff199a781912f8c0a2cd66b2d606a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Lommel SK",
+      "away_team": "RAAL La Louvière",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "RAAL La Louvière",
+      "odds_at_alert": 21.0,
+      "stake_pct": 5.0,
+      "confidence": 30,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:50.161381+00:00"
+    },
+    {
+      "state_key": "ca9ff199a781912f8c0a2cd66b2d606a:h2h",
+      "event_id": "ca9ff199a781912f8c0a2cd66b2d606a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Lommel SK",
+      "away_team": "RAAL La Louvière",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.9,
+      "stake_pct": 3.0,
+      "confidence": 10,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:50.781047+00:00"
+    },
+    {
+      "state_key": "ca9ff199a781912f8c0a2cd66b2d606a:h2h",
+      "event_id": "ca9ff199a781912f8c0a2cd66b2d606a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Lommel SK",
+      "away_team": "RAAL La Louvière",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "RAAL La Louvière",
+      "odds_at_alert": 18.0,
+      "stake_pct": 3.0,
+      "confidence": 12,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:51.117685+00:00"
+    },
+    {
+      "state_key": "ca9ff199a781912f8c0a2cd66b2d606a:h2h",
+      "event_id": "ca9ff199a781912f8c0a2cd66b2d606a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Lommel SK",
+      "away_team": "RAAL La Louvière",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "RAAL La Louvière",
+      "odds_at_alert": 20.0,
+      "stake_pct": 5.0,
+      "confidence": 24,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:51.467066+00:00"
+    },
+    {
+      "state_key": "ca9ff199a781912f8c0a2cd66b2d606a:h2h",
+      "event_id": "ca9ff199a781912f8c0a2cd66b2d606a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Lommel SK",
+      "away_team": "RAAL La Louvière",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "RAAL La Louvière",
+      "odds_at_alert": 22.0,
+      "stake_pct": 5.0,
+      "confidence": 36,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:51.845227+00:00"
+    },
+    {
+      "state_key": "ca9ff199a781912f8c0a2cd66b2d606a:h2h",
+      "event_id": "ca9ff199a781912f8c0a2cd66b2d606a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Lommel SK",
+      "away_team": "RAAL La Louvière",
+      "commence_time": "2026-12-19T19:45:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.9,
+      "stake_pct": 3.0,
+      "confidence": 10,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T21:10:52.213115+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|888sport|Blackpool",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|888sport|Draw",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Betsson|Blackpool",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Betsson|Draw",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Coolbet|Blackpool",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Coolbet|Draw",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|LeoVegas (SE)|Blackpool",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|LeoVegas (SE)|Draw",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Nordic Bet|Blackpool",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Nordic Bet|Draw",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Tipico|Blackpool",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Tipico|Draw",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|William Hill|Blackpool",
-    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|William Hill|Draw",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|888sport|Barnet",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|888sport|Grimsby Town",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Betsson|Grimsby Town",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Coolbet|Barnet",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Coolbet|Grimsby Town",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|LeoVegas (SE)|Barnet",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|LeoVegas (SE)|Grimsby Town",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Nordic Bet|Grimsby Town",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Tipico|Barnet",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Tipico|Grimsby Town",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Unibet (NL)|Barnet",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Unibet (NL)|Grimsby Town",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Unibet (SE)|Barnet",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Unibet (SE)|Grimsby Town",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|William Hill|Barnet",
-    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|William Hill|Grimsby Town"
+    "08766679f4ad8f95c34742dba38da9df:h2h|Matchbook|1. FC Magdeburg",
+    "08766679f4ad8f95c34742dba38da9df:h2h|Matchbook|VfL Bochum",
+    "609b2e14389497dc5d19d823b8afba64:h2h|Betclic (FR)|AS Roma",
+    "609b2e14389497dc5d19d823b8afba64:h2h|Betclic (FR)|Draw",
+    "609b2e14389497dc5d19d823b8afba64:h2h|Betfair|AS Roma",
+    "609b2e14389497dc5d19d823b8afba64:h2h|Betfair|Draw",
+    "609b2e14389497dc5d19d823b8afba64:h2h|Coolbet|AS Roma",
+    "609b2e14389497dc5d19d823b8afba64:h2h|Coolbet|Draw",
+    "609b2e14389497dc5d19d823b8afba64:h2h|Marathon Bet|Draw",
+    "609b2e14389497dc5d19d823b8afba64:h2h|Matchbook|AS Roma",
+    "609b2e14389497dc5d19d823b8afba64:h2h|Matchbook|Draw",
+    "609b2e14389497dc5d19d823b8afba64:h2h|Unibet (FR)|AS Roma",
+    "ca9ff199a781912f8c0a2cd66b2d606a:h2h|Betfair|Draw",
+    "ca9ff199a781912f8c0a2cd66b2d606a:h2h|Betfair|RAAL La Louvière",
+    "ca9ff199a781912f8c0a2cd66b2d606a:h2h|Coolbet|RAAL La Louvière",
+    "ca9ff199a781912f8c0a2cd66b2d606a:h2h|Matchbook|Draw",
+    "ca9ff199a781912f8c0a2cd66b2d606a:h2h|Matchbook|RAAL La Louvière",
+    "ca9ff199a781912f8c0a2cd66b2d606a:h2h|Tipico|RAAL La Louvière"
   ]
 }
