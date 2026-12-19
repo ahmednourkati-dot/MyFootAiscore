@@ -1,316 +1,191 @@
 {
   "snapshots": {
-    "409fc477840fe4437aac6b3bc58de234:h2h": {
-      "Winamax (FR)": {
-        "Eyüpspor": 42.0,
-        "Torku Konyaspor": 1.12,
-        "Draw": 6.5
-      },
-      "Winamax (DE)": {
-        "Eyüpspor": 38.0,
-        "Torku Konyaspor": 1.1,
-        "Draw": 7.0
-      },
-      "Betclic (FR)": {
-        "Eyüpspor": 29.0,
-        "Torku Konyaspor": 1.09,
-        "Draw": 6.4
-      },
+    "ed0590fdbf26bab1770afd39ff6d7d12:h2h": {
       "888sport": {
-        "Eyüpspor": 36.0,
-        "Torku Konyaspor": 1.11,
-        "Draw": 7.0
-      },
-      "Unibet (FR)": {
-        "Eyüpspor": 40.0,
-        "Torku Konyaspor": 1.08,
-        "Draw": 5.5
-      },
-      "Marathon Bet": {
-        "Eyüpspor": 32.0,
-        "Torku Konyaspor": 1.09,
-        "Draw": 7.6
+        "Accrington Stanley": 1.0,
+        "Chesterfield FC": 151.0,
+        "Draw": 51.0
       },
       "William Hill": {
-        "Eyüpspor": 36.0,
-        "Torku Konyaspor": 1.11,
-        "Draw": 7.0
-      },
-      "Betsson": {
-        "Eyüpspor": 26.0,
-        "Torku Konyaspor": 1.1,
-        "Draw": 6.8
-      },
-      "Nordic Bet": {
-        "Eyüpspor": 36.0,
-        "Torku Konyaspor": 1.09,
-        "Draw": 6.8
-      },
-      "PMU (FR)": {
-        "Eyüpspor": 31.0,
-        "Torku Konyaspor": 1.03,
-        "Draw": 7.0
-      },
-      "Unibet (NL)": {
-        "Eyüpspor": 31.0,
-        "Torku Konyaspor": 1.09,
-        "Draw": 7.0
-      },
-      "Unibet (SE)": {
-        "Eyüpspor": 31.0,
-        "Torku Konyaspor": 1.09,
-        "Draw": 7.0
-      },
-      "LeoVegas (SE)": {
-        "Eyüpspor": 35.0,
-        "Torku Konyaspor": 1.04,
-        "Draw": 7.0
+        "Accrington Stanley": 1.0,
+        "Chesterfield FC": 151.0,
+        "Draw": 51.0
       },
       "Betfair": {
-        "Eyüpspor": 75.0,
-        "Torku Konyaspor": 1.14,
-        "Draw": 8.6
+        "Accrington Stanley": 1.01,
+        "Chesterfield FC": 340.0,
+        "Draw": 55.0
       },
-      "Tipico": {
-        "Eyüpspor": 35.0,
-        "Torku Konyaspor": 1.08,
-        "Draw": 7.5
+      "Betsson": {
+        "Accrington Stanley": 1.0,
+        "Chesterfield FC": 34.0,
+        "Draw": 15.0
       },
-      "Coolbet": {
-        "Eyüpspor": 50.0,
-        "Torku Konyaspor": 1.13,
-        "Draw": 7.5
-      },
-      "Matchbook": {
-        "Eyüpspor": 95.0,
-        "Torku Konyaspor": 1.12,
-        "Draw": 9.8
+      "Nordic Bet": {
+        "Accrington Stanley": 1.0,
+        "Chesterfield FC": 34.0,
+        "Draw": 15.0
       }
     },
-    "fc69f71c9ead49b9906d5f78c5f893e7:h2h": {
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h": {
+      "Pinnacle": {
+        "Barnet": 4.85,
+        "Grimsby Town": 3.76,
+        "Draw": 1.66
+      },
+      "Coolbet": {
+        "Barnet": 14.0,
+        "Grimsby Town": 18.0,
+        "Draw": 1.04
+      },
       "888sport": {
-        "1. FC Köln": 1.01,
-        "VfB Stuttgart": 91.0,
+        "Barnet": 8.5,
+        "Grimsby Town": 13.0,
+        "Draw": 1.12
+      },
+      "William Hill": {
+        "Barnet": 10.0,
+        "Grimsby Town": 15.0,
+        "Draw": 1.11
+      },
+      "Nordic Bet": {
+        "Barnet": 5.35,
+        "Grimsby Town": 8.6,
+        "Draw": 1.23
+      },
+      "Betsson": {
+        "Barnet": 5.35,
+        "Grimsby Town": 8.6,
+        "Draw": 1.23
+      },
+      "Tipico": {
+        "Barnet": 15.0,
+        "Grimsby Town": 30.0,
+        "Draw": 1.02
+      },
+      "Betfair": {
+        "Barnet": 1.01,
+        "Grimsby Town": 1.01,
+        "Draw": 1.01
+      },
+      "Unibet (NL)": {
+        "Barnet": 17.0,
+        "Grimsby Town": 29.0,
+        "Draw": 1.02
+      },
+      "Unibet (SE)": {
+        "Barnet": 17.0,
+        "Grimsby Town": 29.0,
+        "Draw": 1.02
+      },
+      "LeoVegas (SE)": {
+        "Barnet": 7.0,
+        "Grimsby Town": 10.0,
+        "Draw": 1.1
+      }
+    },
+    "02ace7616ffddd2ba9e6334067f28600:h2h": {
+      "Unibet (FR)": {
+        "Blackburn Rovers": 50.0,
+        "Southampton": 1.01,
+        "Draw": 17.0
+      },
+      "Betclic (FR)": {
+        "Blackburn Rovers": 100.0,
+        "Southampton": 1.0,
+        "Draw": 28.0
+      },
+      "Winamax (FR)": {
+        "Blackburn Rovers": 1000.0,
+        "Southampton": 1.0,
+        "Draw": 34.0
+      },
+      "Winamax (DE)": {
+        "Blackburn Rovers": 1000.0,
+        "Southampton": 1.01,
+        "Draw": 34.0
+      },
+      "Nordic Bet": {
+        "Blackburn Rovers": 101.0,
+        "Southampton": 1.0,
+        "Draw": 15.0
+      },
+      "Betsson": {
+        "Blackburn Rovers": 101.0,
+        "Southampton": 1.0,
+        "Draw": 15.0
+      },
+      "Betfair": {
+        "Blackburn Rovers": 100.0,
+        "Southampton": 1.01,
+        "Draw": 26.0
+      },
+      "888sport": {
+        "Blackburn Rovers": 151.0,
+        "Southampton": 1.01,
         "Draw": 23.0
       },
       "William Hill": {
-        "1. FC Köln": 1.01,
-        "VfB Stuttgart": 91.0,
-        "Draw": 23.0
-      }
-    },
-    "d68263f80e37846c3f4acd72ba4ce01f:h2h": {
-      "Unibet (NL)": {
-        "Arminia Bielefeld": 3.65,
-        "VfL Wolfsburg": 1.92,
-        "Draw": 3.7
+        "Blackburn Rovers": 151.0,
+        "Southampton": 1.02,
+        "Draw": 17.0
       },
       "Tipico": {
-        "Arminia Bielefeld": 3.6,
-        "VfL Wolfsburg": 1.97,
-        "Draw": 3.6
-      },
-      "Unibet (SE)": {
-        "Arminia Bielefeld": 3.65,
-        "VfL Wolfsburg": 1.92,
-        "Draw": 3.7
-      },
-      "PMU (FR)": {
-        "Arminia Bielefeld": 3.4,
-        "VfL Wolfsburg": 1.82,
-        "Draw": 3.5
-      },
-      "LeoVegas (SE)": {
-        "Arminia Bielefeld": 3.45,
-        "VfL Wolfsburg": 1.85,
-        "Draw": 3.55
-      },
-      "Betclic (FR)": {
-        "Arminia Bielefeld": 3.42,
-        "VfL Wolfsburg": 1.82,
-        "Draw": 3.35
-      },
-      "Unibet (FR)": {
-        "Arminia Bielefeld": 3.2,
-        "VfL Wolfsburg": 1.83,
-        "Draw": 3.35
-      },
-      "Codere (IT)": {
-        "Arminia Bielefeld": 3.4,
-        "VfL Wolfsburg": 2.06,
-        "Draw": 3.4
-      },
-      "Nordic Bet": {
-        "Arminia Bielefeld": 3.35,
-        "VfL Wolfsburg": 2.02,
-        "Draw": 3.4
-      },
-      "Betsson": {
-        "Arminia Bielefeld": 3.35,
-        "VfL Wolfsburg": 2.02,
-        "Draw": 3.4
-      },
-      "Winamax (FR)": {
-        "Arminia Bielefeld": 3.0,
-        "VfL Wolfsburg": 1.92,
-        "Draw": 3.35
-      },
-      "Winamax (DE)": {
-        "Arminia Bielefeld": 3.25,
-        "VfL Wolfsburg": 2.0,
-        "Draw": 3.6
-      },
-      "1xBet": {
-        "Arminia Bielefeld": 3.6,
-        "VfL Wolfsburg": 2.03,
-        "Draw": 3.55
-      },
-      "Pinnacle": {
-        "Arminia Bielefeld": 3.77,
-        "VfL Wolfsburg": 2.04,
-        "Draw": 3.62
-      },
-      "888sport": {
-        "Arminia Bielefeld": 3.5,
-        "VfL Wolfsburg": 2.0,
-        "Draw": 3.3
-      },
-      "William Hill": {
-        "Arminia Bielefeld": 3.5,
-        "VfL Wolfsburg": 2.0,
-        "Draw": 3.3
-      },
-      "Marathon Bet": {
-        "Arminia Bielefeld": 3.52,
-        "VfL Wolfsburg": 1.98,
-        "Draw": 3.5
-      },
-      "Betfair": {
-        "Arminia Bielefeld": 3.8,
-        "VfL Wolfsburg": 2.12,
-        "Draw": 3.7
-      },
-      "BetOnline.ag": {
-        "Arminia Bielefeld": 3.5,
-        "VfL Wolfsburg": 2.09,
-        "Draw": 3.55
+        "Blackburn Rovers": 400.0,
+        "Southampton": 1.01,
+        "Draw": 25.0
       },
       "Coolbet": {
-        "Arminia Bielefeld": 3.6,
-        "VfL Wolfsburg": 2.0,
-        "Draw": 3.5
-      },
-      "Matchbook": {
-        "Arminia Bielefeld": 3.85,
-        "VfL Wolfsburg": 2.08,
-        "Draw": 3.65
+        "Blackburn Rovers": 400.0,
+        "Southampton": 1.01,
+        "Draw": 24.0
       }
     },
-    "1f28fe807b802cbad109dce6cc6c4d7c:h2h": {
-      "Tipico": {
-        "Dynamo Dresden": 2.35,
-        "Karlsruher SC": 2.75,
-        "Draw": 3.7
-      },
-      "Unibet (NL)": {
-        "Dynamo Dresden": 2.25,
-        "Karlsruher SC": 2.8,
-        "Draw": 3.8
-      },
-      "Unibet (SE)": {
-        "Dynamo Dresden": 2.25,
-        "Karlsruher SC": 2.8,
-        "Draw": 3.8
-      },
-      "Unibet (FR)": {
-        "Dynamo Dresden": 2.1,
-        "Karlsruher SC": 2.55,
-        "Draw": 3.5
-      },
-      "PMU (FR)": {
-        "Dynamo Dresden": 2.12,
-        "Karlsruher SC": 2.65,
-        "Draw": 3.55
-      },
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h": {
       "LeoVegas (SE)": {
-        "Dynamo Dresden": 2.16,
-        "Karlsruher SC": 2.7,
-        "Draw": 3.65
-      },
-      "Betclic (FR)": {
-        "Dynamo Dresden": 2.18,
-        "Karlsruher SC": 2.5,
-        "Draw": 3.53
-      },
-      "Betsson": {
-        "Dynamo Dresden": 2.35,
-        "Karlsruher SC": 2.62,
-        "Draw": 3.55
-      },
-      "Nordic Bet": {
-        "Dynamo Dresden": 2.35,
-        "Karlsruher SC": 2.62,
-        "Draw": 3.55
-      },
-      "Codere (IT)": {
-        "Dynamo Dresden": 2.4,
-        "Karlsruher SC": 2.7,
-        "Draw": 3.6
-      },
-      "Winamax (FR)": {
-        "Dynamo Dresden": 2.15,
-        "Karlsruher SC": 2.35,
-        "Draw": 3.5
-      },
-      "Winamax (DE)": {
-        "Dynamo Dresden": 2.3,
-        "Karlsruher SC": 2.55,
-        "Draw": 3.85
-      },
-      "1xBet": {
-        "Dynamo Dresden": 2.42,
-        "Karlsruher SC": 2.68,
-        "Draw": 3.74
+        "Blackpool": 71.0,
+        "Burton Albion": 1.02,
+        "Draw": 8.5
       },
       "Pinnacle": {
-        "Dynamo Dresden": 2.45,
-        "Karlsruher SC": 2.76,
-        "Draw": 3.81
-      },
-      "Betfair": {
-        "Dynamo Dresden": 2.54,
-        "Karlsruher SC": 2.82,
-        "Draw": 3.85
+        "Blackpool": 16.58,
+        "Burton Albion": 1.33,
+        "Draw": 4.05
       },
       "888sport": {
-        "Dynamo Dresden": 2.38,
-        "Karlsruher SC": 2.62,
-        "Draw": 3.5
+        "Blackpool": 101.0,
+        "Burton Albion": 1.05,
+        "Draw": 10.0
       },
       "William Hill": {
-        "Dynamo Dresden": 2.3,
-        "Karlsruher SC": 2.62,
-        "Draw": 3.4
+        "Blackpool": 101.0,
+        "Burton Albion": 1.05,
+        "Draw": 11.0
       },
-      "Marathon Bet": {
-        "Dynamo Dresden": 2.34,
-        "Karlsruher SC": 2.72,
-        "Draw": 3.58
+      "Betfair": {
+        "Blackpool": 3.1,
+        "Burton Albion": 1.01,
+        "Draw": 1.18
       },
-      "BetOnline.ag": {
-        "Dynamo Dresden": 2.25,
-        "Karlsruher SC": 2.88,
-        "Draw": 3.93
+      "Betsson": {
+        "Blackpool": 50.0,
+        "Burton Albion": 1.05,
+        "Draw": 6.8
+      },
+      "Nordic Bet": {
+        "Blackpool": 47.0,
+        "Burton Albion": 1.06,
+        "Draw": 6.3
+      },
+      "Tipico": {
+        "Blackpool": 400.0,
+        "Burton Albion": 1.01,
+        "Draw": 20.0
       },
       "Coolbet": {
-        "Dynamo Dresden": 2.35,
-        "Karlsruher SC": 2.75,
-        "Draw": 3.75
-      },
-      "Matchbook": {
-        "Dynamo Dresden": 2.54,
-        "Karlsruher SC": 2.8,
-        "Draw": 3.8
+        "Blackpool": 150.0,
+        "Burton Albion": 1.01,
+        "Draw": 13.0
       }
     }
   },
@@ -2587,8 +2462,519 @@
       "confidence": 79,
       "alert_type": "value",
       "alerted_at": "2026-12-19T04:59:09.556618+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Barnet",
+      "odds_at_alert": 14.0,
+      "stake_pct": 5.0,
+      "confidence": 169,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:11.024058+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Grimsby Town",
+      "odds_at_alert": 18.0,
+      "stake_pct": 5.0,
+      "confidence": 346,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:11.382471+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Barnet",
+      "odds_at_alert": 8.5,
+      "stake_pct": 5.0,
+      "confidence": 63,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:11.752447+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Grimsby Town",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 222,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:12.238400+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Barnet",
+      "odds_at_alert": 10.0,
+      "stake_pct": 5.0,
+      "confidence": 92,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:12.619712+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Grimsby Town",
+      "odds_at_alert": 15.0,
+      "stake_pct": 5.0,
+      "confidence": 271,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:12.961562+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Grimsby Town",
+      "odds_at_alert": 8.6,
+      "stake_pct": 5.0,
+      "confidence": 113,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:13.278250+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Grimsby Town",
+      "odds_at_alert": 8.6,
+      "stake_pct": 5.0,
+      "confidence": 113,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:13.666294+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Barnet",
+      "odds_at_alert": 15.0,
+      "stake_pct": 5.0,
+      "confidence": 188,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:14.030029+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Grimsby Town",
+      "odds_at_alert": 30.0,
+      "stake_pct": 5.0,
+      "confidence": 643,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:14.363754+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Barnet",
+      "odds_at_alert": 17.0,
+      "stake_pct": 5.0,
+      "confidence": 226,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:14.687324+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Grimsby Town",
+      "odds_at_alert": 29.0,
+      "stake_pct": 5.0,
+      "confidence": 618,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:15.034184+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Barnet",
+      "odds_at_alert": 17.0,
+      "stake_pct": 5.0,
+      "confidence": 226,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:15.400177+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Grimsby Town",
+      "odds_at_alert": 29.0,
+      "stake_pct": 5.0,
+      "confidence": 618,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:15.786543+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Barnet",
+      "odds_at_alert": 7.0,
+      "stake_pct": 5.0,
+      "confidence": 34,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:16.136908+00:00"
+    },
+    {
+      "state_key": "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h",
+      "event_id": "7f9c50bf1efaefb33052ddb9bec2d2ba",
+      "sport_key": "soccer",
+      "competition": "League 2",
+      "home_team": "Grimsby Town",
+      "away_team": "Barnet",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Grimsby Town",
+      "odds_at_alert": 10.0,
+      "stake_pct": 5.0,
+      "confidence": 148,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:16.465809+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Blackpool",
+      "odds_at_alert": 71.0,
+      "stake_pct": 5.0,
+      "confidence": 304,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:16.817277+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 8.5,
+      "stake_pct": 5.0,
+      "confidence": 98,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:17.147575+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Blackpool",
+      "odds_at_alert": 101.0,
+      "stake_pct": 5.0,
+      "confidence": 475,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:17.534160+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 10.0,
+      "stake_pct": 5.0,
+      "confidence": 133,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:17.862508+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Blackpool",
+      "odds_at_alert": 101.0,
+      "stake_pct": 5.0,
+      "confidence": 475,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:18.176537+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 11.0,
+      "stake_pct": 5.0,
+      "confidence": 156,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:18.487218+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Blackpool",
+      "odds_at_alert": 50.0,
+      "stake_pct": 5.0,
+      "confidence": 185,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:18.879887+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 6.8,
+      "stake_pct": 5.0,
+      "confidence": 59,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:19.373584+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Blackpool",
+      "odds_at_alert": 47.0,
+      "stake_pct": 5.0,
+      "confidence": 168,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:19.770239+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 6.3,
+      "stake_pct": 5.0,
+      "confidence": 47,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:20.145552+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Blackpool",
+      "odds_at_alert": 400.0,
+      "stake_pct": 5.0,
+      "confidence": 2178,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:20.503669+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 20.0,
+      "stake_pct": 5.0,
+      "confidence": 366,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:20.849835+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Blackpool",
+      "odds_at_alert": 150.0,
+      "stake_pct": 5.0,
+      "confidence": 754,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:21.183884+00:00"
+    },
+    {
+      "state_key": "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h",
+      "event_id": "4ece34fdb7bf7c9fd87ec4a5446db1ac",
+      "sport_key": "soccer",
+      "competition": "League 1",
+      "home_team": "Blackpool",
+      "away_team": "Burton Albion",
+      "commence_time": "2026-12-19T15:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 203,
+      "alert_type": "value",
+      "alerted_at": "2026-12-19T16:56:21.605984+00:00"
     }
   ],
   "results_history": [],
-  "value_alerted": []
+  "value_alerted": [
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|888sport|Blackpool",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|888sport|Draw",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Betsson|Blackpool",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Betsson|Draw",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Coolbet|Blackpool",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Coolbet|Draw",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|LeoVegas (SE)|Blackpool",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|LeoVegas (SE)|Draw",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Nordic Bet|Blackpool",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Nordic Bet|Draw",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Tipico|Blackpool",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|Tipico|Draw",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|William Hill|Blackpool",
+    "4ece34fdb7bf7c9fd87ec4a5446db1ac:h2h|William Hill|Draw",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|888sport|Barnet",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|888sport|Grimsby Town",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Betsson|Grimsby Town",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Coolbet|Barnet",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Coolbet|Grimsby Town",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|LeoVegas (SE)|Barnet",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|LeoVegas (SE)|Grimsby Town",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Nordic Bet|Grimsby Town",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Tipico|Barnet",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Tipico|Grimsby Town",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Unibet (NL)|Barnet",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Unibet (NL)|Grimsby Town",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Unibet (SE)|Barnet",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|Unibet (SE)|Grimsby Town",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|William Hill|Barnet",
+    "7f9c50bf1efaefb33052ddb9bec2d2ba:h2h|William Hill|Grimsby Town"
+  ]
 }
