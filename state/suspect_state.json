@@ -1,376 +1,316 @@
 {
   "snapshots": {
-    "cffbbb74eef144fe28064521ac758928:h2h": {
-      "Winamax (DE)": {
-        "Auckland FC": 1.78,
-        "Wellington Phoenix FC": 4.5,
-        "Draw": 3.0
-      },
-      "Marathon Bet": {
-        "Auckland FC": 1.74,
-        "Wellington Phoenix FC": 5.05,
-        "Draw": 3.28
-      },
-      "Betsson": {
-        "Auckland FC": 1.78,
-        "Wellington Phoenix FC": 4.6,
-        "Draw": 3.15
-      },
-      "LeoVegas (SE)": {
-        "Auckland FC": 1.63,
-        "Wellington Phoenix FC": 5.5,
-        "Draw": 3.1
-      },
-      "Unibet (SE)": {
-        "Auckland FC": 1.68,
-        "Wellington Phoenix FC": 5.75,
-        "Draw": 3.25
-      },
-      "PMU (FR)": {
-        "Auckland FC": 1.5,
-        "Wellington Phoenix FC": 5.1,
-        "Draw": 2.88
-      },
-      "Unibet (NL)": {
-        "Auckland FC": 1.68,
-        "Wellington Phoenix FC": 5.75,
-        "Draw": 3.25
-      },
+    "409fc477840fe4437aac6b3bc58de234:h2h": {
       "Winamax (FR)": {
-        "Auckland FC": 1.74,
-        "Wellington Phoenix FC": 4.4,
-        "Draw": 2.95
+        "Eyüpspor": 42.0,
+        "Torku Konyaspor": 1.12,
+        "Draw": 6.5
       },
-      "Unibet (FR)": {
-        "Auckland FC": 1.7,
-        "Wellington Phoenix FC": 4.45,
-        "Draw": 2.95
+      "Winamax (DE)": {
+        "Eyüpspor": 38.0,
+        "Torku Konyaspor": 1.1,
+        "Draw": 7.0
+      },
+      "Betclic (FR)": {
+        "Eyüpspor": 29.0,
+        "Torku Konyaspor": 1.09,
+        "Draw": 6.4
       },
       "888sport": {
-        "Auckland FC": 1.8,
-        "Wellington Phoenix FC": 4.4,
-        "Draw": 3.1
+        "Eyüpspor": 36.0,
+        "Torku Konyaspor": 1.11,
+        "Draw": 7.0
+      },
+      "Unibet (FR)": {
+        "Eyüpspor": 40.0,
+        "Torku Konyaspor": 1.08,
+        "Draw": 5.5
+      },
+      "Marathon Bet": {
+        "Eyüpspor": 32.0,
+        "Torku Konyaspor": 1.09,
+        "Draw": 7.6
       },
       "William Hill": {
-        "Auckland FC": 1.8,
-        "Wellington Phoenix FC": 4.4,
-        "Draw": 3.1
+        "Eyüpspor": 36.0,
+        "Torku Konyaspor": 1.11,
+        "Draw": 7.0
+      },
+      "Betsson": {
+        "Eyüpspor": 26.0,
+        "Torku Konyaspor": 1.1,
+        "Draw": 6.8
       },
       "Nordic Bet": {
-        "Auckland FC": 1.78,
-        "Wellington Phoenix FC": 4.6,
-        "Draw": 3.15
+        "Eyüpspor": 36.0,
+        "Torku Konyaspor": 1.09,
+        "Draw": 6.8
       },
-      "Coolbet": {
-        "Auckland FC": 1.8,
-        "Wellington Phoenix FC": 5.0,
-        "Draw": 3.25
+      "PMU (FR)": {
+        "Eyüpspor": 31.0,
+        "Torku Konyaspor": 1.03,
+        "Draw": 7.0
       },
-      "Pinnacle": {
-        "Auckland FC": 1.86,
-        "Wellington Phoenix FC": 4.82,
-        "Draw": 3.19
+      "Unibet (NL)": {
+        "Eyüpspor": 31.0,
+        "Torku Konyaspor": 1.09,
+        "Draw": 7.0
+      },
+      "Unibet (SE)": {
+        "Eyüpspor": 31.0,
+        "Torku Konyaspor": 1.09,
+        "Draw": 7.0
+      },
+      "LeoVegas (SE)": {
+        "Eyüpspor": 35.0,
+        "Torku Konyaspor": 1.04,
+        "Draw": 7.0
       },
       "Betfair": {
-        "Auckland FC": 1.86,
-        "Wellington Phoenix FC": 5.4,
+        "Eyüpspor": 75.0,
+        "Torku Konyaspor": 1.14,
+        "Draw": 8.6
+      },
+      "Tipico": {
+        "Eyüpspor": 35.0,
+        "Torku Konyaspor": 1.08,
+        "Draw": 7.5
+      },
+      "Coolbet": {
+        "Eyüpspor": 50.0,
+        "Torku Konyaspor": 1.13,
+        "Draw": 7.5
+      },
+      "Matchbook": {
+        "Eyüpspor": 95.0,
+        "Torku Konyaspor": 1.12,
+        "Draw": 9.8
+      }
+    },
+    "fc69f71c9ead49b9906d5f78c5f893e7:h2h": {
+      "888sport": {
+        "1. FC Köln": 1.01,
+        "VfB Stuttgart": 91.0,
+        "Draw": 23.0
+      },
+      "William Hill": {
+        "1. FC Köln": 1.01,
+        "VfB Stuttgart": 91.0,
+        "Draw": 23.0
+      }
+    },
+    "d68263f80e37846c3f4acd72ba4ce01f:h2h": {
+      "Unibet (NL)": {
+        "Arminia Bielefeld": 3.65,
+        "VfL Wolfsburg": 1.92,
+        "Draw": 3.7
+      },
+      "Tipico": {
+        "Arminia Bielefeld": 3.6,
+        "VfL Wolfsburg": 1.97,
+        "Draw": 3.6
+      },
+      "Unibet (SE)": {
+        "Arminia Bielefeld": 3.65,
+        "VfL Wolfsburg": 1.92,
+        "Draw": 3.7
+      },
+      "PMU (FR)": {
+        "Arminia Bielefeld": 3.4,
+        "VfL Wolfsburg": 1.82,
+        "Draw": 3.5
+      },
+      "LeoVegas (SE)": {
+        "Arminia Bielefeld": 3.45,
+        "VfL Wolfsburg": 1.85,
+        "Draw": 3.55
+      },
+      "Betclic (FR)": {
+        "Arminia Bielefeld": 3.42,
+        "VfL Wolfsburg": 1.82,
+        "Draw": 3.35
+      },
+      "Unibet (FR)": {
+        "Arminia Bielefeld": 3.2,
+        "VfL Wolfsburg": 1.83,
+        "Draw": 3.35
+      },
+      "Codere (IT)": {
+        "Arminia Bielefeld": 3.4,
+        "VfL Wolfsburg": 2.06,
+        "Draw": 3.4
+      },
+      "Nordic Bet": {
+        "Arminia Bielefeld": 3.35,
+        "VfL Wolfsburg": 2.02,
+        "Draw": 3.4
+      },
+      "Betsson": {
+        "Arminia Bielefeld": 3.35,
+        "VfL Wolfsburg": 2.02,
+        "Draw": 3.4
+      },
+      "Winamax (FR)": {
+        "Arminia Bielefeld": 3.0,
+        "VfL Wolfsburg": 1.92,
+        "Draw": 3.35
+      },
+      "Winamax (DE)": {
+        "Arminia Bielefeld": 3.25,
+        "VfL Wolfsburg": 2.0,
+        "Draw": 3.6
+      },
+      "1xBet": {
+        "Arminia Bielefeld": 3.6,
+        "VfL Wolfsburg": 2.03,
+        "Draw": 3.55
+      },
+      "Pinnacle": {
+        "Arminia Bielefeld": 3.77,
+        "VfL Wolfsburg": 2.04,
+        "Draw": 3.62
+      },
+      "888sport": {
+        "Arminia Bielefeld": 3.5,
+        "VfL Wolfsburg": 2.0,
+        "Draw": 3.3
+      },
+      "William Hill": {
+        "Arminia Bielefeld": 3.5,
+        "VfL Wolfsburg": 2.0,
+        "Draw": 3.3
+      },
+      "Marathon Bet": {
+        "Arminia Bielefeld": 3.52,
+        "VfL Wolfsburg": 1.98,
+        "Draw": 3.5
+      },
+      "Betfair": {
+        "Arminia Bielefeld": 3.8,
+        "VfL Wolfsburg": 2.12,
+        "Draw": 3.7
+      },
+      "BetOnline.ag": {
+        "Arminia Bielefeld": 3.5,
+        "VfL Wolfsburg": 2.09,
+        "Draw": 3.55
+      },
+      "Coolbet": {
+        "Arminia Bielefeld": 3.6,
+        "VfL Wolfsburg": 2.0,
         "Draw": 3.5
       },
       "Matchbook": {
-        "Auckland FC": 1.85,
-        "Wellington Phoenix FC": 5.4,
-        "Draw": 3.55
+        "Arminia Bielefeld": 3.85,
+        "VfL Wolfsburg": 2.08,
+        "Draw": 3.65
       }
     },
-    "c3c8b5c72e53fb3d2c14c80f663a40d7:h2h": {
-      "Coolbet": {
-        "Cerezo Osaka": 2.88,
-        "JEF United Chiba": 3.25,
-        "Draw": 2.38
-      },
-      "Nordic Bet": {
-        "Cerezo Osaka": 2.85,
-        "JEF United Chiba": 2.85,
-        "Draw": 2.45
-      },
-      "Betsson": {
-        "Cerezo Osaka": 2.75,
-        "JEF United Chiba": 3.05,
-        "Draw": 2.3
-      },
-      "Unibet (FR)": {
-        "Cerezo Osaka": 2.6,
-        "JEF United Chiba": 2.85,
-        "Draw": 2.25
-      },
-      "Betclic (FR)": {
-        "Cerezo Osaka": 2.8,
-        "JEF United Chiba": 3.0,
-        "Draw": 2.13
-      },
-      "Pinnacle": {
-        "Cerezo Osaka": 2.88,
-        "JEF United Chiba": 3.19,
-        "Draw": 2.5
-      },
-      "Winamax (DE)": {
-        "Cerezo Osaka": 2.75,
-        "JEF United Chiba": 3.0,
-        "Draw": 2.25
-      },
-      "Winamax (FR)": {
-        "Cerezo Osaka": 2.7,
-        "JEF United Chiba": 2.95,
-        "Draw": 2.2
-      },
-      "Marathon Bet": {
-        "Cerezo Osaka": 2.73,
-        "JEF United Chiba": 3.1,
-        "Draw": 2.42
-      },
-      "888sport": {
-        "Cerezo Osaka": 2.75,
-        "JEF United Chiba": 3.1,
-        "Draw": 2.38
-      },
-      "William Hill": {
-        "Cerezo Osaka": 2.75,
-        "JEF United Chiba": 3.1,
-        "Draw": 2.38
-      },
+    "1f28fe807b802cbad109dce6cc6c4d7c:h2h": {
       "Tipico": {
-        "Cerezo Osaka": 3.0,
-        "JEF United Chiba": 2.8,
-        "Draw": 2.4
-      },
-      "Unibet (SE)": {
-        "Cerezo Osaka": 2.88,
-        "JEF United Chiba": 2.75,
-        "Draw": 2.5
+        "Dynamo Dresden": 2.35,
+        "Karlsruher SC": 2.75,
+        "Draw": 3.7
       },
       "Unibet (NL)": {
-        "Cerezo Osaka": 2.88,
-        "JEF United Chiba": 2.75,
-        "Draw": 2.5
-      },
-      "PMU (FR)": {
-        "Cerezo Osaka": 2.7,
-        "JEF United Chiba": 2.6,
-        "Draw": 2.35
-      },
-      "LeoVegas (SE)": {
-        "Cerezo Osaka": 2.8,
-        "JEF United Chiba": 2.65,
-        "Draw": 2.4
-      },
-      "Betfair": {
-        "Cerezo Osaka": 3.05,
-        "JEF United Chiba": 3.35,
-        "Draw": 2.6
-      },
-      "Matchbook": {
-        "Cerezo Osaka": 3.1,
-        "JEF United Chiba": 3.35,
-        "Draw": 2.6
-      }
-    },
-    "24548ca7d521e06caecf84c7e3068d34:h2h": {
-      "Coolbet": {
-        "Fagiano Okayama": 12.0,
-        "Kyoto Purple Sanga": 1.36,
-        "Draw": 4.0
-      },
-      "Unibet (FR)": {
-        "Fagiano Okayama": 9.25,
-        "Kyoto Purple Sanga": 1.27,
-        "Draw": 3.45
-      },
-      "Nordic Bet": {
-        "Fagiano Okayama": 9.6,
-        "Kyoto Purple Sanga": 1.33,
-        "Draw": 3.9
-      },
-      "Betsson": {
-        "Fagiano Okayama": 3.65,
-        "Kyoto Purple Sanga": 2.5,
-        "Draw": 2.2
-      },
-      "Betclic (FR)": {
-        "Fagiano Okayama": 14.75,
-        "Kyoto Purple Sanga": 1.17,
-        "Draw": 4.2
-      },
-      "Pinnacle": {
-        "Fagiano Okayama": 3.63,
-        "Kyoto Purple Sanga": 2.68,
-        "Draw": 2.43
-      },
-      "Winamax (DE)": {
-        "Fagiano Okayama": 10.5,
-        "Kyoto Purple Sanga": 1.34,
-        "Draw": 3.85
-      },
-      "Winamax (FR)": {
-        "Fagiano Okayama": 10.0,
-        "Kyoto Purple Sanga": 1.31,
-        "Draw": 3.75
-      },
-      "Marathon Bet": {
-        "Fagiano Okayama": 10.25,
-        "Kyoto Purple Sanga": 1.31,
-        "Draw": 4.15
-      },
-      "888sport": {
-        "Fagiano Okayama": 10.0,
-        "Kyoto Purple Sanga": 1.33,
-        "Draw": 4.0
-      },
-      "William Hill": {
-        "Fagiano Okayama": 10.0,
-        "Kyoto Purple Sanga": 1.35,
-        "Draw": 4.0
-      },
-      "Tipico": {
-        "Fagiano Okayama": 12.0,
-        "Kyoto Purple Sanga": 1.27,
-        "Draw": 4.3
-      },
-      "Unibet (SE)": {
-        "Fagiano Okayama": 10.0,
-        "Kyoto Purple Sanga": 1.32,
-        "Draw": 4.1
-      },
-      "Unibet (NL)": {
-        "Fagiano Okayama": 10.0,
-        "Kyoto Purple Sanga": 1.3,
-        "Draw": 4.0
-      },
-      "PMU (FR)": {
-        "Fagiano Okayama": 9.5,
-        "Kyoto Purple Sanga": 1.24,
+        "Dynamo Dresden": 2.25,
+        "Karlsruher SC": 2.8,
         "Draw": 3.8
       },
-      "LeoVegas (SE)": {
-        "Fagiano Okayama": 10.0,
-        "Kyoto Purple Sanga": 1.28,
-        "Draw": 3.95
-      },
-      "Betfair": {
-        "Fagiano Okayama": 14.0,
-        "Kyoto Purple Sanga": 1.39,
-        "Draw": 4.6
-      },
-      "Matchbook": {
-        "Fagiano Okayama": 14.0,
-        "Kyoto Purple Sanga": 1.39,
-        "Draw": 4.6
-      }
-    },
-    "439982f89ee76381e6b9beec6f53e9a4:h2h": {
-      "Coolbet": {
-        "FC Tokyo": 1.48,
-        "Mito HollyHock": 6.5,
-        "Draw": 4.3
-      },
-      "BetOnline.ag": {
-        "FC Tokyo": 1.52,
-        "Mito HollyHock": 6.2,
-        "Draw": 4.3
-      },
-      "Nordic Bet": {
-        "FC Tokyo": 1.47,
-        "Mito HollyHock": 6.1,
-        "Draw": 4.05
-      },
-      "Betsson": {
-        "FC Tokyo": 1.47,
-        "Mito HollyHock": 6.1,
-        "Draw": 4.05
+      "Unibet (SE)": {
+        "Dynamo Dresden": 2.25,
+        "Karlsruher SC": 2.8,
+        "Draw": 3.8
       },
       "Unibet (FR)": {
-        "FC Tokyo": 1.37,
-        "Mito HollyHock": 5.7,
-        "Draw": 3.95
-      },
-      "Betclic (FR)": {
-        "FC Tokyo": 1.38,
-        "Mito HollyHock": 5.6,
-        "Draw": 4.2
-      },
-      "Pinnacle": {
-        "FC Tokyo": 1.5,
-        "Mito HollyHock": 6.96,
-        "Draw": 4.5
-      },
-      "1xBet": {
-        "FC Tokyo": 1.5,
-        "Mito HollyHock": 6.38,
-        "Draw": 4.38
-      },
-      "Winamax (DE)": {
-        "FC Tokyo": 1.48,
-        "Mito HollyHock": 5.7,
-        "Draw": 4.2
-      },
-      "Winamax (FR)": {
-        "FC Tokyo": 1.44,
-        "Mito HollyHock": 5.4,
-        "Draw": 3.95
-      },
-      "Marathon Bet": {
-        "FC Tokyo": 1.45,
-        "Mito HollyHock": 6.65,
-        "Draw": 4.25
-      },
-      "888sport": {
-        "FC Tokyo": 1.5,
-        "Mito HollyHock": 6.0,
-        "Draw": 4.0
-      },
-      "William Hill": {
-        "FC Tokyo": 1.5,
-        "Mito HollyHock": 6.0,
-        "Draw": 4.0
-      },
-      "Tipico": {
-        "FC Tokyo": 1.4,
-        "Mito HollyHock": 6.8,
-        "Draw": 4.2
-      },
-      "Unibet (NL)": {
-        "FC Tokyo": 1.4,
-        "Mito HollyHock": 7.0,
-        "Draw": 4.4
+        "Dynamo Dresden": 2.1,
+        "Karlsruher SC": 2.55,
+        "Draw": 3.5
       },
       "PMU (FR)": {
-        "FC Tokyo": 1.34,
-        "Mito HollyHock": 6.5,
-        "Draw": 4.2
+        "Dynamo Dresden": 2.12,
+        "Karlsruher SC": 2.65,
+        "Draw": 3.55
       },
       "LeoVegas (SE)": {
-        "FC Tokyo": 1.41,
-        "Mito HollyHock": 7.0,
-        "Draw": 4.4
+        "Dynamo Dresden": 2.16,
+        "Karlsruher SC": 2.7,
+        "Draw": 3.65
       },
-      "Unibet (SE)": {
-        "FC Tokyo": 1.4,
-        "Mito HollyHock": 7.0,
-        "Draw": 4.4
+      "Betclic (FR)": {
+        "Dynamo Dresden": 2.18,
+        "Karlsruher SC": 2.5,
+        "Draw": 3.53
+      },
+      "Betsson": {
+        "Dynamo Dresden": 2.35,
+        "Karlsruher SC": 2.62,
+        "Draw": 3.55
+      },
+      "Nordic Bet": {
+        "Dynamo Dresden": 2.35,
+        "Karlsruher SC": 2.62,
+        "Draw": 3.55
+      },
+      "Codere (IT)": {
+        "Dynamo Dresden": 2.4,
+        "Karlsruher SC": 2.7,
+        "Draw": 3.6
+      },
+      "Winamax (FR)": {
+        "Dynamo Dresden": 2.15,
+        "Karlsruher SC": 2.35,
+        "Draw": 3.5
+      },
+      "Winamax (DE)": {
+        "Dynamo Dresden": 2.3,
+        "Karlsruher SC": 2.55,
+        "Draw": 3.85
+      },
+      "1xBet": {
+        "Dynamo Dresden": 2.42,
+        "Karlsruher SC": 2.68,
+        "Draw": 3.74
+      },
+      "Pinnacle": {
+        "Dynamo Dresden": 2.45,
+        "Karlsruher SC": 2.76,
+        "Draw": 3.81
       },
       "Betfair": {
-        "FC Tokyo": 1.53,
-        "Mito HollyHock": 7.4,
-        "Draw": 4.6
+        "Dynamo Dresden": 2.54,
+        "Karlsruher SC": 2.82,
+        "Draw": 3.85
       },
-      "BetAnything": {
-        "FC Tokyo": 1.52,
-        "Mito HollyHock": 6.2,
-        "Draw": 4.3
+      "888sport": {
+        "Dynamo Dresden": 2.38,
+        "Karlsruher SC": 2.62,
+        "Draw": 3.5
+      },
+      "William Hill": {
+        "Dynamo Dresden": 2.3,
+        "Karlsruher SC": 2.62,
+        "Draw": 3.4
+      },
+      "Marathon Bet": {
+        "Dynamo Dresden": 2.34,
+        "Karlsruher SC": 2.72,
+        "Draw": 3.58
+      },
+      "BetOnline.ag": {
+        "Dynamo Dresden": 2.25,
+        "Karlsruher SC": 2.88,
+        "Draw": 3.93
+      },
+      "Coolbet": {
+        "Dynamo Dresden": 2.35,
+        "Karlsruher SC": 2.75,
+        "Draw": 3.75
       },
       "Matchbook": {
-        "FC Tokyo": 1.52,
-        "Mito HollyHock": 7.2,
-        "Draw": 4.5
+        "Dynamo Dresden": 2.54,
+        "Karlsruher SC": 2.8,
+        "Draw": 3.8
       }
     }
   },
@@ -2650,44 +2590,5 @@
     }
   ],
   "results_history": [],
-  "value_alerted": [
-    "24548ca7d521e06caecf84c7e3068d34:h2h|888sport|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|888sport|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Betclic (FR)|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Betclic (FR)|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Betfair|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Betfair|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Coolbet|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Coolbet|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|LeoVegas (SE)|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|LeoVegas (SE)|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Marathon Bet|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Marathon Bet|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Matchbook|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Matchbook|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Nordic Bet|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Nordic Bet|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|PMU (FR)|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|PMU (FR)|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Tipico|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Tipico|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Unibet (FR)|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Unibet (FR)|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Unibet (NL)|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Unibet (NL)|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Unibet (SE)|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Unibet (SE)|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|William Hill|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|William Hill|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Winamax (DE)|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Winamax (DE)|Fagiano Okayama",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Winamax (FR)|Draw",
-    "24548ca7d521e06caecf84c7e3068d34:h2h|Winamax (FR)|Fagiano Okayama",
-    "cffbbb74eef144fe28064521ac758928:h2h|Betfair|Wellington Phoenix FC",
-    "cffbbb74eef144fe28064521ac758928:h2h|LeoVegas (SE)|Wellington Phoenix FC",
-    "cffbbb74eef144fe28064521ac758928:h2h|Matchbook|Draw",
-    "cffbbb74eef144fe28064521ac758928:h2h|Matchbook|Wellington Phoenix FC",
-    "cffbbb74eef144fe28064521ac758928:h2h|Unibet (NL)|Wellington Phoenix FC",
-    "cffbbb74eef144fe28064521ac758928:h2h|Unibet (SE)|Wellington Phoenix FC"
-  ]
+  "value_alerted": []
 }
