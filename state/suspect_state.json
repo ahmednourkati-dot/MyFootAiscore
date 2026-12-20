@@ -1,451 +1,216 @@
 {
   "snapshots": {
-    "28c7c49529a439ac71761a494d42a58f:h2h": {
-      "Winamax (DE)": {
-        "Adelaide United": 2.0,
-        "Newcastle Jets FC": 2.5,
-        "Draw": 3.95
-      },
-      "Unibet (FR)": {
-        "Adelaide United": 1.93,
-        "Newcastle Jets FC": 2.65,
-        "Draw": 3.75
-      },
-      "Betsson": {
-        "Adelaide United": 2.15,
-        "Newcastle Jets FC": 2.75,
-        "Draw": 3.85
-      },
-      "888sport": {
-        "Adelaide United": 2.2,
-        "Newcastle Jets FC": 2.7,
-        "Draw": 3.8
-      },
+    "3332f94bbeefbc2757081b37e8545774:h2h": {
       "Unibet (NL)": {
-        "Adelaide United": 2.28,
-        "Newcastle Jets FC": 2.65,
-        "Draw": 3.8
-      },
-      "Nordic Bet": {
-        "Adelaide United": 2.15,
-        "Newcastle Jets FC": 2.75,
-        "Draw": 3.85
-      },
-      "LeoVegas (SE)": {
-        "Adelaide United": 2.25,
-        "Newcastle Jets FC": 2.63,
-        "Draw": 3.8
-      },
-      "Unibet (SE)": {
-        "Adelaide United": 2.28,
-        "Newcastle Jets FC": 2.65,
-        "Draw": 3.8
-      },
-      "William Hill": {
-        "Adelaide United": 2.2,
-        "Newcastle Jets FC": 2.7,
-        "Draw": 3.8
-      },
-      "Winamax (FR)": {
-        "Adelaide United": 1.94,
-        "Newcastle Jets FC": 2.4,
-        "Draw": 3.8
-      },
-      "PMU (FR)": {
-        "Adelaide United": 2.18,
-        "Newcastle Jets FC": 2.55,
-        "Draw": 3.65
-      },
-      "Marathon Bet": {
-        "Adelaide United": 2.15,
-        "Newcastle Jets FC": 2.8,
-        "Draw": 3.95
-      },
-      "Codere (IT)": {
-        "Adelaide United": 2.19,
-        "Newcastle Jets FC": 2.8,
-        "Draw": 3.85
-      },
-      "GTbets": {
-        "Adelaide United": 2.28,
-        "Newcastle Jets FC": 2.75,
-        "Draw": 3.88
-      },
-      "Betfair": {
-        "Adelaide United": 2.34,
-        "Newcastle Jets FC": 2.92,
-        "Draw": 4.2
-      },
-      "Coolbet": {
-        "Adelaide United": 2.25,
-        "Newcastle Jets FC": 2.8,
-        "Draw": 4.0
-      },
-      "Pinnacle": {
-        "Adelaide United": 2.28,
-        "Newcastle Jets FC": 2.84,
-        "Draw": 4.18
-      },
-      "BetOnline.ag": {
-        "Adelaide United": 2.25,
-        "Newcastle Jets FC": 2.87,
-        "Draw": 4.11
-      },
-      "Matchbook": {
-        "Adelaide United": 2.32,
-        "Newcastle Jets FC": 2.98,
-        "Draw": 4.1
-      }
-    },
-    "6fdd4538821eefca9fd66cd4626e5a69:h2h": {
-      "Unibet (SE)": {
-        "Genclerbirligi SK": 2.7,
-        "Çorum FK": 2.38,
-        "Draw": 3.35
-      },
-      "LeoVegas (SE)": {
-        "Genclerbirligi SK": 2.7,
-        "Çorum FK": 2.33,
-        "Draw": 3.3
-      },
-      "Winamax (DE)": {
-        "Genclerbirligi SK": 2.5,
-        "Çorum FK": 2.45,
-        "Draw": 3.3
-      },
-      "PMU (FR)": {
-        "Genclerbirligi SK": 2.63,
-        "Çorum FK": 2.28,
-        "Draw": 3.2
-      },
-      "Winamax (FR)": {
-        "Genclerbirligi SK": 2.4,
-        "Çorum FK": 2.3,
-        "Draw": 3.25
-      },
-      "Nordic Bet": {
-        "Genclerbirligi SK": 2.67,
-        "Çorum FK": 2.55,
-        "Draw": 3.2
-      },
-      "Unibet (NL)": {
-        "Genclerbirligi SK": 2.7,
-        "Çorum FK": 2.38,
-        "Draw": 3.35
-      },
-      "888sport": {
-        "Genclerbirligi SK": 2.62,
-        "Çorum FK": 2.5,
-        "Draw": 3.1
-      },
-      "William Hill": {
-        "Genclerbirligi SK": 2.62,
-        "Çorum FK": 2.5,
-        "Draw": 3.1
-      },
-      "1xBet": {
-        "Genclerbirligi SK": 2.79,
-        "Çorum FK": 2.66,
-        "Draw": 3.38
-      },
-      "Betsson": {
-        "Genclerbirligi SK": 2.68,
-        "Çorum FK": 2.55,
-        "Draw": 3.2
-      },
-      "Unibet (FR)": {
-        "Genclerbirligi SK": 2.6,
-        "Çorum FK": 2.3,
-        "Draw": 3.25
-      },
-      "Betclic (FR)": {
-        "Genclerbirligi SK": 2.58,
-        "Çorum FK": 2.45,
-        "Draw": 3.27
-      },
-      "Pinnacle": {
-        "Genclerbirligi SK": 2.83,
-        "Çorum FK": 2.71,
-        "Draw": 3.25
-      },
-      "Marathon Bet": {
-        "Genclerbirligi SK": 2.67,
-        "Çorum FK": 2.55,
-        "Draw": 3.24
-      },
-      "Betfair": {
-        "Genclerbirligi SK": 2.88,
-        "Çorum FK": 2.76,
-        "Draw": 3.4
-      },
-      "Tipico": {
-        "Genclerbirligi SK": 2.75,
-        "Çorum FK": 2.6,
-        "Draw": 3.1
-      },
-      "Codere (IT)": {
-        "Genclerbirligi SK": 2.65,
-        "Çorum FK": 2.6,
-        "Draw": 3.25
-      },
-      "GTbets": {
-        "Genclerbirligi SK": 2.76,
-        "Çorum FK": 2.49,
-        "Draw": 3.37
-      },
-      "BetOnline.ag": {
-        "Genclerbirligi SK": 2.7,
-        "Çorum FK": 2.64,
-        "Draw": 3.32
-      },
-      "Coolbet": {
-        "Genclerbirligi SK": 2.7,
-        "Çorum FK": 2.55,
-        "Draw": 3.3
-      },
-      "Matchbook": {
-        "Genclerbirligi SK": 2.86,
-        "Çorum FK": 2.76,
-        "Draw": 3.35
-      }
-    },
-    "cfd920b2d2ab74a4aca0d260556fd330:h2h": {
-      "Nordic Bet": {
-        "ADO Den Haag": 5.9,
-        "NEC Nijmegen": 1.47,
-        "Draw": 4.8
-      },
-      "888sport": {
-        "ADO Den Haag": 5.5,
-        "NEC Nijmegen": 1.44,
-        "Draw": 4.5
-      },
-      "PMU (FR)": {
-        "ADO Den Haag": 5.5,
-        "NEC Nijmegen": 1.38,
-        "Draw": 4.5
-      },
-      "Marathon Bet": {
-        "ADO Den Haag": 5.65,
-        "NEC Nijmegen": 1.45,
-        "Draw": 4.8
-      },
-      "Unibet (NL)": {
-        "ADO Den Haag": 6.5,
-        "NEC Nijmegen": 1.47,
-        "Draw": 5.1
-      },
-      "LeoVegas (SE)": {
-        "ADO Den Haag": 5.6,
-        "NEC Nijmegen": 1.4,
-        "Draw": 4.5
-      },
-      "Unibet (SE)": {
-        "ADO Den Haag": 6.0,
-        "NEC Nijmegen": 1.43,
-        "Draw": 4.8
-      },
-      "William Hill": {
-        "ADO Den Haag": 5.5,
-        "NEC Nijmegen": 1.44,
-        "Draw": 4.5
-      },
-      "Unibet (FR)": {
-        "ADO Den Haag": 5.3,
-        "NEC Nijmegen": 1.38,
-        "Draw": 4.7
-      },
-      "1xBet": {
-        "ADO Den Haag": 5.83,
-        "NEC Nijmegen": 1.5,
-        "Draw": 4.95
-      },
-      "Winamax (FR)": {
-        "ADO Den Haag": 4.5,
-        "NEC Nijmegen": 1.4,
-        "Draw": 4.5
-      },
-      "Betsson": {
-        "ADO Den Haag": 5.82,
-        "NEC Nijmegen": 1.46,
-        "Draw": 4.75
-      },
-      "Winamax (DE)": {
-        "ADO Den Haag": 4.7,
-        "NEC Nijmegen": 1.43,
-        "Draw": 4.8
-      },
-      "Betclic (FR)": {
-        "ADO Den Haag": 5.4,
-        "NEC Nijmegen": 1.42,
-        "Draw": 4.75
-      },
-      "Tipico": {
-        "ADO Den Haag": 6.0,
-        "NEC Nijmegen": 1.42,
+        "1. FC Kaiserslautern": 25.0,
+        "Hannover 96": 1.14,
         "Draw": 5.0
       },
-      "Pinnacle": {
-        "ADO Den Haag": 6.02,
-        "NEC Nijmegen": 1.5,
-        "Draw": 4.93
-      },
-      "Codere (IT)": {
-        "ADO Den Haag": 5.6,
-        "NEC Nijmegen": 1.48,
-        "Draw": 4.7
-      },
-      "Betfair": {
-        "ADO Den Haag": 6.2,
-        "NEC Nijmegen": 1.52,
-        "Draw": 5.1
-      },
-      "BetOnline.ag": {
-        "ADO Den Haag": 5.75,
-        "NEC Nijmegen": 1.5,
-        "Draw": 4.8
-      },
-      "Coolbet": {
-        "ADO Den Haag": 6.0,
-        "NEC Nijmegen": 1.47,
-        "Draw": 4.75
-      },
-      "BetAnything": {
-        "ADO Den Haag": 5.75,
-        "NEC Nijmegen": 1.5,
-        "Draw": 4.8
-      },
-      "Matchbook": {
-        "ADO Den Haag": 6.2,
-        "NEC Nijmegen": 1.52,
-        "Draw": 5.1
-      }
-    },
-    "14c4687a6704cdfd2e1fbec6e1830d9d:h2h": {
-      "Pinnacle": {
-        "Bologna": 3.66,
-        "Fiorentina": 2.17,
-        "Draw": 3.37
-      },
-      "Coolbet": {
-        "Bologna": 3.5,
-        "Fiorentina": 2.2,
-        "Draw": 3.5
-      },
-      "Unibet (FR)": {
-        "Bologna": 3.2,
-        "Fiorentina": 2.05,
-        "Draw": 3.2
-      },
-      "Codere (IT)": {
-        "Bologna": 3.4,
-        "Fiorentina": 2.17,
-        "Draw": 3.3
-      },
-      "Winamax (DE)": {
-        "Bologna": 3.25,
-        "Fiorentina": 2.1,
-        "Draw": 3.4
-      },
-      "Winamax (FR)": {
-        "Bologna": 3.2,
-        "Fiorentina": 2.05,
-        "Draw": 3.35
-      },
-      "Betclic (FR)": {
-        "Bologna": 3.32,
-        "Fiorentina": 2.15,
-        "Draw": 3.4
-      },
-      "1xBet": {
-        "Bologna": 3.52,
-        "Fiorentina": 2.23,
-        "Draw": 3.52
-      },
-      "MyBookie.ag": {
-        "Bologna": 3.4,
-        "Fiorentina": 2.14,
-        "Draw": 3.36
-      },
       "Tipico": {
-        "Bologna": 3.4,
-        "Fiorentina": 2.15,
-        "Draw": 3.3
-      },
-      "Marathon Bet": {
-        "Bologna": 3.42,
-        "Fiorentina": 2.17,
-        "Draw": 3.42
-      },
-      "888sport": {
-        "Bologna": 3.3,
-        "Fiorentina": 2.1,
-        "Draw": 3.25
-      },
-      "William Hill": {
-        "Bologna": 3.3,
-        "Fiorentina": 2.1,
-        "Draw": 3.25
-      },
-      "LeoVegas (SE)": {
-        "Bologna": 3.1,
-        "Fiorentina": 2.2,
-        "Draw": 3.25
-      },
-      "Unibet (NL)": {
-        "Bologna": 3.2,
-        "Fiorentina": 2.25,
-        "Draw": 3.35
+        "1. FC Kaiserslautern": 30.0,
+        "Hannover 96": 1.2,
+        "Draw": 4.5
       },
       "PMU (FR)": {
-        "Bologna": 3.0,
-        "Fiorentina": 2.12,
-        "Draw": 3.1
+        "1. FC Kaiserslautern": 25.0,
+        "Hannover 96": 1.06,
+        "Draw": 4.7
       },
       "Unibet (SE)": {
-        "Bologna": 3.3,
-        "Fiorentina": 2.3,
-        "Draw": 3.45
-      },
-      "Betfair": {
-        "Bologna": 3.75,
-        "Fiorentina": 2.22,
-        "Draw": 3.5
-      },
-      "Nordic Bet": {
-        "Bologna": 3.45,
-        "Fiorentina": 2.15,
-        "Draw": 3.3
+        "1. FC Kaiserslautern": 25.0,
+        "Hannover 96": 1.17,
+        "Draw": 5.0
       },
       "Betsson": {
-        "Bologna": 3.45,
-        "Fiorentina": 2.15,
-        "Draw": 3.3
+        "1. FC Kaiserslautern": 30.0,
+        "Hannover 96": 1.15,
+        "Draw": 5.35
       },
-      "Everygame": {
-        "Bologna": 3.5,
-        "Fiorentina": 2.1,
-        "Draw": 3.35
+      "Nordic Bet": {
+        "1. FC Kaiserslautern": 30.0,
+        "Hannover 96": 1.15,
+        "Draw": 5.35
+      },
+      "LeoVegas (SE)": {
+        "1. FC Kaiserslautern": 25.0,
+        "Hannover 96": 1.11,
+        "Draw": 4.8
+      },
+      "Betclic (FR)": {
+        "1. FC Kaiserslautern": 28.0,
+        "Hannover 96": 1.12,
+        "Draw": 4.3
+      },
+      "Pinnacle": {
+        "1. FC Kaiserslautern": 21.71,
+        "Hannover 96": 1.23,
+        "Draw": 5.22
+      },
+      "Betfair": {
+        "1. FC Kaiserslautern": 42.0,
+        "Hannover 96": 1.2,
+        "Draw": 6.4
+      },
+      "Winamax (DE)": {
+        "1. FC Kaiserslautern": 36.0,
+        "Hannover 96": 1.17,
+        "Draw": 5.0
+      },
+      "Winamax (FR)": {
+        "1. FC Kaiserslautern": 36.0,
+        "Hannover 96": 1.14,
+        "Draw": 4.7
+      },
+      "888sport": {
+        "1. FC Kaiserslautern": 29.0,
+        "Hannover 96": 1.17,
+        "Draw": 5.0
+      },
+      "William Hill": {
+        "1. FC Kaiserslautern": 21.0,
+        "Hannover 96": 1.2,
+        "Draw": 4.8
+      },
+      "Marathon Bet": {
+        "1. FC Kaiserslautern": 26.0,
+        "Hannover 96": 1.13,
+        "Draw": 5.55
+      },
+      "Coolbet": {
+        "1. FC Kaiserslautern": 58.0,
+        "Hannover 96": 1.16,
+        "Draw": 5.0
       },
       "Matchbook": {
-        "Bologna": 3.75,
-        "Fiorentina": 2.22,
-        "Draw": 3.5
+        "1. FC Kaiserslautern": 44.0,
+        "Hannover 96": 1.21,
+        "Draw": 6.0
+      }
+    },
+    "b66543da02810bcf145615b084e14172:h2h": {
+      "Betsson": {
+        "Anderlecht": 1.0,
+        "Standard Liege": 41.0,
+        "Draw": 19.0
       },
-      "GTbets": {
-        "Bologna": 3.43,
-        "Fiorentina": 2.21,
-        "Draw": 3.37
+      "Nordic Bet": {
+        "Anderlecht": 1.0,
+        "Standard Liege": 46.0,
+        "Draw": 19.0
       },
-      "BetOnline.ag": {
-        "Bologna": 3.65,
-        "Fiorentina": 2.13,
-        "Draw": 3.43
+      "Betclic (FR)": {
+        "Anderlecht": 1.0,
+        "Standard Liege": 100.0,
+        "Draw": 55.0
       },
-      "BetAnything": {
-        "Bologna": 3.65,
-        "Fiorentina": 2.13,
-        "Draw": 3.43
+      "Unibet (FR)": {
+        "Anderlecht": 1.18,
+        "Standard Liege": 26.0,
+        "Draw": 3.9
+      },
+      "Pinnacle": {
+        "Anderlecht": 1.34,
+        "Standard Liege": 14.14,
+        "Draw": 4.14
+      },
+      "Betfair": {
+        "Anderlecht": 1.01,
+        "Standard Liege": 120.0,
+        "Draw": 15.0
+      },
+      "Marathon Bet": {
+        "Anderlecht": 1.02,
+        "Standard Liege": 61.0,
+        "Draw": 11.75
+      },
+      "Winamax (DE)": {
+        "Anderlecht": 1.05,
+        "Standard Liege": 110.0,
+        "Draw": 10.0
+      },
+      "Winamax (FR)": {
+        "Anderlecht": 1.04,
+        "Standard Liege": 110.0,
+        "Draw": 9.5
+      },
+      "888sport": {
+        "Anderlecht": 1.0,
+        "Standard Liege": 151.0,
+        "Draw": 61.0
+      },
+      "William Hill": {
+        "Anderlecht": 1.0,
+        "Standard Liege": 151.0,
+        "Draw": 46.0
+      },
+      "Tipico": {
+        "Anderlecht": 1.05,
+        "Standard Liege": 80.0,
+        "Draw": 9.0
+      }
+    },
+    "9b7216840bd754a6b32ad6d557bca8ea:h2h": {
+      "Betclic (FR)": {
+        "Greuther Fürth": 125.0,
+        "SV Darmstadt 98": 1.01,
+        "Draw": 7.0
+      },
+      "Nordic Bet": {
+        "Greuther Fürth": 26.0,
+        "SV Darmstadt 98": 1.0,
+        "Draw": 26.0
+      },
+      "Betsson": {
+        "Greuther Fürth": 26.0,
+        "SV Darmstadt 98": 1.0,
+        "Draw": 26.0
+      },
+      "Betfair": {
+        "Greuther Fürth": 310.0,
+        "SV Darmstadt 98": 1.01,
+        "Draw": 80.0
+      },
+      "Winamax (DE)": {
+        "Greuther Fürth": 160.0,
+        "SV Darmstadt 98": 1.0,
+        "Draw": 40.0
+      },
+      "Winamax (FR)": {
+        "Greuther Fürth": 160.0,
+        "SV Darmstadt 98": 1.0,
+        "Draw": 40.0
+      },
+      "888sport": {
+        "Greuther Fürth": 151.0,
+        "SV Darmstadt 98": 1.0,
+        "Draw": 46.0
+      },
+      "William Hill": {
+        "Greuther Fürth": 151.0,
+        "SV Darmstadt 98": 1.0,
+        "Draw": 67.0
+      }
+    },
+    "345331092fb0da864dc39ed80db6d7b6:h2h": {
+      "Betfair": {
+        "1. FC Saarbrücken": 1.02,
+        "VfB Stuttgart II": 5.0,
+        "Draw": 24.0
+      },
+      "Winamax (DE)": {
+        "1. FC Saarbrücken": 1.0,
+        "VfB Stuttgart II": 190.0,
+        "Draw": 36.0
+      },
+      "888sport": {
+        "1. FC Saarbrücken": 1.0,
+        "VfB Stuttgart II": 126.0,
+        "Draw": 34.0
+      },
+      "Coolbet": {
+        "1. FC Saarbrücken": 1.0,
+        "VfB Stuttgart II": 40.0,
+        "Draw": 16.0
       }
     }
   },
@@ -3458,10 +3223,655 @@
       "confidence": 6,
       "alert_type": "value",
       "alerted_at": "2026-12-20T00:50:56.982755+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 25.0,
+      "stake_pct": 2.0,
+      "confidence": 10,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:39.217711+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 30.0,
+      "stake_pct": 5.0,
+      "confidence": 32,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:39.604260+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 25.0,
+      "stake_pct": 2.0,
+      "confidence": 10,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:39.992482+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 25.0,
+      "stake_pct": 2.0,
+      "confidence": 10,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:40.362716+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 30.0,
+      "stake_pct": 5.0,
+      "confidence": 32,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:40.748315+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 30.0,
+      "stake_pct": 5.0,
+      "confidence": 32,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:41.123907+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 25.0,
+      "stake_pct": 2.0,
+      "confidence": 10,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:41.525002+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 28.0,
+      "stake_pct": 5.0,
+      "confidence": 23,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:41.882090+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 42.0,
+      "stake_pct": 5.0,
+      "confidence": 84,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:42.294587+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 6.4,
+      "stake_pct": 5.0,
+      "confidence": 17,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:42.680438+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 36.0,
+      "stake_pct": 5.0,
+      "confidence": 58,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:43.063235+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 36.0,
+      "stake_pct": 5.0,
+      "confidence": 58,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:43.451926+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 29.0,
+      "stake_pct": 5.0,
+      "confidence": 27,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:43.856183+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 26.0,
+      "stake_pct": 3.0,
+      "confidence": 14,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:44.272754+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 58.0,
+      "stake_pct": 5.0,
+      "confidence": 154,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:44.672346+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "1. FC Kaiserslautern",
+      "odds_at_alert": 44.0,
+      "stake_pct": 5.0,
+      "confidence": 93,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:45.059801+00:00"
+    },
+    {
+      "state_key": "3332f94bbeefbc2757081b37e8545774:h2h",
+      "event_id": "3332f94bbeefbc2757081b37e8545774",
+      "sport_key": "soccer",
+      "competition": "Bundesliga 2 - Germany",
+      "home_team": "Hannover 96",
+      "away_team": "1. FC Kaiserslautern",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 6.0,
+      "stake_pct": 2.0,
+      "confidence": 9,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:45.465069+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Standard Liege",
+      "odds_at_alert": 41.0,
+      "stake_pct": 5.0,
+      "confidence": 174,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:45.838782+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 19.0,
+      "stake_pct": 5.0,
+      "confidence": 334,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:46.221147+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Standard Liege",
+      "odds_at_alert": 46.0,
+      "stake_pct": 5.0,
+      "confidence": 207,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:46.616491+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 19.0,
+      "stake_pct": 5.0,
+      "confidence": 334,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:46.983159+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Standard Liege",
+      "odds_at_alert": 100.0,
+      "stake_pct": 5.0,
+      "confidence": 568,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:47.366502+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 55.0,
+      "stake_pct": 5.0,
+      "confidence": 1155,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:47.760712+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Standard Liege",
+      "odds_at_alert": 26.0,
+      "stake_pct": 5.0,
+      "confidence": 74,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:48.164238+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Standard Liege",
+      "odds_at_alert": 120.0,
+      "stake_pct": 5.0,
+      "confidence": 702,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:48.523010+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 15.0,
+      "stake_pct": 5.0,
+      "confidence": 242,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:48.921147+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Standard Liege",
+      "odds_at_alert": 61.0,
+      "stake_pct": 5.0,
+      "confidence": 308,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:49.312704+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 11.75,
+      "stake_pct": 5.0,
+      "confidence": 168,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:49.688220+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Standard Liege",
+      "odds_at_alert": 110.0,
+      "stake_pct": 5.0,
+      "confidence": 635,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:50.090834+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 10.0,
+      "stake_pct": 5.0,
+      "confidence": 128,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:50.527052+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Standard Liege",
+      "odds_at_alert": 110.0,
+      "stake_pct": 5.0,
+      "confidence": 635,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:50.935560+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 9.5,
+      "stake_pct": 5.0,
+      "confidence": 117,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:51.316597+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Standard Liege",
+      "odds_at_alert": 151.0,
+      "stake_pct": 5.0,
+      "confidence": 909,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:51.708600+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 61.0,
+      "stake_pct": 5.0,
+      "confidence": 1292,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:52.095574+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Standard Liege",
+      "odds_at_alert": 151.0,
+      "stake_pct": 5.0,
+      "confidence": 909,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:52.501859+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 46.0,
+      "stake_pct": 5.0,
+      "confidence": 950,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:52.871948+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Standard Liege",
+      "odds_at_alert": 80.0,
+      "stake_pct": 5.0,
+      "confidence": 434,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:53.271255+00:00"
+    },
+    {
+      "state_key": "b66543da02810bcf145615b084e14172:h2h",
+      "event_id": "b66543da02810bcf145615b084e14172",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Standard Liege",
+      "away_team": "Anderlecht",
+      "commence_time": "2026-12-20T12:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 9.0,
+      "stake_pct": 5.0,
+      "confidence": 105,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T14:24:53.654302+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "cfd920b2d2ab74a4aca0d260556fd330:h2h|Unibet (NL)|ADO Den Haag"
+    "3332f94bbeefbc2757081b37e8545774:h2h|888sport|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Betclic (FR)|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Betfair|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Betfair|Draw",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Betsson|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Coolbet|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|LeoVegas (SE)|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Marathon Bet|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Matchbook|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Matchbook|Draw",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Nordic Bet|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|PMU (FR)|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Tipico|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Unibet (NL)|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Unibet (SE)|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Winamax (DE)|1. FC Kaiserslautern",
+    "3332f94bbeefbc2757081b37e8545774:h2h|Winamax (FR)|1. FC Kaiserslautern",
+    "b66543da02810bcf145615b084e14172:h2h|888sport|Draw",
+    "b66543da02810bcf145615b084e14172:h2h|888sport|Standard Liege",
+    "b66543da02810bcf145615b084e14172:h2h|Betclic (FR)|Draw",
+    "b66543da02810bcf145615b084e14172:h2h|Betclic (FR)|Standard Liege",
+    "b66543da02810bcf145615b084e14172:h2h|Betfair|Draw",
+    "b66543da02810bcf145615b084e14172:h2h|Betfair|Standard Liege",
+    "b66543da02810bcf145615b084e14172:h2h|Betsson|Draw",
+    "b66543da02810bcf145615b084e14172:h2h|Betsson|Standard Liege",
+    "b66543da02810bcf145615b084e14172:h2h|Marathon Bet|Draw",
+    "b66543da02810bcf145615b084e14172:h2h|Marathon Bet|Standard Liege",
+    "b66543da02810bcf145615b084e14172:h2h|Nordic Bet|Draw",
+    "b66543da02810bcf145615b084e14172:h2h|Nordic Bet|Standard Liege",
+    "b66543da02810bcf145615b084e14172:h2h|Tipico|Draw",
+    "b66543da02810bcf145615b084e14172:h2h|Tipico|Standard Liege",
+    "b66543da02810bcf145615b084e14172:h2h|Unibet (FR)|Standard Liege",
+    "b66543da02810bcf145615b084e14172:h2h|William Hill|Draw",
+    "b66543da02810bcf145615b084e14172:h2h|William Hill|Standard Liege",
+    "b66543da02810bcf145615b084e14172:h2h|Winamax (DE)|Draw",
+    "b66543da02810bcf145615b084e14172:h2h|Winamax (DE)|Standard Liege",
+    "b66543da02810bcf145615b084e14172:h2h|Winamax (FR)|Draw",
+    "b66543da02810bcf145615b084e14172:h2h|Winamax (FR)|Standard Liege"
   ]
 }
