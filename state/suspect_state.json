@@ -1,276 +1,291 @@
 {
   "snapshots": {
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h": {
-      "PMU (FR)": {
-        "CF Estrela": 10.0,
-        "CS Maritimo": 13.0,
-        "Draw": 1.02
-      },
-      "Unibet (NL)": {
-        "CF Estrela": 21.0,
-        "CS Maritimo": 21.0,
-        "Draw": 1.02
-      },
-      "Unibet (SE)": {
-        "CF Estrela": 16.0,
-        "CS Maritimo": 61.0,
-        "Draw": 1.02
-      },
-      "LeoVegas (SE)": {
-        "CF Estrela": 10.0,
-        "CS Maritimo": 13.0,
-        "Draw": 1.03
-      },
-      "Winamax (DE)": {
-        "CF Estrela": 20.0,
-        "CS Maritimo": 25.0,
-        "Draw": 1.03
+    "ffb15b17f355aa995e3429023e9f8a4e:h2h": {
+      "Unibet (FR)": {
+        "Central Coast Mariners": 3.8,
+        "Macarthur FC": 1.64,
+        "Draw": 3.65
       },
       "Winamax (FR)": {
-        "CF Estrela": 48.0,
-        "CS Maritimo": 50.0,
-        "Draw": 1.0
+        "Central Coast Mariners": 3.5,
+        "Macarthur FC": 1.68,
+        "Draw": 3.65
       },
-      "Unibet (FR)": {
-        "CF Estrela": 20.0,
-        "CS Maritimo": 26.0,
-        "Draw": 1.01
+      "888sport": {
+        "Central Coast Mariners": 4.0,
+        "Macarthur FC": 1.75,
+        "Draw": 3.6
       },
-      "Betclic (FR)": {
-        "CF Estrela": 14.75,
-        "CS Maritimo": 17.0,
-        "Draw": 1.09
+      "Winamax (DE)": {
+        "Central Coast Mariners": 3.7,
+        "Macarthur FC": 1.74,
+        "Draw": 3.8
       },
-      "Tipico": {
-        "CF Estrela": 11.0,
-        "CS Maritimo": 22.0,
-        "Draw": 1.05
-      },
-      "Betsson": {
-        "CF Estrela": 26.0,
-        "CS Maritimo": 26.0,
-        "Draw": 1.0
-      },
-      "Nordic Bet": {
-        "CF Estrela": 13.0,
-        "CS Maritimo": 34.0,
-        "Draw": 1.03
+      "William Hill": {
+        "Central Coast Mariners": 4.0,
+        "Macarthur FC": 1.75,
+        "Draw": 3.6
       },
       "Pinnacle": {
-        "CF Estrela": 4.76,
-        "CS Maritimo": 5.88,
-        "Draw": 1.47
-      },
-      "888sport": {
-        "CF Estrela": 11.0,
-        "CS Maritimo": 19.0,
-        "Draw": 1.08
-      },
-      "William Hill": {
-        "CF Estrela": 11.0,
-        "CS Maritimo": 19.0,
-        "Draw": 1.08
-      },
-      "Betfair": {
-        "CF Estrela": 13.0,
-        "CS Maritimo": 14.0,
-        "Draw": 1.12
-      }
-    },
-    "ee7b5dfe96f21f199ef99fdf31d4ebf8:h2h": {
-      "Nordic Bet": {
-        "Gent": 41.0,
-        "Westerlo": 1.0,
-        "Draw": 19.0
-      },
-      "Betsson": {
-        "Gent": 36.0,
-        "Westerlo": 1.0,
-        "Draw": 21.0
-      },
-      "Unibet (FR)": {
-        "Gent": 40.0,
-        "Westerlo": 1.02,
-        "Draw": 8.0
-      },
-      "Winamax (DE)": {
-        "Gent": 140.0,
-        "Westerlo": 1.0,
-        "Draw": 38.0
-      },
-      "Winamax (FR)": {
-        "Gent": 140.0,
-        "Westerlo": 1.0,
-        "Draw": 38.0
-      },
-      "Betfair": {
-        "Gent": 100.0,
-        "Westerlo": 1.01,
-        "Draw": 75.0
-      },
-      "Betclic (FR)": {
-        "Gent": 100.0,
-        "Westerlo": 1.0,
-        "Draw": 80.0
-      },
-      "888sport": {
-        "Gent": 151.0,
-        "Westerlo": 1.0,
-        "Draw": 61.0
-      },
-      "William Hill": {
-        "Gent": 151.0,
-        "Westerlo": 1.0,
-        "Draw": 61.0
-      }
-    },
-    "005d267794d4bac59dfb8b4e7231c828:h2h": {
-      "Coolbet": {
-        "Borussia Monchengladbach": 3.6,
-        "FC Schalke 04": 4.2,
-        "Draw": 1.9
-      },
-      "Unibet (FR)": {
-        "Borussia Monchengladbach": 3.15,
-        "FC Schalke 04": 3.6,
-        "Draw": 1.75
-      },
-      "Winamax (DE)": {
-        "Borussia Monchengladbach": 3.25,
-        "FC Schalke 04": 3.75,
-        "Draw": 1.86
-      },
-      "Betclic (FR)": {
-        "Borussia Monchengladbach": 3.27,
-        "FC Schalke 04": 3.63,
-        "Draw": 1.95
-      },
-      "Winamax (FR)": {
-        "Borussia Monchengladbach": 3.2,
-        "FC Schalke 04": 3.6,
-        "Draw": 1.86
-      },
-      "Pinnacle": {
-        "Borussia Monchengladbach": 3.21,
-        "FC Schalke 04": 3.16,
-        "Draw": 2.35
-      },
-      "Tipico": {
-        "Borussia Monchengladbach": 3.2,
-        "FC Schalke 04": 4.3,
-        "Draw": 1.85
-      },
-      "Betfair": {
-        "Borussia Monchengladbach": 3.4,
-        "FC Schalke 04": 4.1,
-        "Draw": 2.12
-      },
-      "Nordic Bet": {
-        "Borussia Monchengladbach": 3.4,
-        "FC Schalke 04": 3.9,
-        "Draw": 1.88
-      },
-      "Betsson": {
-        "Borussia Monchengladbach": 3.4,
-        "FC Schalke 04": 3.9,
-        "Draw": 1.88
-      },
-      "LeoVegas (SE)": {
-        "Borussia Monchengladbach": 3.35,
-        "FC Schalke 04": 4.1,
-        "Draw": 1.85
-      },
-      "PMU (FR)": {
-        "Borussia Monchengladbach": 3.25,
-        "FC Schalke 04": 3.7,
-        "Draw": 1.7
-      },
-      "Unibet (SE)": {
-        "Borussia Monchengladbach": 3.5,
-        "FC Schalke 04": 4.0,
-        "Draw": 1.83
-      },
-      "Unibet (NL)": {
-        "Borussia Monchengladbach": 3.35,
-        "FC Schalke 04": 4.1,
-        "Draw": 1.85
-      },
-      "888sport": {
-        "Borussia Monchengladbach": 3.4,
-        "FC Schalke 04": 3.8,
-        "Draw": 1.85
-      },
-      "William Hill": {
-        "Borussia Monchengladbach": 3.3,
-        "FC Schalke 04": 3.5,
-        "Draw": 1.95
+        "Central Coast Mariners": 4.39,
+        "Macarthur FC": 1.82,
+        "Draw": 3.93
       },
       "Marathon Bet": {
-        "Borussia Monchengladbach": 3.46,
-        "FC Schalke 04": 4.15,
-        "Draw": 1.9
+        "Central Coast Mariners": 4.1,
+        "Macarthur FC": 1.76,
+        "Draw": 3.82
       },
-      "Matchbook": {
-        "Borussia Monchengladbach": 3.45,
-        "FC Schalke 04": 4.7,
-        "Draw": 1.98
-      }
-    },
-    "d4f0c4cfc941110ef609986fbb157397:h2h": {
-      "Tipico": {
-        "Fortuna Düsseldorf": 1.35,
-        "Rot-Weiss Essen": 12.0,
-        "Draw": 3.8
+      "Betfair": {
+        "Central Coast Mariners": 4.4,
+        "Macarthur FC": 1.84,
+        "Draw": 4.0
       },
-      "Betsson": {
-        "Fortuna Düsseldorf": 1.31,
-        "Rot-Weiss Essen": 14.0,
-        "Draw": 3.5
+      "Codere (IT)": {
+        "Central Coast Mariners": 4.1,
+        "Macarthur FC": 1.8,
+        "Draw": 3.75
+      },
+      "Unibet (SE)": {
+        "Central Coast Mariners": 4.2,
+        "Macarthur FC": 1.7,
+        "Draw": 3.95
+      },
+      "PMU (FR)": {
+        "Central Coast Mariners": 4.0,
+        "Macarthur FC": 1.63,
+        "Draw": 3.75
+      },
+      "LeoVegas (SE)": {
+        "Central Coast Mariners": 4.2,
+        "Macarthur FC": 1.68,
+        "Draw": 3.9
+      },
+      "Unibet (NL)": {
+        "Central Coast Mariners": 4.2,
+        "Macarthur FC": 1.7,
+        "Draw": 3.95
+      },
+      "GTbets": {
+        "Central Coast Mariners": 4.24,
+        "Macarthur FC": 1.76,
+        "Draw": 3.91
       },
       "Nordic Bet": {
-        "Fortuna Düsseldorf": 1.31,
-        "Rot-Weiss Essen": 14.0,
+        "Central Coast Mariners": 4.25,
+        "Macarthur FC": 1.75,
+        "Draw": 3.6
+      },
+      "Betsson": {
+        "Central Coast Mariners": 4.25,
+        "Macarthur FC": 1.75,
+        "Draw": 3.6
+      },
+      "Coolbet": {
+        "Central Coast Mariners": 4.3,
+        "Macarthur FC": 1.78,
+        "Draw": 3.85
+      },
+      "BetOnline.ag": {
+        "Central Coast Mariners": 4.36,
+        "Macarthur FC": 1.81,
+        "Draw": 3.93
+      },
+      "Matchbook": {
+        "Central Coast Mariners": 4.3,
+        "Macarthur FC": 1.84,
+        "Draw": 4.0
+      }
+    },
+    "9fbf405130be6425fe8c14643dcee1bd:h2h": {
+      "PMU (FR)": {
+        "Al-Hilal": 1.03,
+        "Al-Riyadh": 16.0,
+        "Draw": 8.0
+      },
+      "Unibet (NL)": {
+        "Al-Hilal": 1.1,
+        "Al-Riyadh": 17.0,
+        "Draw": 8.5
+      },
+      "Unibet (SE)": {
+        "Al-Hilal": 1.1,
+        "Al-Riyadh": 17.0,
+        "Draw": 8.5
+      },
+      "LeoVegas (SE)": {
+        "Al-Hilal": 1.07,
+        "Al-Riyadh": 17.0,
+        "Draw": 8.0
+      },
+      "Pinnacle": {
+        "Al-Hilal": 1.08,
+        "Al-Riyadh": 22.94,
+        "Draw": 12.92
+      },
+      "Betclic (FR)": {
+        "Al-Hilal": 1.05,
+        "Al-Riyadh": 16.25,
+        "Draw": 9.25
+      },
+      "Unibet (FR)": {
+        "Al-Hilal": 1.05,
+        "Al-Riyadh": 14.0,
+        "Draw": 8.1
+      },
+      "Winamax (DE)": {
+        "Al-Hilal": 1.08,
+        "Al-Riyadh": 16.0,
+        "Draw": 10.5
+      },
+      "Winamax (FR)": {
+        "Al-Hilal": 1.06,
+        "Al-Riyadh": 12.0,
+        "Draw": 9.5
+      },
+      "1xBet": {
+        "Al-Hilal": 1.05,
+        "Al-Riyadh": 23.0,
+        "Draw": 13.0
+      },
+      "888sport": {
+        "Al-Hilal": 1.06,
+        "Al-Riyadh": 19.0,
+        "Draw": 10.0
+      },
+      "William Hill": {
+        "Al-Hilal": 1.07,
+        "Al-Riyadh": 19.0,
+        "Draw": 10.0
+      },
+      "Tipico": {
+        "Al-Hilal": 1.05,
+        "Al-Riyadh": 25.0,
+        "Draw": 9.5
+      }
+    },
+    "beb2148fb9621e1601b8aa7ed0da2378:h2h": {
+      "PMU (FR)": {
+        "Al-Ittihad": 1.85,
+        "Al-Shabab": 2.95,
+        "Draw": 3.45
+      },
+      "Unibet (NL)": {
+        "Al-Ittihad": 1.96,
+        "Al-Shabab": 3.15,
+        "Draw": 3.65
+      },
+      "LeoVegas (SE)": {
+        "Al-Ittihad": 1.92,
+        "Al-Shabab": 3.05,
+        "Draw": 3.55
+      },
+      "Unibet (SE)": {
+        "Al-Ittihad": 1.96,
+        "Al-Shabab": 3.15,
+        "Draw": 3.65
+      },
+      "Unibet (FR)": {
+        "Al-Ittihad": 1.93,
+        "Al-Shabab": 2.9,
+        "Draw": 3.5
+      },
+      "Betclic (FR)": {
+        "Al-Ittihad": 1.98,
+        "Al-Shabab": 2.97,
+        "Draw": 3.6
+      },
+      "Winamax (FR)": {
+        "Al-Ittihad": 1.88,
+        "Al-Shabab": 2.55,
         "Draw": 3.5
       },
       "Winamax (DE)": {
-        "Fortuna Düsseldorf": 1.35,
-        "Rot-Weiss Essen": 13.0,
-        "Draw": 3.5
+        "Al-Ittihad": 2.0,
+        "Al-Shabab": 2.75,
+        "Draw": 3.65
+      },
+      "1xBet": {
+        "Al-Ittihad": 2.1,
+        "Al-Shabab": 3.04,
+        "Draw": 3.77
       },
       "Pinnacle": {
-        "Fortuna Düsseldorf": 3.54,
-        "Rot-Weiss Essen": 3.15,
-        "Draw": 2.14
+        "Al-Ittihad": 2.13,
+        "Al-Shabab": 3.06,
+        "Draw": 3.9
       },
       "888sport": {
-        "Fortuna Düsseldorf": 1.33,
-        "Rot-Weiss Essen": 11.0,
-        "Draw": 3.7
+        "Al-Ittihad": 2.05,
+        "Al-Shabab": 2.9,
+        "Draw": 3.4
       },
-      "Betfair": {
-        "Fortuna Düsseldorf": 1.43,
-        "Rot-Weiss Essen": 15.0,
+      "William Hill": {
+        "Al-Ittihad": 2.05,
+        "Al-Shabab": 2.9,
+        "Draw": 3.4
+      },
+      "Tipico": {
+        "Al-Ittihad": 2.0,
+        "Al-Shabab": 3.0,
+        "Draw": 3.8
+      }
+    },
+    "e6308e90e7c8cbe47a1463f4f78e4021:h2h": {
+      "Pinnacle": {
+        "HamKam": 1.61,
+        "Kongsvinger": 4.78,
+        "Draw": 4.55
+      },
+      "GTbets": {
+        "HamKam": 1.71,
+        "Kongsvinger": 4.55,
+        "Draw": 4.21
+      },
+      "Winamax (DE)": {
+        "HamKam": 1.6,
+        "Kongsvinger": 3.85,
         "Draw": 4.1
       },
-      "Unibet (SE)": {
-        "Fortuna Düsseldorf": 1.33,
-        "Rot-Weiss Essen": 11.0,
+      "Unibet (FR)": {
+        "HamKam": 1.54,
+        "Kongsvinger": 4.1,
+        "Draw": 3.9
+      },
+      "Betclic (FR)": {
+        "HamKam": 1.46,
+        "Kongsvinger": 4.1,
+        "Draw": 4.7
+      },
+      "PMU (FR)": {
+        "HamKam": 1.61,
+        "Kongsvinger": 4.1,
         "Draw": 3.8
       },
       "LeoVegas (SE)": {
-        "Fortuna Düsseldorf": 1.25,
-        "Rot-Weiss Essen": 12.0,
-        "Draw": 3.5
+        "HamKam": 1.68,
+        "Kongsvinger": 4.35,
+        "Draw": 4.0
+      },
+      "Unibet (SE)": {
+        "HamKam": 1.68,
+        "Kongsvinger": 4.35,
+        "Draw": 4.0
       },
       "Unibet (NL)": {
-        "Fortuna Düsseldorf": 1.33,
-        "Rot-Weiss Essen": 11.0,
-        "Draw": 3.8
+        "HamKam": 1.68,
+        "Kongsvinger": 4.35,
+        "Draw": 4.0
       },
-      "Coolbet": {
-        "Fortuna Düsseldorf": 1.36,
-        "Rot-Weiss Essen": 14.0,
-        "Draw": 3.6
+      "Marathon Bet": {
+        "HamKam": 1.62,
+        "Kongsvinger": 4.55,
+        "Draw": 4.25
+      },
+      "1xBet": {
+        "HamKam": 1.66,
+        "Kongsvinger": 4.67,
+        "Draw": 4.36
       }
     }
   },
@@ -4950,72 +4965,5 @@
     }
   ],
   "results_history": [],
-  "value_alerted": [
-    "005d267794d4bac59dfb8b4e7231c828:h2h|888sport|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Betclic (FR)|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Betfair|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Betsson|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Coolbet|Borussia Monchengladbach",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Coolbet|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|LeoVegas (SE)|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Marathon Bet|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Matchbook|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Nordic Bet|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|PMU (FR)|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Tipico|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Unibet (FR)|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Unibet (NL)|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Unibet (SE)|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|William Hill|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Winamax (DE)|FC Schalke 04",
-    "005d267794d4bac59dfb8b4e7231c828:h2h|Winamax (FR)|FC Schalke 04",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|888sport|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|888sport|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betclic (FR)|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betclic (FR)|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betfair|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betfair|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betsson|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betsson|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|LeoVegas (SE)|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|LeoVegas (SE)|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Nordic Bet|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Nordic Bet|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|PMU (FR)|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|PMU (FR)|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Tipico|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Tipico|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (FR)|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (FR)|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (NL)|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (NL)|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (SE)|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (SE)|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|William Hill|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|William Hill|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Winamax (DE)|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Winamax (DE)|CS Maritimo",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Winamax (FR)|CF Estrela",
-    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Winamax (FR)|CS Maritimo",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|888sport|Draw",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|888sport|Rot-Weiss Essen",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Betfair|Draw",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Betfair|Rot-Weiss Essen",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Betsson|Draw",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Betsson|Rot-Weiss Essen",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Coolbet|Draw",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Coolbet|Rot-Weiss Essen",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|LeoVegas (SE)|Draw",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|LeoVegas (SE)|Rot-Weiss Essen",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Nordic Bet|Draw",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Nordic Bet|Rot-Weiss Essen",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Tipico|Draw",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Tipico|Rot-Weiss Essen",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Unibet (NL)|Draw",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Unibet (NL)|Rot-Weiss Essen",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Unibet (SE)|Draw",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Unibet (SE)|Rot-Weiss Essen",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Winamax (DE)|Draw",
-    "d4f0c4cfc941110ef609986fbb157397:h2h|Winamax (DE)|Rot-Weiss Essen"
-  ]
+  "value_alerted": []
 }
