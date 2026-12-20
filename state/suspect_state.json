@@ -1,216 +1,276 @@
 {
   "snapshots": {
-    "3332f94bbeefbc2757081b37e8545774:h2h": {
-      "Unibet (NL)": {
-        "1. FC Kaiserslautern": 25.0,
-        "Hannover 96": 1.14,
-        "Draw": 5.0
-      },
-      "Tipico": {
-        "1. FC Kaiserslautern": 30.0,
-        "Hannover 96": 1.2,
-        "Draw": 4.5
-      },
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h": {
       "PMU (FR)": {
-        "1. FC Kaiserslautern": 25.0,
-        "Hannover 96": 1.06,
-        "Draw": 4.7
+        "CF Estrela": 10.0,
+        "CS Maritimo": 13.0,
+        "Draw": 1.02
+      },
+      "Unibet (NL)": {
+        "CF Estrela": 21.0,
+        "CS Maritimo": 21.0,
+        "Draw": 1.02
       },
       "Unibet (SE)": {
-        "1. FC Kaiserslautern": 25.0,
-        "Hannover 96": 1.17,
-        "Draw": 5.0
-      },
-      "Betsson": {
-        "1. FC Kaiserslautern": 30.0,
-        "Hannover 96": 1.15,
-        "Draw": 5.35
-      },
-      "Nordic Bet": {
-        "1. FC Kaiserslautern": 30.0,
-        "Hannover 96": 1.15,
-        "Draw": 5.35
+        "CF Estrela": 16.0,
+        "CS Maritimo": 61.0,
+        "Draw": 1.02
       },
       "LeoVegas (SE)": {
-        "1. FC Kaiserslautern": 25.0,
-        "Hannover 96": 1.11,
-        "Draw": 4.8
-      },
-      "Betclic (FR)": {
-        "1. FC Kaiserslautern": 28.0,
-        "Hannover 96": 1.12,
-        "Draw": 4.3
-      },
-      "Pinnacle": {
-        "1. FC Kaiserslautern": 21.71,
-        "Hannover 96": 1.23,
-        "Draw": 5.22
-      },
-      "Betfair": {
-        "1. FC Kaiserslautern": 42.0,
-        "Hannover 96": 1.2,
-        "Draw": 6.4
+        "CF Estrela": 10.0,
+        "CS Maritimo": 13.0,
+        "Draw": 1.03
       },
       "Winamax (DE)": {
-        "1. FC Kaiserslautern": 36.0,
-        "Hannover 96": 1.17,
-        "Draw": 5.0
+        "CF Estrela": 20.0,
+        "CS Maritimo": 25.0,
+        "Draw": 1.03
       },
       "Winamax (FR)": {
-        "1. FC Kaiserslautern": 36.0,
-        "Hannover 96": 1.14,
-        "Draw": 4.7
-      },
-      "888sport": {
-        "1. FC Kaiserslautern": 29.0,
-        "Hannover 96": 1.17,
-        "Draw": 5.0
-      },
-      "William Hill": {
-        "1. FC Kaiserslautern": 21.0,
-        "Hannover 96": 1.2,
-        "Draw": 4.8
-      },
-      "Marathon Bet": {
-        "1. FC Kaiserslautern": 26.0,
-        "Hannover 96": 1.13,
-        "Draw": 5.55
-      },
-      "Coolbet": {
-        "1. FC Kaiserslautern": 58.0,
-        "Hannover 96": 1.16,
-        "Draw": 5.0
-      },
-      "Matchbook": {
-        "1. FC Kaiserslautern": 44.0,
-        "Hannover 96": 1.21,
-        "Draw": 6.0
-      }
-    },
-    "b66543da02810bcf145615b084e14172:h2h": {
-      "Betsson": {
-        "Anderlecht": 1.0,
-        "Standard Liege": 41.0,
-        "Draw": 19.0
-      },
-      "Nordic Bet": {
-        "Anderlecht": 1.0,
-        "Standard Liege": 46.0,
-        "Draw": 19.0
-      },
-      "Betclic (FR)": {
-        "Anderlecht": 1.0,
-        "Standard Liege": 100.0,
-        "Draw": 55.0
+        "CF Estrela": 48.0,
+        "CS Maritimo": 50.0,
+        "Draw": 1.0
       },
       "Unibet (FR)": {
-        "Anderlecht": 1.18,
-        "Standard Liege": 26.0,
-        "Draw": 3.9
+        "CF Estrela": 20.0,
+        "CS Maritimo": 26.0,
+        "Draw": 1.01
+      },
+      "Betclic (FR)": {
+        "CF Estrela": 14.75,
+        "CS Maritimo": 17.0,
+        "Draw": 1.09
+      },
+      "Tipico": {
+        "CF Estrela": 11.0,
+        "CS Maritimo": 22.0,
+        "Draw": 1.05
+      },
+      "Betsson": {
+        "CF Estrela": 26.0,
+        "CS Maritimo": 26.0,
+        "Draw": 1.0
+      },
+      "Nordic Bet": {
+        "CF Estrela": 13.0,
+        "CS Maritimo": 34.0,
+        "Draw": 1.03
       },
       "Pinnacle": {
-        "Anderlecht": 1.34,
-        "Standard Liege": 14.14,
-        "Draw": 4.14
-      },
-      "Betfair": {
-        "Anderlecht": 1.01,
-        "Standard Liege": 120.0,
-        "Draw": 15.0
-      },
-      "Marathon Bet": {
-        "Anderlecht": 1.02,
-        "Standard Liege": 61.0,
-        "Draw": 11.75
-      },
-      "Winamax (DE)": {
-        "Anderlecht": 1.05,
-        "Standard Liege": 110.0,
-        "Draw": 10.0
-      },
-      "Winamax (FR)": {
-        "Anderlecht": 1.04,
-        "Standard Liege": 110.0,
-        "Draw": 9.5
+        "CF Estrela": 4.76,
+        "CS Maritimo": 5.88,
+        "Draw": 1.47
       },
       "888sport": {
-        "Anderlecht": 1.0,
-        "Standard Liege": 151.0,
+        "CF Estrela": 11.0,
+        "CS Maritimo": 19.0,
+        "Draw": 1.08
+      },
+      "William Hill": {
+        "CF Estrela": 11.0,
+        "CS Maritimo": 19.0,
+        "Draw": 1.08
+      },
+      "Betfair": {
+        "CF Estrela": 13.0,
+        "CS Maritimo": 14.0,
+        "Draw": 1.12
+      }
+    },
+    "ee7b5dfe96f21f199ef99fdf31d4ebf8:h2h": {
+      "Nordic Bet": {
+        "Gent": 41.0,
+        "Westerlo": 1.0,
+        "Draw": 19.0
+      },
+      "Betsson": {
+        "Gent": 36.0,
+        "Westerlo": 1.0,
+        "Draw": 21.0
+      },
+      "Unibet (FR)": {
+        "Gent": 40.0,
+        "Westerlo": 1.02,
+        "Draw": 8.0
+      },
+      "Winamax (DE)": {
+        "Gent": 140.0,
+        "Westerlo": 1.0,
+        "Draw": 38.0
+      },
+      "Winamax (FR)": {
+        "Gent": 140.0,
+        "Westerlo": 1.0,
+        "Draw": 38.0
+      },
+      "Betfair": {
+        "Gent": 100.0,
+        "Westerlo": 1.01,
+        "Draw": 75.0
+      },
+      "Betclic (FR)": {
+        "Gent": 100.0,
+        "Westerlo": 1.0,
+        "Draw": 80.0
+      },
+      "888sport": {
+        "Gent": 151.0,
+        "Westerlo": 1.0,
         "Draw": 61.0
       },
       "William Hill": {
-        "Anderlecht": 1.0,
-        "Standard Liege": 151.0,
-        "Draw": 46.0
-      },
-      "Tipico": {
-        "Anderlecht": 1.05,
-        "Standard Liege": 80.0,
-        "Draw": 9.0
+        "Gent": 151.0,
+        "Westerlo": 1.0,
+        "Draw": 61.0
       }
     },
-    "9b7216840bd754a6b32ad6d557bca8ea:h2h": {
-      "Betclic (FR)": {
-        "Greuther Fürth": 125.0,
-        "SV Darmstadt 98": 1.01,
-        "Draw": 7.0
+    "005d267794d4bac59dfb8b4e7231c828:h2h": {
+      "Coolbet": {
+        "Borussia Monchengladbach": 3.6,
+        "FC Schalke 04": 4.2,
+        "Draw": 1.9
       },
-      "Nordic Bet": {
-        "Greuther Fürth": 26.0,
-        "SV Darmstadt 98": 1.0,
-        "Draw": 26.0
-      },
-      "Betsson": {
-        "Greuther Fürth": 26.0,
-        "SV Darmstadt 98": 1.0,
-        "Draw": 26.0
-      },
-      "Betfair": {
-        "Greuther Fürth": 310.0,
-        "SV Darmstadt 98": 1.01,
-        "Draw": 80.0
+      "Unibet (FR)": {
+        "Borussia Monchengladbach": 3.15,
+        "FC Schalke 04": 3.6,
+        "Draw": 1.75
       },
       "Winamax (DE)": {
-        "Greuther Fürth": 160.0,
-        "SV Darmstadt 98": 1.0,
-        "Draw": 40.0
+        "Borussia Monchengladbach": 3.25,
+        "FC Schalke 04": 3.75,
+        "Draw": 1.86
+      },
+      "Betclic (FR)": {
+        "Borussia Monchengladbach": 3.27,
+        "FC Schalke 04": 3.63,
+        "Draw": 1.95
       },
       "Winamax (FR)": {
-        "Greuther Fürth": 160.0,
-        "SV Darmstadt 98": 1.0,
-        "Draw": 40.0
+        "Borussia Monchengladbach": 3.2,
+        "FC Schalke 04": 3.6,
+        "Draw": 1.86
+      },
+      "Pinnacle": {
+        "Borussia Monchengladbach": 3.21,
+        "FC Schalke 04": 3.16,
+        "Draw": 2.35
+      },
+      "Tipico": {
+        "Borussia Monchengladbach": 3.2,
+        "FC Schalke 04": 4.3,
+        "Draw": 1.85
+      },
+      "Betfair": {
+        "Borussia Monchengladbach": 3.4,
+        "FC Schalke 04": 4.1,
+        "Draw": 2.12
+      },
+      "Nordic Bet": {
+        "Borussia Monchengladbach": 3.4,
+        "FC Schalke 04": 3.9,
+        "Draw": 1.88
+      },
+      "Betsson": {
+        "Borussia Monchengladbach": 3.4,
+        "FC Schalke 04": 3.9,
+        "Draw": 1.88
+      },
+      "LeoVegas (SE)": {
+        "Borussia Monchengladbach": 3.35,
+        "FC Schalke 04": 4.1,
+        "Draw": 1.85
+      },
+      "PMU (FR)": {
+        "Borussia Monchengladbach": 3.25,
+        "FC Schalke 04": 3.7,
+        "Draw": 1.7
+      },
+      "Unibet (SE)": {
+        "Borussia Monchengladbach": 3.5,
+        "FC Schalke 04": 4.0,
+        "Draw": 1.83
+      },
+      "Unibet (NL)": {
+        "Borussia Monchengladbach": 3.35,
+        "FC Schalke 04": 4.1,
+        "Draw": 1.85
       },
       "888sport": {
-        "Greuther Fürth": 151.0,
-        "SV Darmstadt 98": 1.0,
-        "Draw": 46.0
+        "Borussia Monchengladbach": 3.4,
+        "FC Schalke 04": 3.8,
+        "Draw": 1.85
       },
       "William Hill": {
-        "Greuther Fürth": 151.0,
-        "SV Darmstadt 98": 1.0,
-        "Draw": 67.0
+        "Borussia Monchengladbach": 3.3,
+        "FC Schalke 04": 3.5,
+        "Draw": 1.95
+      },
+      "Marathon Bet": {
+        "Borussia Monchengladbach": 3.46,
+        "FC Schalke 04": 4.15,
+        "Draw": 1.9
+      },
+      "Matchbook": {
+        "Borussia Monchengladbach": 3.45,
+        "FC Schalke 04": 4.7,
+        "Draw": 1.98
       }
     },
-    "345331092fb0da864dc39ed80db6d7b6:h2h": {
-      "Betfair": {
-        "1. FC Saarbrücken": 1.02,
-        "VfB Stuttgart II": 5.0,
-        "Draw": 24.0
+    "d4f0c4cfc941110ef609986fbb157397:h2h": {
+      "Tipico": {
+        "Fortuna Düsseldorf": 1.35,
+        "Rot-Weiss Essen": 12.0,
+        "Draw": 3.8
+      },
+      "Betsson": {
+        "Fortuna Düsseldorf": 1.31,
+        "Rot-Weiss Essen": 14.0,
+        "Draw": 3.5
+      },
+      "Nordic Bet": {
+        "Fortuna Düsseldorf": 1.31,
+        "Rot-Weiss Essen": 14.0,
+        "Draw": 3.5
       },
       "Winamax (DE)": {
-        "1. FC Saarbrücken": 1.0,
-        "VfB Stuttgart II": 190.0,
-        "Draw": 36.0
+        "Fortuna Düsseldorf": 1.35,
+        "Rot-Weiss Essen": 13.0,
+        "Draw": 3.5
+      },
+      "Pinnacle": {
+        "Fortuna Düsseldorf": 3.54,
+        "Rot-Weiss Essen": 3.15,
+        "Draw": 2.14
       },
       "888sport": {
-        "1. FC Saarbrücken": 1.0,
-        "VfB Stuttgart II": 126.0,
-        "Draw": 34.0
+        "Fortuna Düsseldorf": 1.33,
+        "Rot-Weiss Essen": 11.0,
+        "Draw": 3.7
+      },
+      "Betfair": {
+        "Fortuna Düsseldorf": 1.43,
+        "Rot-Weiss Essen": 15.0,
+        "Draw": 4.1
+      },
+      "Unibet (SE)": {
+        "Fortuna Düsseldorf": 1.33,
+        "Rot-Weiss Essen": 11.0,
+        "Draw": 3.8
+      },
+      "LeoVegas (SE)": {
+        "Fortuna Düsseldorf": 1.25,
+        "Rot-Weiss Essen": 12.0,
+        "Draw": 3.5
+      },
+      "Unibet (NL)": {
+        "Fortuna Düsseldorf": 1.33,
+        "Rot-Weiss Essen": 11.0,
+        "Draw": 3.8
       },
       "Coolbet": {
-        "1. FC Saarbrücken": 1.0,
-        "VfB Stuttgart II": 40.0,
-        "Draw": 16.0
+        "Fortuna Düsseldorf": 1.36,
+        "Rot-Weiss Essen": 14.0,
+        "Draw": 3.6
       }
     }
   },
@@ -3831,47 +3891,1131 @@
       "confidence": 105,
       "alert_type": "value",
       "alerted_at": "2026-12-20T14:24:53.654302+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 10.0,
+      "stake_pct": 5.0,
+      "confidence": 98,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:42.835937+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 108,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:43.257734+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 21.0,
+      "stake_pct": 5.0,
+      "confidence": 316,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:43.648701+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 21.0,
+      "stake_pct": 5.0,
+      "confidence": 237,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:44.050188+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 16.0,
+      "stake_pct": 5.0,
+      "confidence": 217,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:44.449640+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 61.0,
+      "stake_pct": 5.0,
+      "confidence": 878,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:44.856377+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 10.0,
+      "stake_pct": 5.0,
+      "confidence": 98,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:45.316432+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 108,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:45.704093+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 20.0,
+      "stake_pct": 5.0,
+      "confidence": 296,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:46.083890+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 25.0,
+      "stake_pct": 5.0,
+      "confidence": 301,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:46.483720+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 48.0,
+      "stake_pct": 5.0,
+      "confidence": 851,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:46.894801+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 50.0,
+      "stake_pct": 5.0,
+      "confidence": 702,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:47.312015+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 20.0,
+      "stake_pct": 5.0,
+      "confidence": 296,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:47.712302+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 26.0,
+      "stake_pct": 5.0,
+      "confidence": 317,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:48.248619+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 14.75,
+      "stake_pct": 5.0,
+      "confidence": 192,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:48.678943+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 17.0,
+      "stake_pct": 5.0,
+      "confidence": 173,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:49.072565+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 11.0,
+      "stake_pct": 5.0,
+      "confidence": 118,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:49.484871+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 22.0,
+      "stake_pct": 5.0,
+      "confidence": 253,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:49.874836+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 26.0,
+      "stake_pct": 5.0,
+      "confidence": 415,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:50.307249+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 26.0,
+      "stake_pct": 5.0,
+      "confidence": 317,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:50.811882+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 158,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:51.224347+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 34.0,
+      "stake_pct": 5.0,
+      "confidence": 445,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:51.641690+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 11.0,
+      "stake_pct": 5.0,
+      "confidence": 118,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:52.024574+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 19.0,
+      "stake_pct": 5.0,
+      "confidence": 205,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:52.391127+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 11.0,
+      "stake_pct": 5.0,
+      "confidence": 118,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:52.786703+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 19.0,
+      "stake_pct": 5.0,
+      "confidence": 205,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:53.225573+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CF Estrela",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 158,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:53.632860+00:00"
+    },
+    {
+      "state_key": "c19707b1c9aa31f54b1c19e3f646a8fe:h2h",
+      "event_id": "c19707b1c9aa31f54b1c19e3f646a8fe",
+      "sport_key": "soccer",
+      "competition": "Primeira Liga - Portugal",
+      "home_team": "CF Estrela",
+      "away_team": "CS Maritimo",
+      "commence_time": "2026-12-20T18:03:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "CS Maritimo",
+      "odds_at_alert": 14.0,
+      "stake_pct": 5.0,
+      "confidence": 125,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:54.023929+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Borussia Monchengladbach",
+      "odds_at_alert": 3.6,
+      "stake_pct": 2.0,
+      "confidence": 6,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:54.400731+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 4.2,
+      "stake_pct": 5.0,
+      "confidence": 26,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:54.848771+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 3.6,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:55.279538+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 3.75,
+      "stake_pct": 3.0,
+      "confidence": 13,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:55.657064+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 3.63,
+      "stake_pct": 2.0,
+      "confidence": 9,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:56.053242+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 3.6,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:56.456796+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 4.3,
+      "stake_pct": 5.0,
+      "confidence": 29,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:56.842771+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 4.1,
+      "stake_pct": 5.0,
+      "confidence": 23,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:57.282185+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 3.9,
+      "stake_pct": 5.0,
+      "confidence": 17,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:57.663813+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 3.9,
+      "stake_pct": 5.0,
+      "confidence": 17,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:58.050870+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 4.1,
+      "stake_pct": 5.0,
+      "confidence": 23,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:58.469120+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 3.7,
+      "stake_pct": 3.0,
+      "confidence": 11,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:58.854919+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 4.0,
+      "stake_pct": 5.0,
+      "confidence": 20,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:59.220882+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 4.1,
+      "stake_pct": 5.0,
+      "confidence": 23,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:59.591284+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 3.8,
+      "stake_pct": 3.0,
+      "confidence": 14,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:57:59.972328+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 3.5,
+      "stake_pct": 2.0,
+      "confidence": 5,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:00.387060+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 4.15,
+      "stake_pct": 5.0,
+      "confidence": 25,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:00.769223+00:00"
+    },
+    {
+      "state_key": "005d267794d4bac59dfb8b4e7231c828:h2h",
+      "event_id": "005d267794d4bac59dfb8b4e7231c828",
+      "sport_key": "soccer",
+      "competition": "Bundesliga - Germany",
+      "home_team": "FC Schalke 04",
+      "away_team": "Borussia Monchengladbach",
+      "commence_time": "2026-12-20T18:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "FC Schalke 04",
+      "odds_at_alert": 4.7,
+      "stake_pct": 5.0,
+      "confidence": 41,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:01.184008+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rot-Weiss Essen",
+      "odds_at_alert": 12.0,
+      "stake_pct": 5.0,
+      "confidence": 257,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:01.640972+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 3.8,
+      "stake_pct": 5.0,
+      "confidence": 66,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:02.009131+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rot-Weiss Essen",
+      "odds_at_alert": 14.0,
+      "stake_pct": 5.0,
+      "confidence": 316,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:02.439753+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 3.5,
+      "stake_pct": 5.0,
+      "confidence": 53,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:02.826186+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rot-Weiss Essen",
+      "odds_at_alert": 14.0,
+      "stake_pct": 5.0,
+      "confidence": 316,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:03.211071+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 3.5,
+      "stake_pct": 5.0,
+      "confidence": 53,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:03.610511+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rot-Weiss Essen",
+      "odds_at_alert": 13.0,
+      "stake_pct": 5.0,
+      "confidence": 287,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:04.051128+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 3.5,
+      "stake_pct": 5.0,
+      "confidence": 53,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:04.682670+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rot-Weiss Essen",
+      "odds_at_alert": 11.0,
+      "stake_pct": 5.0,
+      "confidence": 227,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:05.102996+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 3.7,
+      "stake_pct": 5.0,
+      "confidence": 62,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:05.526714+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rot-Weiss Essen",
+      "odds_at_alert": 15.0,
+      "stake_pct": 5.0,
+      "confidence": 346,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:05.922354+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 4.1,
+      "stake_pct": 5.0,
+      "confidence": 80,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:06.295998+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rot-Weiss Essen",
+      "odds_at_alert": 11.0,
+      "stake_pct": 5.0,
+      "confidence": 227,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:06.671901+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 3.8,
+      "stake_pct": 5.0,
+      "confidence": 66,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:07.082120+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rot-Weiss Essen",
+      "odds_at_alert": 12.0,
+      "stake_pct": 5.0,
+      "confidence": 257,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:07.469991+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 3.5,
+      "stake_pct": 5.0,
+      "confidence": 53,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:07.862271+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rot-Weiss Essen",
+      "odds_at_alert": 11.0,
+      "stake_pct": 5.0,
+      "confidence": 227,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:08.260578+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 3.8,
+      "stake_pct": 5.0,
+      "confidence": 66,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:08.704090+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Rot-Weiss Essen",
+      "odds_at_alert": 14.0,
+      "stake_pct": 5.0,
+      "confidence": 316,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:09.167232+00:00"
+    },
+    {
+      "state_key": "d4f0c4cfc941110ef609986fbb157397:h2h",
+      "event_id": "d4f0c4cfc941110ef609986fbb157397",
+      "sport_key": "soccer",
+      "competition": "3. Liga - Germany",
+      "home_team": "Fortuna Düsseldorf",
+      "away_team": "Rot-Weiss Essen",
+      "commence_time": "2026-12-20T18:30:15Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Draw",
+      "odds_at_alert": 3.6,
+      "stake_pct": 5.0,
+      "confidence": 58,
+      "alert_type": "value",
+      "alerted_at": "2026-12-20T19:58:09.564765+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "3332f94bbeefbc2757081b37e8545774:h2h|888sport|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Betclic (FR)|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Betfair|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Betfair|Draw",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Betsson|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Coolbet|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|LeoVegas (SE)|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Marathon Bet|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Matchbook|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Matchbook|Draw",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Nordic Bet|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|PMU (FR)|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Tipico|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Unibet (NL)|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Unibet (SE)|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Winamax (DE)|1. FC Kaiserslautern",
-    "3332f94bbeefbc2757081b37e8545774:h2h|Winamax (FR)|1. FC Kaiserslautern",
-    "b66543da02810bcf145615b084e14172:h2h|888sport|Draw",
-    "b66543da02810bcf145615b084e14172:h2h|888sport|Standard Liege",
-    "b66543da02810bcf145615b084e14172:h2h|Betclic (FR)|Draw",
-    "b66543da02810bcf145615b084e14172:h2h|Betclic (FR)|Standard Liege",
-    "b66543da02810bcf145615b084e14172:h2h|Betfair|Draw",
-    "b66543da02810bcf145615b084e14172:h2h|Betfair|Standard Liege",
-    "b66543da02810bcf145615b084e14172:h2h|Betsson|Draw",
-    "b66543da02810bcf145615b084e14172:h2h|Betsson|Standard Liege",
-    "b66543da02810bcf145615b084e14172:h2h|Marathon Bet|Draw",
-    "b66543da02810bcf145615b084e14172:h2h|Marathon Bet|Standard Liege",
-    "b66543da02810bcf145615b084e14172:h2h|Nordic Bet|Draw",
-    "b66543da02810bcf145615b084e14172:h2h|Nordic Bet|Standard Liege",
-    "b66543da02810bcf145615b084e14172:h2h|Tipico|Draw",
-    "b66543da02810bcf145615b084e14172:h2h|Tipico|Standard Liege",
-    "b66543da02810bcf145615b084e14172:h2h|Unibet (FR)|Standard Liege",
-    "b66543da02810bcf145615b084e14172:h2h|William Hill|Draw",
-    "b66543da02810bcf145615b084e14172:h2h|William Hill|Standard Liege",
-    "b66543da02810bcf145615b084e14172:h2h|Winamax (DE)|Draw",
-    "b66543da02810bcf145615b084e14172:h2h|Winamax (DE)|Standard Liege",
-    "b66543da02810bcf145615b084e14172:h2h|Winamax (FR)|Draw",
-    "b66543da02810bcf145615b084e14172:h2h|Winamax (FR)|Standard Liege"
+    "005d267794d4bac59dfb8b4e7231c828:h2h|888sport|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Betclic (FR)|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Betfair|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Betsson|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Coolbet|Borussia Monchengladbach",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Coolbet|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|LeoVegas (SE)|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Marathon Bet|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Matchbook|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Nordic Bet|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|PMU (FR)|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Tipico|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Unibet (FR)|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Unibet (NL)|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Unibet (SE)|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|William Hill|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Winamax (DE)|FC Schalke 04",
+    "005d267794d4bac59dfb8b4e7231c828:h2h|Winamax (FR)|FC Schalke 04",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|888sport|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|888sport|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betclic (FR)|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betclic (FR)|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betfair|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betfair|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betsson|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Betsson|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|LeoVegas (SE)|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|LeoVegas (SE)|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Nordic Bet|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Nordic Bet|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|PMU (FR)|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|PMU (FR)|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Tipico|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Tipico|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (FR)|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (FR)|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (NL)|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (NL)|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (SE)|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Unibet (SE)|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|William Hill|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|William Hill|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Winamax (DE)|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Winamax (DE)|CS Maritimo",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Winamax (FR)|CF Estrela",
+    "c19707b1c9aa31f54b1c19e3f646a8fe:h2h|Winamax (FR)|CS Maritimo",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|888sport|Draw",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|888sport|Rot-Weiss Essen",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Betfair|Draw",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Betfair|Rot-Weiss Essen",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Betsson|Draw",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Betsson|Rot-Weiss Essen",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Coolbet|Draw",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Coolbet|Rot-Weiss Essen",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|LeoVegas (SE)|Draw",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|LeoVegas (SE)|Rot-Weiss Essen",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Nordic Bet|Draw",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Nordic Bet|Rot-Weiss Essen",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Tipico|Draw",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Tipico|Rot-Weiss Essen",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Unibet (NL)|Draw",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Unibet (NL)|Rot-Weiss Essen",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Unibet (SE)|Draw",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Unibet (SE)|Rot-Weiss Essen",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Winamax (DE)|Draw",
+    "d4f0c4cfc941110ef609986fbb157397:h2h|Winamax (DE)|Rot-Weiss Essen"
   ]
 }
