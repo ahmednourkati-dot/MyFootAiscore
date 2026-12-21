@@ -1,316 +1,246 @@
 {
   "snapshots": {
-    "9fbf405130be6425fe8c14643dcee1bd:h2h": {
-      "Unibet (NL)": {
-        "Al-Hilal": 1.05,
-        "Al-Riyadh": 21.0,
-        "Draw": 9.0
-      },
-      "Unibet (SE)": {
-        "Al-Hilal": 1.09,
-        "Al-Riyadh": 21.0,
-        "Draw": 9.5
-      },
-      "LeoVegas (SE)": {
-        "Al-Hilal": 1.04,
-        "Al-Riyadh": 21.0,
-        "Draw": 9.0
-      },
+    "a93e4f2c350026246c0a25c01fc0ee76:h2h": {
       "Pinnacle": {
-        "Al-Hilal": 1.06,
-        "Al-Riyadh": 26.2,
-        "Draw": 14.28
-      },
-      "Betclic (FR)": {
-        "Al-Hilal": 1.13,
-        "Al-Riyadh": 13.0,
-        "Draw": 6.75
-      },
-      "Unibet (FR)": {
-        "Al-Hilal": 1.08,
-        "Al-Riyadh": 13.5,
-        "Draw": 6.0
-      },
-      "Winamax (DE)": {
-        "Al-Hilal": 1.13,
-        "Al-Riyadh": 14.0,
-        "Draw": 7.25
-      },
-      "Winamax (FR)": {
-        "Al-Hilal": 1.14,
-        "Al-Riyadh": 14.0,
-        "Draw": 6.5
-      },
-      "1xBet": {
-        "Al-Hilal": 1.1,
-        "Al-Riyadh": 23.0,
-        "Draw": 10.5
-      },
-      "888sport": {
-        "Al-Hilal": 1.1,
-        "Al-Riyadh": 15.0,
-        "Draw": 7.5
-      },
-      "William Hill": {
-        "Al-Hilal": 1.1,
-        "Al-Riyadh": 15.0,
-        "Draw": 7.5
+        "Académico de Viseu": 8.53,
+        "Braga": 1.38,
+        "Draw": 4.98
       },
       "Tipico": {
-        "Al-Hilal": 1.13,
-        "Al-Riyadh": 11.0,
-        "Draw": 7.5
-      },
-      "Betfair": {
-        "Al-Hilal": 1.13,
-        "Al-Riyadh": 26.0,
-        "Draw": 11.0
-      }
-    },
-    "beb2148fb9621e1601b8aa7ed0da2378:h2h": {
-      "PMU (FR)": {
-        "Al-Ittihad": 1.85,
-        "Al-Shabab": 2.95,
-        "Draw": 3.45
-      },
-      "Unibet (NL)": {
-        "Al-Ittihad": 1.96,
-        "Al-Shabab": 3.15,
-        "Draw": 3.65
-      },
-      "LeoVegas (SE)": {
-        "Al-Ittihad": 1.92,
-        "Al-Shabab": 3.05,
-        "Draw": 3.55
-      },
-      "Unibet (SE)": {
-        "Al-Ittihad": 1.96,
-        "Al-Shabab": 3.15,
-        "Draw": 3.65
-      },
-      "Unibet (FR)": {
-        "Al-Ittihad": 1.89,
-        "Al-Shabab": 2.95,
-        "Draw": 3.55
-      },
-      "Betclic (FR)": {
-        "Al-Ittihad": 2.0,
-        "Al-Shabab": 3.05,
-        "Draw": 3.7
-      },
-      "Winamax (FR)": {
-        "Al-Ittihad": 1.92,
-        "Al-Shabab": 2.85,
-        "Draw": 3.75
-      },
-      "Winamax (DE)": {
-        "Al-Ittihad": 1.92,
-        "Al-Shabab": 2.85,
-        "Draw": 3.8
-      },
-      "1xBet": {
-        "Al-Ittihad": 2.02,
-        "Al-Shabab": 3.18,
-        "Draw": 3.85
-      },
-      "Pinnacle": {
-        "Al-Ittihad": 2.09,
-        "Al-Shabab": 3.13,
-        "Draw": 4.01
-      },
-      "888sport": {
-        "Al-Ittihad": 1.95,
-        "Al-Shabab": 2.9,
-        "Draw": 3.5
-      },
-      "William Hill": {
-        "Al-Ittihad": 1.95,
-        "Al-Shabab": 2.9,
-        "Draw": 3.5
-      },
-      "Tipico": {
-        "Al-Ittihad": 1.93,
-        "Al-Shabab": 3.1,
-        "Draw": 3.9
-      },
-      "Betfair": {
-        "Al-Ittihad": 2.22,
-        "Al-Shabab": 3.2,
-        "Draw": 4.0
-      }
-    },
-    "e6308e90e7c8cbe47a1463f4f78e4021:h2h": {
-      "Pinnacle": {
-        "HamKam": 1.52,
-        "Kongsvinger": 5.46,
+        "Académico de Viseu": 8.0,
+        "Braga": 1.35,
         "Draw": 4.9
       },
-      "GTbets": {
-        "HamKam": 1.55,
-        "Kongsvinger": 5.04,
-        "Draw": 4.44
+      "Marathon Bet": {
+        "Académico de Viseu": 7.5,
+        "Braga": 1.39,
+        "Draw": 4.5
       },
-      "Winamax (DE)": {
-        "HamKam": 1.47,
-        "Kongsvinger": 4.7,
-        "Draw": 4.6
+      "Winamax (FR)": {
+        "Académico de Viseu": 6.5,
+        "Braga": 1.36,
+        "Draw": 4.4
+      },
+      "Nordic Bet": {
+        "Académico de Viseu": 7.3,
+        "Braga": 1.38,
+        "Draw": 4.55
+      },
+      "William Hill": {
+        "Académico de Viseu": 7.5,
+        "Braga": 1.4,
+        "Draw": 4.5
       },
       "Unibet (FR)": {
-        "HamKam": 1.4,
-        "Kongsvinger": 4.95,
-        "Draw": 4.3
+        "Académico de Viseu": 6.9,
+        "Braga": 1.34,
+        "Draw": 4.55
       },
-      "Betclic (FR)": {
-        "HamKam": 1.48,
-        "Kongsvinger": 4.75,
-        "Draw": 4.7
-      },
-      "PMU (FR)": {
-        "HamKam": 1.5,
-        "Kongsvinger": 4.7,
-        "Draw": 4.0
-      },
-      "LeoVegas (SE)": {
-        "HamKam": 1.57,
-        "Kongsvinger": 5.0,
-        "Draw": 4.25
-      },
-      "Unibet (SE)": {
-        "HamKam": 1.57,
-        "Kongsvinger": 5.0,
-        "Draw": 4.25
-      },
-      "Unibet (NL)": {
-        "HamKam": 1.57,
-        "Kongsvinger": 5.0,
-        "Draw": 4.25
-      },
-      "Marathon Bet": {
-        "HamKam": 1.53,
-        "Kongsvinger": 5.1,
-        "Draw": 4.45
-      },
-      "Winamax (FR)": {
-        "HamKam": 1.44,
-        "Kongsvinger": 4.4,
-        "Draw": 4.3
-      },
-      "BetOnline.ag": {
-        "HamKam": 1.54,
-        "Kongsvinger": 5.3,
-        "Draw": 4.75
-      }
-    },
-    "a05e3e42e31ae8552773d5590ecb1064:h2h": {
-      "Nordic Bet": {
-        "Kocaelispor": 5.6,
-        "Trabzonspor": 1.52,
-        "Draw": 4.07
-      },
-      "Winamax (FR)": {
-        "Kocaelispor": 4.8,
-        "Trabzonspor": 1.52,
-        "Draw": 3.8
-      },
-      "Marathon Bet": {
-        "Kocaelispor": 5.7,
-        "Trabzonspor": 1.52,
-        "Draw": 4.15
+      "888sport": {
+        "Académico de Viseu": 7.5,
+        "Braga": 1.4,
+        "Draw": 4.5
       },
       "Winamax (DE)": {
-        "Kocaelispor": 5.0,
-        "Trabzonspor": 1.54,
+        "Académico de Viseu": 6.75,
+        "Braga": 1.37,
+        "Draw": 4.6
+      },
+      "Betsson": {
+        "Académico de Viseu": 7.3,
+        "Braga": 1.38,
+        "Draw": 4.55
+      },
+      "Betclic (FR)": {
+        "Académico de Viseu": 6.75,
+        "Braga": 1.37,
+        "Draw": 4.5
+      },
+      "Unibet (NL)": {
+        "Académico de Viseu": 6.75,
+        "Braga": 1.36,
+        "Draw": 4.35
+      },
+      "LeoVegas (SE)": {
+        "Académico de Viseu": 6.75,
+        "Braga": 1.36,
+        "Draw": 4.35
+      },
+      "Unibet (SE)": {
+        "Académico de Viseu": 6.75,
+        "Braga": 1.36,
+        "Draw": 4.35
+      },
+      "PMU (FR)": {
+        "Académico de Viseu": 6.75,
+        "Braga": 1.34,
+        "Draw": 4.3
+      },
+      "GTbets": {
+        "Académico de Viseu": 7.39,
+        "Braga": 1.36,
+        "Draw": 4.58
+      },
+      "BetOnline.ag": {
+        "Académico de Viseu": 8.2,
+        "Braga": 1.36,
+        "Draw": 4.9
+      },
+      "Betfair": {
+        "Académico de Viseu": 9.0,
+        "Braga": 1.43,
+        "Draw": 5.1
+      },
+      "Coolbet": {
+        "Académico de Viseu": 7.75,
+        "Braga": 1.4,
+        "Draw": 4.75
+      },
+      "Matchbook": {
+        "Académico de Viseu": 9.2,
+        "Braga": 1.43,
+        "Draw": 5.1
+      }
+    },
+    "00cc5cae07361db47ecd7dc39ad0760c:h2h": {
+      "Pinnacle": {
+        "Arsenal U21": 5.01,
+        "Wycombe Wanderers": 1.45,
+        "Draw": 5.45
+      },
+      "William Hill": {
+        "Arsenal U21": 4.8,
+        "Wycombe Wanderers": 1.4,
+        "Draw": 4.6
+      },
+      "888sport": {
+        "Arsenal U21": 4.8,
+        "Wycombe Wanderers": 1.4,
+        "Draw": 4.6
+      },
+      "Marathon Bet": {
+        "Arsenal U21": 5.3,
+        "Wycombe Wanderers": 1.38,
+        "Draw": 4.9
+      },
+      "1xBet": {
+        "Arsenal U21": 5.5,
+        "Wycombe Wanderers": 1.39,
+        "Draw": 4.9
+      },
+      "Betfair": {
+        "Arsenal U21": 5.9,
+        "Wycombe Wanderers": 1.45,
+        "Draw": 5.5
+      },
+      "Matchbook": {
+        "Arsenal U21": 5.9,
+        "Wycombe Wanderers": 1.46,
+        "Draw": 5.5
+      }
+    },
+    "b01081dc6f5dbfcf36e6f81b4f18754a:h2h": {
+      "Marathon Bet": {
+        "Barnet": 4.2,
+        "Leicester City": 1.61,
+        "Draw": 3.86
+      },
+      "Pinnacle": {
+        "Barnet": 4.59,
+        "Leicester City": 1.61,
+        "Draw": 4.32
+      },
+      "1xBet": {
+        "Barnet": 4.29,
+        "Leicester City": 1.63,
+        "Draw": 3.86
+      },
+      "888sport": {
+        "Barnet": 4.2,
+        "Leicester City": 1.61,
+        "Draw": 3.8
+      },
+      "William Hill": {
+        "Barnet": 4.2,
+        "Leicester City": 1.62,
+        "Draw": 3.8
+      },
+      "Betfair": {
+        "Barnet": 4.8,
+        "Leicester City": 1.67,
+        "Draw": 4.7
+      },
+      "Unibet (SE)": {
+        "Barnet": 4.3,
+        "Leicester City": 1.57,
+        "Draw": 3.95
+      },
+      "Unibet (NL)": {
+        "Barnet": 4.3,
+        "Leicester City": 1.57,
+        "Draw": 3.95
+      },
+      "LeoVegas (SE)": {
+        "Barnet": 4.3,
+        "Leicester City": 1.57,
+        "Draw": 3.95
+      },
+      "Matchbook": {
+        "Barnet": 4.8,
+        "Leicester City": 1.65,
+        "Draw": 4.8
+      }
+    },
+    "229535b97d82b2a00b4964f930f65cc0:h2h": {
+      "Marathon Bet": {
+        "Blackpool": 3.38,
+        "Notts County": 1.88,
+        "Draw": 3.44
+      },
+      "Pinnacle": {
+        "Blackpool": 3.22,
+        "Notts County": 2.06,
+        "Draw": 3.62
+      },
+      "Betfair": {
+        "Blackpool": 3.3,
+        "Notts County": 2.1,
         "Draw": 3.95
       },
       "1xBet": {
-        "Kocaelispor": 5.94,
-        "Trabzonspor": 1.58,
-        "Draw": 4.33
-      },
-      "Betsson": {
-        "Kocaelispor": 5.65,
-        "Trabzonspor": 1.52,
-        "Draw": 4.1
-      },
-      "Unibet (FR)": {
-        "Kocaelispor": 4.95,
-        "Trabzonspor": 1.49,
-        "Draw": 3.9
-      },
-      "Betclic (FR)": {
-        "Kocaelispor": 5.0,
-        "Trabzonspor": 1.54,
-        "Draw": 3.95
+        "Blackpool": 3.46,
+        "Notts County": 1.9,
+        "Draw": 3.44
       },
       "888sport": {
-        "Kocaelispor": 5.0,
-        "Trabzonspor": 1.53,
-        "Draw": 3.9
-      },
-      "Betfair": {
-        "Kocaelispor": 6.4,
-        "Trabzonspor": 1.62,
-        "Draw": 4.3
+        "Blackpool": 3.3,
+        "Notts County": 1.95,
+        "Draw": 3.2
       },
       "William Hill": {
-        "Kocaelispor": 5.0,
-        "Trabzonspor": 1.55,
-        "Draw": 3.9
-      },
-      "Tipico": {
-        "Kocaelispor": 6.0,
-        "Trabzonspor": 1.5,
-        "Draw": 4.2
-      },
-      "Pinnacle": {
-        "Kocaelispor": 5.91,
-        "Trabzonspor": 1.57,
-        "Draw": 4.39
-      },
-      "LeoVegas (SE)": {
-        "Kocaelispor": 5.3,
-        "Trabzonspor": 1.5,
-        "Draw": 3.95
+        "Blackpool": 3.3,
+        "Notts County": 1.95,
+        "Draw": 3.2
       },
       "Unibet (NL)": {
-        "Kocaelispor": 5.6,
-        "Trabzonspor": 1.55,
-        "Draw": 4.1
-      },
-      "PMU (FR)": {
-        "Kocaelispor": 5.2,
-        "Trabzonspor": 1.47,
-        "Draw": 3.85
+        "Blackpool": 3.3,
+        "Notts County": 1.85,
+        "Draw": 3.65
       },
       "Unibet (SE)": {
-        "Kocaelispor": 5.6,
-        "Trabzonspor": 1.55,
-        "Draw": 4.1
+        "Blackpool": 3.3,
+        "Notts County": 1.85,
+        "Draw": 3.65
       },
-      "GTbets": {
-        "Kocaelispor": 5.4,
-        "Trabzonspor": 1.58,
-        "Draw": 4.07
-      },
-      "BetOnline.ag": {
-        "Kocaelispor": 5.5,
-        "Trabzonspor": 1.57,
-        "Draw": 4.3
-      },
-      "Codere (IT)": {
-        "Kocaelispor": 5.4,
-        "Trabzonspor": 1.59,
-        "Draw": 3.95
-      },
-      "Coolbet": {
-        "Kocaelispor": 5.75,
-        "Trabzonspor": 1.55,
-        "Draw": 4.3
+      "LeoVegas (SE)": {
+        "Blackpool": 3.3,
+        "Notts County": 1.85,
+        "Draw": 3.65
       },
       "Matchbook": {
-        "Kocaelispor": 6.4,
-        "Trabzonspor": 1.62,
-        "Draw": 4.3
+        "Blackpool": 3.3,
+        "Notts County": 2.1,
+        "Draw": 4.0
       }
     }
   },
@@ -4955,8 +4885,43 @@
       "confidence": 58,
       "alert_type": "value",
       "alerted_at": "2026-12-20T19:58:09.564765+00:00"
+    },
+    {
+      "state_key": "00cc5cae07361db47ecd7dc39ad0760c:h2h",
+      "event_id": "00cc5cae07361db47ecd7dc39ad0760c",
+      "sport_key": "soccer",
+      "competition": "EFL Trophy",
+      "home_team": "Wycombe Wanderers",
+      "away_team": "Arsenal U21",
+      "commence_time": "2026-12-22T19:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Arsenal U21",
+      "odds_at_alert": 5.9,
+      "stake_pct": 2.0,
+      "confidence": 10,
+      "alert_type": "value",
+      "alerted_at": "2026-12-21T22:58:10.336610+00:00"
+    },
+    {
+      "state_key": "00cc5cae07361db47ecd7dc39ad0760c:h2h",
+      "event_id": "00cc5cae07361db47ecd7dc39ad0760c",
+      "sport_key": "soccer",
+      "competition": "EFL Trophy",
+      "home_team": "Wycombe Wanderers",
+      "away_team": "Arsenal U21",
+      "commence_time": "2026-12-22T19:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Arsenal U21",
+      "odds_at_alert": 5.9,
+      "stake_pct": 2.0,
+      "confidence": 10,
+      "alert_type": "value",
+      "alerted_at": "2026-12-21T22:58:10.730332+00:00"
     }
   ],
   "results_history": [],
-  "value_alerted": []
+  "value_alerted": [
+    "00cc5cae07361db47ecd7dc39ad0760c:h2h|Betfair|Arsenal U21",
+    "00cc5cae07361db47ecd7dc39ad0760c:h2h|Matchbook|Arsenal U21"
+  ]
 }
