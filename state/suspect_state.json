@@ -1,164 +1,5 @@
 {
   "snapshots": {
-    "d9943029b276cfb7ffcd29cc76e6b1d3:h2h": {
-      "Unibet (NL)": {
-        "Leyton Orient": 5.25,
-        "Mansfield Town": 5.1,
-        "Draw": 1.38
-      },
-      "LeoVegas (SE)": {
-        "Leyton Orient": 4.9,
-        "Mansfield Town": 4.8,
-        "Draw": 1.3
-      },
-      "Unibet (SE)": {
-        "Leyton Orient": 5.75,
-        "Mansfield Town": 4.6,
-        "Draw": 1.41
-      },
-      "Coolbet": {
-        "Leyton Orient": 6.5,
-        "Mansfield Town": 5.0,
-        "Draw": 1.4
-      },
-      "Pinnacle": {
-        "Leyton Orient": 5.0,
-        "Mansfield Town": 4.42,
-        "Draw": 1.56
-      },
-      "Marathon Bet": {
-        "Leyton Orient": 5.8,
-        "Mansfield Town": 4.55,
-        "Draw": 1.38
-      },
-      "888sport": {
-        "Leyton Orient": 5.5,
-        "Mansfield Town": 4.8,
-        "Draw": 1.4
-      },
-      "William Hill": {
-        "Leyton Orient": 4.8,
-        "Mansfield Town": 4.33,
-        "Draw": 1.5
-      },
-      "Matchbook": {
-        "Leyton Orient": 7.0,
-        "Mansfield Town": 5.5,
-        "Draw": 1.44
-      },
-      "Tipico": {
-        "Leyton Orient": 5.5,
-        "Mansfield Town": 4.7,
-        "Draw": 1.4
-      },
-      "Betfair": {
-        "Leyton Orient": 6.0,
-        "Mansfield Town": 4.8,
-        "Draw": 1.58
-      },
-      "Nordic Bet": {
-        "Leyton Orient": 5.8,
-        "Mansfield Town": 4.85,
-        "Draw": 1.36
-      },
-      "Betsson": {
-        "Leyton Orient": 5.35,
-        "Mansfield Town": 4.6,
-        "Draw": 1.39
-      }
-    },
-    "4f1841a9aef77583f8479fb1c91b014b:h2h": {
-      "Pinnacle": {
-        "Estoril": 14.03,
-        "Sporting Lisbon": 1.24,
-        "Draw": 5.33
-      },
-      "Winamax (FR)": {
-        "Estoril": 7.25,
-        "Sporting Lisbon": 1.36,
-        "Draw": 3.85
-      },
-      "Betsson": {
-        "Estoril": 7.7,
-        "Sporting Lisbon": 1.38,
-        "Draw": 4.1
-      },
-      "Nordic Bet": {
-        "Estoril": 7.7,
-        "Sporting Lisbon": 1.38,
-        "Draw": 4.1
-      },
-      "William Hill": {
-        "Estoril": 7.5,
-        "Sporting Lisbon": 1.3,
-        "Draw": 5.0
-      },
-      "Unibet (FR)": {
-        "Estoril": 7.5,
-        "Sporting Lisbon": 1.3,
-        "Draw": 3.9
-      },
-      "Tipico": {
-        "Estoril": 8.0,
-        "Sporting Lisbon": 1.35,
-        "Draw": 4.5
-      },
-      "Winamax (DE)": {
-        "Estoril": 7.5,
-        "Sporting Lisbon": 1.4,
-        "Draw": 4.0
-      },
-      "Marathon Bet": {
-        "Estoril": 8.1,
-        "Sporting Lisbon": 1.33,
-        "Draw": 4.3
-      },
-      "888sport": {
-        "Estoril": 7.5,
-        "Sporting Lisbon": 1.3,
-        "Draw": 5.0
-      },
-      "Betclic (FR)": {
-        "Estoril": 8.25,
-        "Sporting Lisbon": 1.37,
-        "Draw": 4.15
-      },
-      "Unibet (NL)": {
-        "Estoril": 9.5,
-        "Sporting Lisbon": 1.33,
-        "Draw": 4.5
-      },
-      "LeoVegas (SE)": {
-        "Estoril": 8.5,
-        "Sporting Lisbon": 1.26,
-        "Draw": 4.25
-      },
-      "Unibet (SE)": {
-        "Estoril": 9.5,
-        "Sporting Lisbon": 1.33,
-        "Draw": 4.5
-      },
-      "PMU (FR)": {
-        "Estoril": 8.5,
-        "Sporting Lisbon": 1.24,
-        "Draw": 4.2
-      },
-      "Betfair": {
-        "Estoril": 12.0,
-        "Sporting Lisbon": 1.37,
-        "Draw": 5.2
-      },
-      "Coolbet": {
-        "Estoril": 9.0,
-        "Sporting Lisbon": 1.4,
-        "Draw": 4.65
-      },
-      "Matchbook": {
-        "Estoril": 10.5,
-        "Sporting Lisbon": 1.41,
-        "Draw": 5.0
-      }
-    },
     "cfbfb43e7ffde821b9f5377284a52e5b:h2h": {
       "Unibet (NL)": {
         "AEK Athens": 4.3,
@@ -166,9 +7,9 @@
         "Draw": 3.55
       },
       "888sport": {
-        "AEK Athens": 3.9,
+        "AEK Athens": 3.8,
         "Olympiakos Piraeus": 1.85,
-        "Draw": 3.3
+        "Draw": 3.4
       },
       "1xBet": {
         "AEK Athens": 3.97,
@@ -183,22 +24,17 @@
       "Unibet (FR)": {
         "AEK Athens": 3.8,
         "Olympiakos Piraeus": 1.8,
-        "Draw": 3.4
+        "Draw": 3.45
       },
       "Nordic Bet": {
         "AEK Athens": 3.85,
         "Olympiakos Piraeus": 1.85,
         "Draw": 3.45
       },
-      "Betsson": {
-        "AEK Athens": 3.95,
-        "Olympiakos Piraeus": 1.9,
-        "Draw": 3.6
-      },
       "William Hill": {
-        "AEK Athens": 3.9,
+        "AEK Athens": 3.8,
         "Olympiakos Piraeus": 1.85,
-        "Draw": 3.3
+        "Draw": 3.4
       },
       "LeoVegas (SE)": {
         "AEK Athens": 4.1,
@@ -211,7 +47,7 @@
         "Draw": 3.25
       },
       "Winamax (DE)": {
-        "AEK Athens": 3.85,
+        "AEK Athens": 3.8,
         "Olympiakos Piraeus": 1.82,
         "Draw": 3.45
       },
@@ -226,14 +62,14 @@
         "Draw": 3.55
       },
       "Betclic (FR)": {
-        "AEK Athens": 3.85,
-        "Olympiakos Piraeus": 1.69,
-        "Draw": 3.45
+        "AEK Athens": 4.0,
+        "Olympiakos Piraeus": 1.67,
+        "Draw": 3.42
       },
       "BetOnline.ag": {
-        "AEK Athens": 4.0,
-        "Olympiakos Piraeus": 1.85,
-        "Draw": 3.65
+        "AEK Athens": 4.3,
+        "Olympiakos Piraeus": 1.83,
+        "Draw": 3.72
       },
       "Codere (IT)": {
         "AEK Athens": 3.8,
@@ -241,18 +77,18 @@
         "Draw": 3.4
       },
       "Pinnacle": {
-        "AEK Athens": 4.17,
-        "Olympiakos Piraeus": 1.85,
-        "Draw": 3.81
+        "AEK Athens": 4.34,
+        "Olympiakos Piraeus": 1.83,
+        "Draw": 3.72
       },
       "Betfair": {
-        "AEK Athens": 4.3,
-        "Olympiakos Piraeus": 1.93,
-        "Draw": 3.75
+        "AEK Athens": 4.4,
+        "Olympiakos Piraeus": 1.88,
+        "Draw": 3.8
       },
       "Tipico": {
-        "AEK Athens": 4.2,
-        "Olympiakos Piraeus": 1.72,
+        "AEK Athens": 4.3,
+        "Olympiakos Piraeus": 1.7,
         "Draw": 3.6
       }
     },
@@ -292,11 +128,6 @@
         "Western Sydney Wanderers": 1.67,
         "Draw": 4.0
       },
-      "Betsson": {
-        "Newcastle Jets FC": 4.4,
-        "Western Sydney Wanderers": 1.6,
-        "Draw": 4.3
-      },
       "Nordic Bet": {
         "Newcastle Jets FC": 4.4,
         "Western Sydney Wanderers": 1.6,
@@ -330,7 +161,7 @@
       "Betfair": {
         "Newcastle Jets FC": 4.6,
         "Western Sydney Wanderers": 1.71,
-        "Draw": 4.7
+        "Draw": 4.8
       },
       "Coolbet": {
         "Newcastle Jets FC": 4.3,
@@ -346,6 +177,235 @@
         "Newcastle Jets FC": 4.2,
         "Western Sydney Wanderers": 1.66,
         "Draw": 4.2
+      }
+    },
+    "9b2b8f1670af8c1e03edf1e9f5e2e2f7:h2h": {
+      "Winamax (DE)": {
+        "Aston Villa": 2.15,
+        "Leeds United": 3.1,
+        "Draw": 3.5
+      },
+      "Winamax (FR)": {
+        "Aston Villa": 2.1,
+        "Leeds United": 3.0,
+        "Draw": 3.4
+      },
+      "1xBet": {
+        "Aston Villa": 2.31,
+        "Leeds United": 3.31,
+        "Draw": 3.57
+      },
+      "Marathon Bet": {
+        "Aston Villa": 2.25,
+        "Leeds United": 3.22,
+        "Draw": 3.48
+      },
+      "888sport": {
+        "Aston Villa": 2.2,
+        "Leeds United": 3.1,
+        "Draw": 3.3
+      },
+      "William Hill": {
+        "Aston Villa": 2.25,
+        "Leeds United": 3.1,
+        "Draw": 3.3
+      },
+      "Unibet (FR)": {
+        "Aston Villa": 2.1,
+        "Leeds United": 3.0,
+        "Draw": 3.3
+      },
+      "MyBookie.ag": {
+        "Aston Villa": 2.16,
+        "Leeds United": 3.14,
+        "Draw": 3.36
+      },
+      "Betclic (FR)": {
+        "Aston Villa": 2.08,
+        "Leeds United": 3.12,
+        "Draw": 3.33
+      },
+      "Betfair": {
+        "Aston Villa": 2.28,
+        "Leeds United": 3.5,
+        "Draw": 3.5
+      },
+      "Tipico": {
+        "Aston Villa": 2.15,
+        "Leeds United": 3.4,
+        "Draw": 3.3
+      },
+      "Pinnacle": {
+        "Aston Villa": 2.21,
+        "Leeds United": 3.36,
+        "Draw": 3.55
+      },
+      "Unibet (NL)": {
+        "Aston Villa": 2.28,
+        "Leeds United": 3.35,
+        "Draw": 3.5
+      },
+      "PMU (FR)": {
+        "Aston Villa": 2.08,
+        "Leeds United": 3.0,
+        "Draw": 3.15
+      },
+      "Unibet (SE)": {
+        "Aston Villa": 2.28,
+        "Leeds United": 3.35,
+        "Draw": 3.5
+      },
+      "LeoVegas (SE)": {
+        "Aston Villa": 2.2,
+        "Leeds United": 3.25,
+        "Draw": 3.4
+      },
+      "Nordic Bet": {
+        "Aston Villa": 2.15,
+        "Leeds United": 3.35,
+        "Draw": 3.4
+      },
+      "Matchbook": {
+        "Aston Villa": 2.28,
+        "Leeds United": 3.5,
+        "Draw": 3.5
+      },
+      "BetOnline.ag": {
+        "Aston Villa": 2.22,
+        "Leeds United": 3.32,
+        "Draw": 3.52
+      },
+      "Codere (IT)": {
+        "Aston Villa": 2.18,
+        "Leeds United": 3.2,
+        "Draw": 3.45
+      },
+      "GTbets": {
+        "Aston Villa": 2.2,
+        "Leeds United": 3.2,
+        "Draw": 3.47
+      },
+      "Everygame": {
+        "Aston Villa": 2.1,
+        "Leeds United": 3.15,
+        "Draw": 3.35
+      },
+      "Coolbet": {
+        "Aston Villa": 2.21,
+        "Leeds United": 3.4,
+        "Draw": 3.41
+      },
+      "BetAnything": {
+        "Aston Villa": 2.22,
+        "Leeds United": 3.32,
+        "Draw": 3.52
+      }
+    },
+    "a85c893b7b5227423127b9fdfaa08c8c:h2h": {
+      "LeoVegas (SE)": {
+        "Bolton Wanderers": 2.35,
+        "Burnley": 2.95,
+        "Draw": 3.7
+      },
+      "Unibet (SE)": {
+        "Bolton Wanderers": 2.28,
+        "Burnley": 2.85,
+        "Draw": 3.55
+      },
+      "PMU (FR)": {
+        "Bolton Wanderers": 2.17,
+        "Burnley": 2.7,
+        "Draw": 3.35
+      },
+      "Unibet (NL)": {
+        "Bolton Wanderers": 2.23,
+        "Burnley": 2.8,
+        "Draw": 3.45
+      },
+      "Unibet (FR)": {
+        "Bolton Wanderers": 2.0,
+        "Burnley": 2.8,
+        "Draw": 3.45
+      },
+      "Betclic (FR)": {
+        "Bolton Wanderers": 2.08,
+        "Burnley": 2.75,
+        "Draw": 3.4
+      },
+      "Codere (IT)": {
+        "Bolton Wanderers": 2.22,
+        "Burnley": 2.95,
+        "Draw": 3.7
+      },
+      "Winamax (FR)": {
+        "Bolton Wanderers": 1.96,
+        "Burnley": 2.6,
+        "Draw": 3.45
+      },
+      "Winamax (DE)": {
+        "Bolton Wanderers": 2.0,
+        "Burnley": 2.75,
+        "Draw": 3.6
+      },
+      "Nordic Bet": {
+        "Bolton Wanderers": 2.21,
+        "Burnley": 3.04,
+        "Draw": 3.61
+      },
+      "1xBet": {
+        "Bolton Wanderers": 2.21,
+        "Burnley": 2.96,
+        "Draw": 3.58
+      },
+      "Pinnacle": {
+        "Bolton Wanderers": 2.25,
+        "Burnley": 2.99,
+        "Draw": 3.7
+      },
+      "Betfair": {
+        "Bolton Wanderers": 2.38,
+        "Burnley": 3.05,
+        "Draw": 3.8
+      },
+      "Marathon Bet": {
+        "Bolton Wanderers": 2.19,
+        "Burnley": 2.95,
+        "Draw": 3.58
+      },
+      "888sport": {
+        "Bolton Wanderers": 2.2,
+        "Burnley": 3.0,
+        "Draw": 3.5
+      },
+      "William Hill": {
+        "Bolton Wanderers": 2.2,
+        "Burnley": 3.0,
+        "Draw": 3.5
+      },
+      "BetOnline.ag": {
+        "Bolton Wanderers": 2.25,
+        "Burnley": 3.0,
+        "Draw": 3.66
+      },
+      "GTbets": {
+        "Bolton Wanderers": 2.32,
+        "Burnley": 2.87,
+        "Draw": 3.57
+      },
+      "Matchbook": {
+        "Bolton Wanderers": 2.34,
+        "Burnley": 3.05,
+        "Draw": 3.8
+      },
+      "Tipico": {
+        "Bolton Wanderers": 2.1,
+        "Burnley": 3.0,
+        "Draw": 3.5
+      },
+      "Coolbet": {
+        "Bolton Wanderers": 2.25,
+        "Burnley": 2.95,
+        "Draw": 3.6
       }
     }
   },
@@ -4945,18 +5005,5 @@
     }
   ],
   "results_history": [],
-  "value_alerted": [
-    "4f1841a9aef77583f8479fb1c91b014b:h2h|Coolbet|Sporting Lisbon",
-    "4f1841a9aef77583f8479fb1c91b014b:h2h|Matchbook|Sporting Lisbon",
-    "4f1841a9aef77583f8479fb1c91b014b:h2h|Winamax (DE)|Sporting Lisbon",
-    "d9943029b276cfb7ffcd29cc76e6b1d3:h2h|Betfair|Leyton Orient",
-    "d9943029b276cfb7ffcd29cc76e6b1d3:h2h|Coolbet|Leyton Orient",
-    "d9943029b276cfb7ffcd29cc76e6b1d3:h2h|Coolbet|Mansfield Town",
-    "d9943029b276cfb7ffcd29cc76e6b1d3:h2h|Marathon Bet|Leyton Orient",
-    "d9943029b276cfb7ffcd29cc76e6b1d3:h2h|Matchbook|Leyton Orient",
-    "d9943029b276cfb7ffcd29cc76e6b1d3:h2h|Matchbook|Mansfield Town",
-    "d9943029b276cfb7ffcd29cc76e6b1d3:h2h|Nordic Bet|Leyton Orient",
-    "d9943029b276cfb7ffcd29cc76e6b1d3:h2h|Unibet (NL)|Mansfield Town",
-    "d9943029b276cfb7ffcd29cc76e6b1d3:h2h|Unibet (SE)|Leyton Orient"
-  ]
+  "value_alerted": []
 }
