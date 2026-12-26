@@ -1,326 +1,396 @@
 {
   "snapshots": {
-    "7293a091d976ef1067669bffde13cd7a:h2h": {
-      "Unibet (SE)": {
-        "Leuven": 3.3,
-        "Westerlo": 4.3,
-        "Draw": 1.83
-      },
-      "Unibet (NL)": {
-        "Leuven": 3.25,
-        "Westerlo": 4.35,
-        "Draw": 1.83
-      },
-      "LeoVegas (SE)": {
-        "Leuven": 3.1,
-        "Westerlo": 4.0,
-        "Draw": 1.73
-      },
-      "PMU (FR)": {
-        "Leuven": 3.05,
-        "Westerlo": 3.95,
-        "Draw": 1.7
-      },
-      "Unibet (FR)": {
-        "Leuven": 3.1,
-        "Westerlo": 4.25,
-        "Draw": 1.65
-      },
-      "Betclic (FR)": {
-        "Leuven": 3.05,
-        "Westerlo": 4.3,
-        "Draw": 1.72
-      },
-      "Nordic Bet": {
-        "Leuven": 3.3,
-        "Westerlo": 4.85,
-        "Draw": 1.68
+    "d6960161dbdfe13d4b295d973309d569:h2h": {
+      "Pinnacle": {
+        "Auckland FC": 3.57,
+        "Melbourne City": 2.09,
+        "Draw": 3.67
       },
       "Winamax (FR)": {
-        "Leuven": 3.1,
-        "Westerlo": 4.2,
-        "Draw": 1.7
-      },
-      "Winamax (DE)": {
-        "Leuven": 3.2,
-        "Westerlo": 4.5,
-        "Draw": 1.74
-      },
-      "Betfair": {
-        "Leuven": 3.65,
-        "Westerlo": 5.3,
-        "Draw": 1.83
-      },
-      "Pinnacle": {
-        "Leuven": 2.94,
-        "Westerlo": 4.74,
-        "Draw": 1.97
-      },
-      "Marathon Bet": {
-        "Leuven": 3.35,
-        "Westerlo": 4.75,
-        "Draw": 1.76
-      },
-      "888sport": {
-        "Leuven": 3.1,
-        "Westerlo": 4.6,
-        "Draw": 1.75
-      },
-      "William Hill": {
-        "Leuven": 3.1,
-        "Westerlo": 4.6,
-        "Draw": 1.75
-      },
-      "Tipico": {
-        "Leuven": 3.2,
-        "Westerlo": 5.2,
-        "Draw": 1.7
-      },
-      "Coolbet": {
-        "Leuven": 3.5,
-        "Westerlo": 5.0,
-        "Draw": 1.8
-      },
-      "Matchbook": {
-        "Leuven": 3.8,
-        "Westerlo": 4.9,
-        "Draw": 1.84
-      }
-    },
-    "680ffa7384c1137e4ff2049506e55af2:h2h": {
-      "Pinnacle": {
-        "Hull City": 18.72,
-        "Liverpool": 1.21,
-        "Draw": 5.89
-      },
-      "888sport": {
-        "Hull City": 15.0,
-        "Liverpool": 1.2,
-        "Draw": 5.5
-      },
-      "Marathon Bet": {
-        "Hull City": 19.0,
-        "Liverpool": 1.19,
-        "Draw": 6.15
-      },
-      "Winamax (DE)": {
-        "Hull City": 17.0,
-        "Liverpool": 1.2,
-        "Draw": 5.4
-      },
-      "William Hill": {
-        "Hull City": 17.0,
-        "Liverpool": 1.2,
-        "Draw": 5.5
-      },
-      "Winamax (FR)": {
-        "Hull City": 16.0,
-        "Liverpool": 1.18,
-        "Draw": 5.2
-      },
-      "Unibet (FR)": {
-        "Hull City": 14.0,
-        "Liverpool": 1.17,
-        "Draw": 4.75
-      },
-      "MyBookie.ag": {
-        "Hull City": 16.0,
-        "Liverpool": 1.2,
-        "Draw": 5.5
-      },
-      "Tipico": {
-        "Hull City": 18.0,
-        "Liverpool": 1.2,
-        "Draw": 5.0
-      },
-      "Betclic (FR)": {
-        "Hull City": 20.0,
-        "Liverpool": 1.17,
-        "Draw": 5.75
-      },
-      "Betfair": {
-        "Hull City": 24.0,
-        "Liverpool": 1.24,
-        "Draw": 6.2
-      },
-      "Unibet (NL)": {
-        "Hull City": 17.0,
-        "Liverpool": 1.2,
-        "Draw": 5.6
-      },
-      "Unibet (SE)": {
-        "Hull City": 17.0,
-        "Liverpool": 1.2,
-        "Draw": 5.6
-      },
-      "PMU (FR)": {
-        "Hull City": 15.0,
-        "Liverpool": 1.12,
-        "Draw": 5.1
-      },
-      "LeoVegas (SE)": {
-        "Hull City": 17.0,
-        "Liverpool": 1.2,
-        "Draw": 5.6
-      },
-      "Nordic Bet": {
-        "Hull City": 17.5,
-        "Liverpool": 1.18,
-        "Draw": 5.35
-      },
-      "Matchbook": {
-        "Hull City": 24.0,
-        "Liverpool": 1.24,
-        "Draw": 6.0
-      },
-      "Coolbet": {
-        "Hull City": 20.0,
-        "Liverpool": 1.22,
-        "Draw": 6.0
-      }
-    },
-    "f5d0874606c7b1c0bcdac98381ad518c:h2h": {
-      "Nordic Bet": {
-        "Kilmarnock": 46.0,
-        "Rangers": 1.01,
-        "Draw": 15.0
-      },
-      "William Hill": {
-        "Kilmarnock": 91.0,
-        "Rangers": 1.02,
-        "Draw": 26.0
-      },
-      "Unibet (FR)": {
-        "Kilmarnock": 40.0,
-        "Rangers": 1.01,
-        "Draw": 18.0
-      },
-      "888sport": {
-        "Kilmarnock": 91.0,
-        "Rangers": 1.01,
-        "Draw": 26.0
-      },
-      "Unibet (SE)": {
-        "Kilmarnock": 76.0,
-        "Rangers": 1.02,
-        "Draw": 20.0
-      },
-      "Betfair": {
-        "Kilmarnock": 100.0,
-        "Rangers": 1.03,
-        "Draw": 34.0
-      },
-      "Coolbet": {
-        "Kilmarnock": 50.0,
-        "Rangers": 1.01,
-        "Draw": 16.0
-      },
-      "Matchbook": {
-        "Kilmarnock": 280.0,
-        "Rangers": 1.03,
-        "Draw": 34.0
-      }
-    },
-    "4366dcf13c80682ab065f489f284e0a0:h2h": {
-      "Unibet (SE)": {
-        "RAAL La Louvière": 2.8,
-        "SK Beveren": 2.38,
+        "Auckland FC": 3.1,
+        "Melbourne City": 1.9,
         "Draw": 3.35
       },
-      "LeoVegas (SE)": {
-        "RAAL La Louvière": 2.7,
-        "SK Beveren": 2.3,
-        "Draw": 3.2
-      },
-      "Unibet (NL)": {
-        "RAAL La Louvière": 2.75,
-        "SK Beveren": 2.33,
-        "Draw": 3.25
-      },
-      "PMU (FR)": {
-        "RAAL La Louvière": 2.65,
-        "SK Beveren": 2.28,
-        "Draw": 3.2
-      },
-      "Nordic Bet": {
-        "RAAL La Louvière": 2.82,
-        "SK Beveren": 2.4,
-        "Draw": 3.35
-      },
-      "Unibet (FR)": {
-        "RAAL La Louvière": 2.7,
-        "SK Beveren": 2.15,
-        "Draw": 3.3
-      },
-      "Betclic (FR)": {
-        "RAAL La Louvière": 2.75,
-        "SK Beveren": 2.28,
-        "Draw": 3.33
-      },
-      "Pinnacle": {
-        "RAAL La Louvière": 2.98,
-        "SK Beveren": 2.44,
-        "Draw": 3.49
-      },
-      "1xBet": {
-        "RAAL La Louvière": 2.9,
-        "SK Beveren": 2.4,
-        "Draw": 3.49
-      },
-      "Winamax (DE)": {
-        "RAAL La Louvière": 2.65,
-        "SK Beveren": 2.25,
-        "Draw": 3.4
-      },
-      "Winamax (FR)": {
-        "RAAL La Louvière": 2.6,
-        "SK Beveren": 2.25,
-        "Draw": 3.3
-      },
-      "Betfair": {
-        "RAAL La Louvière": 3.0,
-        "SK Beveren": 2.48,
-        "Draw": 3.65
-      },
       "Marathon Bet": {
-        "RAAL La Louvière": 2.83,
-        "SK Beveren": 2.34,
-        "Draw": 3.4
+        "Auckland FC": 3.44,
+        "Melbourne City": 1.99,
+        "Draw": 3.54
       },
       "888sport": {
-        "RAAL La Louvière": 2.8,
-        "SK Beveren": 2.38,
-        "Draw": 3.25
+        "Auckland FC": 3.4,
+        "Melbourne City": 2.0,
+        "Draw": 3.4
       },
-      "William Hill": {
-        "RAAL La Louvière": 2.8,
-        "SK Beveren": 2.38,
-        "Draw": 3.25
+      "Unibet (FR)": {
+        "Auckland FC": 3.3,
+        "Melbourne City": 1.86,
+        "Draw": 3.4
       },
-      "Tipico": {
-        "RAAL La Louvière": 2.95,
-        "SK Beveren": 2.25,
+      "Winamax (DE)": {
+        "Auckland FC": 3.25,
+        "Melbourne City": 1.96,
         "Draw": 3.5
       },
-      "Coolbet": {
-        "RAAL La Louvière": 2.85,
-        "SK Beveren": 2.35,
+      "William Hill": {
+        "Auckland FC": 3.4,
+        "Melbourne City": 2.0,
         "Draw": 3.4
+      },
+      "Nordic Bet": {
+        "Auckland FC": 3.45,
+        "Melbourne City": 2.02,
+        "Draw": 3.4
+      },
+      "Betsson": {
+        "Auckland FC": 3.45,
+        "Melbourne City": 2.02,
+        "Draw": 3.4
+      },
+      "Betfair": {
+        "Auckland FC": 3.7,
+        "Melbourne City": 2.12,
+        "Draw": 3.75
+      },
+      "LeoVegas (SE)": {
+        "Auckland FC": 3.45,
+        "Melbourne City": 1.96,
+        "Draw": 3.4
+      },
+      "Unibet (SE)": {
+        "Auckland FC": 3.5,
+        "Melbourne City": 1.97,
+        "Draw": 3.4
+      },
+      "Unibet (NL)": {
+        "Auckland FC": 3.5,
+        "Melbourne City": 1.97,
+        "Draw": 3.4
+      },
+      "PMU (FR)": {
+        "Auckland FC": 3.35,
+        "Melbourne City": 1.91,
+        "Draw": 3.25
       },
       "BetOnline.ag": {
-        "RAAL La Louvière": 2.89,
-        "SK Beveren": 2.45,
-        "Draw": 3.5
+        "Auckland FC": 3.56,
+        "Melbourne City": 2.08,
+        "Draw": 3.66
+      },
+      "GTbets": {
+        "Auckland FC": 3.48,
+        "Melbourne City": 2.01,
+        "Draw": 3.63
+      },
+      "Coolbet": {
+        "Auckland FC": 3.5,
+        "Melbourne City": 2.05,
+        "Draw": 3.6
+      },
+      "Codere (IT)": {
+        "Auckland FC": 3.5,
+        "Melbourne City": 2.04,
+        "Draw": 3.45
       },
       "Matchbook": {
-        "RAAL La Louvière": 3.05,
-        "SK Beveren": 2.5,
+        "Auckland FC": 3.6,
+        "Melbourne City": 2.1,
         "Draw": 3.65
+      }
+    },
+    "6dc50633a91ddbbf7646d0bad51ef962:h2h": {
+      "Unibet (FR)": {
+        "Adelaide United": 1.62,
+        "Central Coast Mariners": 3.6,
+        "Draw": 4.1
       },
-      "BetAnything": {
-        "RAAL La Louvière": 2.85,
-        "SK Beveren": 2.35,
-        "Draw": 3.4
+      "LeoVegas (SE)": {
+        "Adelaide United": 1.67,
+        "Central Coast Mariners": 4.2,
+        "Draw": 4.0
+      },
+      "Nordic Bet": {
+        "Adelaide United": 1.72,
+        "Central Coast Mariners": 3.95,
+        "Draw": 4.05
+      },
+      "PMU (FR)": {
+        "Adelaide United": 1.62,
+        "Central Coast Mariners": 4.0,
+        "Draw": 3.85
+      },
+      "888sport": {
+        "Adelaide United": 1.73,
+        "Central Coast Mariners": 3.8,
+        "Draw": 4.0
+      },
+      "Marathon Bet": {
+        "Adelaide United": 1.71,
+        "Central Coast Mariners": 4.0,
+        "Draw": 4.15
+      },
+      "Unibet (SE)": {
+        "Adelaide United": 1.68,
+        "Central Coast Mariners": 4.2,
+        "Draw": 4.0
+      },
+      "Winamax (FR)": {
+        "Adelaide United": 1.62,
+        "Central Coast Mariners": 3.25,
+        "Draw": 4.0
+      },
+      "Betsson": {
+        "Adelaide United": 1.72,
+        "Central Coast Mariners": 3.95,
+        "Draw": 4.05
+      },
+      "Winamax (DE)": {
+        "Adelaide United": 1.68,
+        "Central Coast Mariners": 3.4,
+        "Draw": 4.2
+      },
+      "Unibet (NL)": {
+        "Adelaide United": 1.68,
+        "Central Coast Mariners": 4.2,
+        "Draw": 4.0
+      },
+      "William Hill": {
+        "Adelaide United": 1.73,
+        "Central Coast Mariners": 3.8,
+        "Draw": 4.0
+      },
+      "GTbets": {
+        "Adelaide United": 1.74,
+        "Central Coast Mariners": 3.95,
+        "Draw": 4.33
+      },
+      "Codere (IT)": {
+        "Adelaide United": 1.76,
+        "Central Coast Mariners": 3.85,
+        "Draw": 4.1
+      },
+      "Pinnacle": {
+        "Adelaide United": 1.81,
+        "Central Coast Mariners": 3.86,
+        "Draw": 4.48
+      },
+      "Betfair": {
+        "Adelaide United": 1.84,
+        "Central Coast Mariners": 4.0,
+        "Draw": 4.5
+      },
+      "Coolbet": {
+        "Adelaide United": 1.75,
+        "Central Coast Mariners": 4.0,
+        "Draw": 4.3
+      },
+      "BetOnline.ag": {
+        "Adelaide United": 1.81,
+        "Central Coast Mariners": 3.86,
+        "Draw": 4.47
+      },
+      "Matchbook": {
+        "Adelaide United": 1.81,
+        "Central Coast Mariners": 3.95,
+        "Draw": 4.4
+      }
+    },
+    "32a32463c9642d094b2b9904ac953a75:h2h": {
+      "LeoVegas (SE)": {
+        "Modena": 2.14,
+        "Palermo": 2.95,
+        "Draw": 3.15
+      },
+      "Unibet (NL)": {
+        "Modena": 2.23,
+        "Palermo": 3.1,
+        "Draw": 3.3
+      },
+      "Nordic Bet": {
+        "Modena": 2.25,
+        "Palermo": 3.05,
+        "Draw": 3.15
+      },
+      "Unibet (SE)": {
+        "Modena": 2.23,
+        "Palermo": 3.1,
+        "Draw": 3.3
+      },
+      "Unibet (FR)": {
+        "Modena": 2.05,
+        "Palermo": 2.95,
+        "Draw": 3.1
+      },
+      "PMU (FR)": {
+        "Modena": 2.05,
+        "Palermo": 2.85,
+        "Draw": 3.0
+      },
+      "Betsson": {
+        "Modena": 2.25,
+        "Palermo": 3.05,
+        "Draw": 3.15
+      },
+      "Betclic (FR)": {
+        "Modena": 2.15,
+        "Palermo": 3.12,
+        "Draw": 2.82
+      },
+      "Winamax (DE)": {
+        "Modena": 2.15,
+        "Palermo": 2.9,
+        "Draw": 3.25
+      },
+      "Winamax (FR)": {
+        "Modena": 2.1,
+        "Palermo": 2.8,
+        "Draw": 3.1
+      },
+      "Codere (IT)": {
+        "Modena": 2.32,
+        "Palermo": 3.15,
+        "Draw": 3.2
+      },
+      "1xBet": {
+        "Modena": 2.25,
+        "Palermo": 3.27,
+        "Draw": 3.12
+      },
+      "BetOnline.ag": {
+        "Modena": 2.36,
+        "Palermo": 3.3,
+        "Draw": 2.98
+      },
+      "Pinnacle": {
+        "Modena": 2.4,
+        "Palermo": 3.41,
+        "Draw": 3.07
+      },
+      "Marathon Bet": {
+        "Modena": 2.23,
+        "Palermo": 3.26,
+        "Draw": 3.12
+      },
+      "888sport": {
+        "Modena": 2.2,
+        "Palermo": 2.9,
+        "Draw": 3.3
+      },
+      "William Hill": {
+        "Modena": 2.2,
+        "Palermo": 2.9,
+        "Draw": 3.3
+      },
+      "Tipico": {
+        "Modena": 2.3,
+        "Palermo": 2.85,
+        "Draw": 3.1
+      },
+      "Betfair": {
+        "Modena": 2.44,
+        "Palermo": 3.4,
+        "Draw": 3.3
+      },
+      "Coolbet": {
+        "Modena": 2.25,
+        "Palermo": 3.25,
+        "Draw": 3.25
+      },
+      "Matchbook": {
+        "Modena": 2.44,
+        "Palermo": 3.4,
+        "Draw": 3.3
+      }
+    },
+    "ad4f1f78f5241039e680fcc2104ac48d:h2h": {
+      "Unibet (FR)": {
+        "Hearts": 1.46,
+        "Hibernian": 4.7,
+        "Draw": 4.1
+      },
+      "Unibet (SE)": {
+        "Hearts": 1.51,
+        "Hibernian": 5.25,
+        "Draw": 4.25
+      },
+      "LeoVegas (SE)": {
+        "Hearts": 1.49,
+        "Hibernian": 5.0,
+        "Draw": 4.1
+      },
+      "Marathon Bet": {
+        "Hearts": 1.55,
+        "Hibernian": 5.15,
+        "Draw": 4.25
+      },
+      "888sport": {
+        "Hearts": 1.57,
+        "Hibernian": 5.0,
+        "Draw": 4.0
+      },
+      "Unibet (NL)": {
+        "Hearts": 1.51,
+        "Hibernian": 5.25,
+        "Draw": 4.25
+      },
+      "1xBet": {
+        "Hearts": 1.57,
+        "Hibernian": 5.07,
+        "Draw": 4.25
+      },
+      "Nordic Bet": {
+        "Hearts": 1.55,
+        "Hibernian": 4.9,
+        "Draw": 4.15
+      },
+      "Betsson": {
+        "Hearts": 1.55,
+        "Hibernian": 4.9,
+        "Draw": 4.15
+      },
+      "PMU (FR)": {
+        "Hearts": 1.44,
+        "Hibernian": 4.9,
+        "Draw": 4.0
+      },
+      "William Hill": {
+        "Hearts": 1.57,
+        "Hibernian": 5.0,
+        "Draw": 4.0
+      },
+      "Betfair": {
+        "Hearts": 1.6,
+        "Hibernian": 6.2,
+        "Draw": 4.5
+      },
+      "BetOnline.ag": {
+        "Hearts": 1.57,
+        "Hibernian": 5.2,
+        "Draw": 4.2
+      },
+      "Pinnacle": {
+        "Hearts": 1.58,
+        "Hibernian": 5.47,
+        "Draw": 4.4
+      },
+      "Tipico": {
+        "Hearts": 1.47,
+        "Hibernian": 5.5,
+        "Draw": 4.3
+      },
+      "Codere (IT)": {
+        "Hearts": 1.53,
+        "Hibernian": 4.8,
+        "Draw": 4.2
+      },
+      "Coolbet": {
+        "Hearts": 1.56,
+        "Hibernian": 5.25,
+        "Draw": 4.4
+      },
+      "Matchbook": {
+        "Hearts": 1.6,
+        "Hibernian": 6.0,
+        "Draw": 4.5
       }
     }
   },
@@ -1269,18 +1339,94 @@
       "confidence": 22,
       "alert_type": "value",
       "alerted_at": "2026-12-26T18:47:29.800327+00:00"
+    },
+    {
+      "state_key": "6dc50633a91ddbbf7646d0bad51ef962:h2h",
+      "event_id": "6dc50633a91ddbbf7646d0bad51ef962",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Adelaide United",
+      "away_team": "Central Coast Mariners",
+      "commence_time": "2026-12-27T09:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Central Coast Mariners",
+      "odds_at_alert": 4.2,
+      "stake_pct": 2.0,
+      "confidence": 5,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T23:36:32.503726+00:00"
+    },
+    {
+      "state_key": "6dc50633a91ddbbf7646d0bad51ef962:h2h",
+      "event_id": "6dc50633a91ddbbf7646d0bad51ef962",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Adelaide United",
+      "away_team": "Central Coast Mariners",
+      "commence_time": "2026-12-27T09:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Central Coast Mariners",
+      "odds_at_alert": 4.2,
+      "stake_pct": 2.0,
+      "confidence": 5,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T23:36:32.921673+00:00"
+    },
+    {
+      "state_key": "6dc50633a91ddbbf7646d0bad51ef962:h2h",
+      "event_id": "6dc50633a91ddbbf7646d0bad51ef962",
+      "sport_key": "soccer",
+      "competition": "A-League",
+      "home_team": "Adelaide United",
+      "away_team": "Central Coast Mariners",
+      "commence_time": "2026-12-27T09:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Central Coast Mariners",
+      "odds_at_alert": 4.2,
+      "stake_pct": 2.0,
+      "confidence": 5,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T23:36:33.371947+00:00"
+    },
+    {
+      "state_key": "ad4f1f78f5241039e680fcc2104ac48d:h2h",
+      "event_id": "ad4f1f78f5241039e680fcc2104ac48d",
+      "sport_key": "soccer",
+      "competition": "Premiership - Scotland",
+      "home_team": "Hearts",
+      "away_team": "Hibernian",
+      "commence_time": "2026-12-27T12:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Hibernian",
+      "odds_at_alert": 6.2,
+      "stake_pct": 2.0,
+      "confidence": 9,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T23:36:33.758042+00:00"
+    },
+    {
+      "state_key": "ad4f1f78f5241039e680fcc2104ac48d:h2h",
+      "event_id": "ad4f1f78f5241039e680fcc2104ac48d",
+      "sport_key": "soccer",
+      "competition": "Premiership - Scotland",
+      "home_team": "Hearts",
+      "away_team": "Hibernian",
+      "commence_time": "2026-12-27T12:00:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Hibernian",
+      "odds_at_alert": 6.0,
+      "stake_pct": 2.0,
+      "confidence": 5,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T23:36:34.153272+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "680ffa7384c1137e4ff2049506e55af2:h2h|Betfair|Hull City",
-    "680ffa7384c1137e4ff2049506e55af2:h2h|Matchbook|Hull City",
-    "7293a091d976ef1067669bffde13cd7a:h2h|Betfair|Leuven",
-    "7293a091d976ef1067669bffde13cd7a:h2h|Betfair|Westerlo",
-    "7293a091d976ef1067669bffde13cd7a:h2h|Coolbet|Leuven",
-    "7293a091d976ef1067669bffde13cd7a:h2h|Marathon Bet|Leuven",
-    "7293a091d976ef1067669bffde13cd7a:h2h|Matchbook|Leuven",
-    "7293a091d976ef1067669bffde13cd7a:h2h|Nordic Bet|Leuven",
-    "7293a091d976ef1067669bffde13cd7a:h2h|Unibet (SE)|Leuven"
+    "6dc50633a91ddbbf7646d0bad51ef962:h2h|LeoVegas (SE)|Central Coast Mariners",
+    "6dc50633a91ddbbf7646d0bad51ef962:h2h|Unibet (NL)|Central Coast Mariners",
+    "6dc50633a91ddbbf7646d0bad51ef962:h2h|Unibet (SE)|Central Coast Mariners",
+    "ad4f1f78f5241039e680fcc2104ac48d:h2h|Betfair|Hibernian",
+    "ad4f1f78f5241039e680fcc2104ac48d:h2h|Matchbook|Hibernian"
   ]
 }
