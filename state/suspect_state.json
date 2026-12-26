@@ -1,376 +1,326 @@
 {
   "snapshots": {
-    "9b2b8f1670af8c1e03edf1e9f5e2e2f7:h2h": {
-      "Winamax (DE)": {
-        "Aston Villa": 1.45,
-        "Leeds United": 6.5,
-        "Draw": 4.0
+    "7293a091d976ef1067669bffde13cd7a:h2h": {
+      "Unibet (SE)": {
+        "Leuven": 3.3,
+        "Westerlo": 4.3,
+        "Draw": 1.83
       },
-      "Winamax (FR)": {
-        "Aston Villa": 1.43,
-        "Leeds United": 6.5,
-        "Draw": 3.9
+      "Unibet (NL)": {
+        "Leuven": 3.25,
+        "Westerlo": 4.35,
+        "Draw": 1.83
       },
-      "Marathon Bet": {
-        "Aston Villa": 1.45,
-        "Leeds United": 7.1,
-        "Draw": 4.45
+      "LeoVegas (SE)": {
+        "Leuven": 3.1,
+        "Westerlo": 4.0,
+        "Draw": 1.73
       },
-      "888sport": {
-        "Aston Villa": 1.5,
-        "Leeds United": 6.0,
-        "Draw": 3.9
-      },
-      "William Hill": {
-        "Aston Villa": 1.5,
-        "Leeds United": 6.0,
-        "Draw": 4.0
+      "PMU (FR)": {
+        "Leuven": 3.05,
+        "Westerlo": 3.95,
+        "Draw": 1.7
       },
       "Unibet (FR)": {
-        "Aston Villa": 1.4,
-        "Leeds United": 6.0,
-        "Draw": 3.8
+        "Leuven": 3.1,
+        "Westerlo": 4.25,
+        "Draw": 1.65
+      },
+      "Betclic (FR)": {
+        "Leuven": 3.05,
+        "Westerlo": 4.3,
+        "Draw": 1.72
+      },
+      "Nordic Bet": {
+        "Leuven": 3.3,
+        "Westerlo": 4.85,
+        "Draw": 1.68
+      },
+      "Winamax (FR)": {
+        "Leuven": 3.1,
+        "Westerlo": 4.2,
+        "Draw": 1.7
+      },
+      "Winamax (DE)": {
+        "Leuven": 3.2,
+        "Westerlo": 4.5,
+        "Draw": 1.74
+      },
+      "Betfair": {
+        "Leuven": 3.65,
+        "Westerlo": 5.3,
+        "Draw": 1.83
+      },
+      "Pinnacle": {
+        "Leuven": 2.94,
+        "Westerlo": 4.74,
+        "Draw": 1.97
+      },
+      "Marathon Bet": {
+        "Leuven": 3.35,
+        "Westerlo": 4.75,
+        "Draw": 1.76
+      },
+      "888sport": {
+        "Leuven": 3.1,
+        "Westerlo": 4.6,
+        "Draw": 1.75
+      },
+      "William Hill": {
+        "Leuven": 3.1,
+        "Westerlo": 4.6,
+        "Draw": 1.75
+      },
+      "Tipico": {
+        "Leuven": 3.2,
+        "Westerlo": 5.2,
+        "Draw": 1.7
+      },
+      "Coolbet": {
+        "Leuven": 3.5,
+        "Westerlo": 5.0,
+        "Draw": 1.8
+      },
+      "Matchbook": {
+        "Leuven": 3.8,
+        "Westerlo": 4.9,
+        "Draw": 1.84
+      }
+    },
+    "680ffa7384c1137e4ff2049506e55af2:h2h": {
+      "Pinnacle": {
+        "Hull City": 18.72,
+        "Liverpool": 1.21,
+        "Draw": 5.89
+      },
+      "888sport": {
+        "Hull City": 15.0,
+        "Liverpool": 1.2,
+        "Draw": 5.5
+      },
+      "Marathon Bet": {
+        "Hull City": 19.0,
+        "Liverpool": 1.19,
+        "Draw": 6.15
+      },
+      "Winamax (DE)": {
+        "Hull City": 17.0,
+        "Liverpool": 1.2,
+        "Draw": 5.4
+      },
+      "William Hill": {
+        "Hull City": 17.0,
+        "Liverpool": 1.2,
+        "Draw": 5.5
+      },
+      "Winamax (FR)": {
+        "Hull City": 16.0,
+        "Liverpool": 1.18,
+        "Draw": 5.2
+      },
+      "Unibet (FR)": {
+        "Hull City": 14.0,
+        "Liverpool": 1.17,
+        "Draw": 4.75
       },
       "MyBookie.ag": {
-        "Aston Villa": 1.45,
-        "Leeds United": 5.75,
-        "Draw": 4.3
-      },
-      "Betclic (FR)": {
-        "Aston Villa": 1.4,
-        "Leeds United": 7.25,
-        "Draw": 4.0
-      },
-      "Betfair": {
-        "Aston Villa": 1.5,
-        "Leeds United": 8.8,
-        "Draw": 4.5
+        "Hull City": 16.0,
+        "Liverpool": 1.2,
+        "Draw": 5.5
       },
       "Tipico": {
-        "Aston Villa": 1.4,
-        "Leeds United": 7.0,
-        "Draw": 4.3
-      },
-      "Pinnacle": {
-        "Aston Villa": 1.46,
-        "Leeds United": 7.7,
-        "Draw": 4.22
-      },
-      "Unibet (NL)": {
-        "Aston Villa": 1.44,
-        "Leeds United": 7.5,
-        "Draw": 4.0
-      },
-      "PMU (FR)": {
-        "Aston Villa": 1.36,
-        "Leeds United": 6.25,
-        "Draw": 3.6
-      },
-      "Unibet (SE)": {
-        "Aston Villa": 1.44,
-        "Leeds United": 7.5,
-        "Draw": 4.0
-      },
-      "LeoVegas (SE)": {
-        "Aston Villa": 1.44,
-        "Leeds United": 7.5,
-        "Draw": 4.0
-      },
-      "Betsson": {
-        "Aston Villa": 1.43,
-        "Leeds United": 7.2,
-        "Draw": 4.1
-      },
-      "Nordic Bet": {
-        "Aston Villa": 1.43,
-        "Leeds United": 7.2,
-        "Draw": 4.1
-      },
-      "Matchbook": {
-        "Aston Villa": 1.47,
-        "Leeds United": 8.8,
-        "Draw": 4.4
-      },
-      "Coolbet": {
-        "Aston Villa": 1.5,
-        "Leeds United": 7.5,
-        "Draw": 4.33
-      }
-    },
-    "a85c893b7b5227423127b9fdfaa08c8c:h2h": {
-      "LeoVegas (SE)": {
-        "Bolton Wanderers": 2.1,
-        "Burnley": 2.95,
-        "Draw": 3.05
-      },
-      "Unibet (SE)": {
-        "Bolton Wanderers": 2.2,
-        "Burnley": 3.1,
-        "Draw": 3.25
-      },
-      "PMU (FR)": {
-        "Bolton Wanderers": 2.05,
-        "Burnley": 2.9,
-        "Draw": 2.95
-      },
-      "Unibet (NL)": {
-        "Bolton Wanderers": 2.23,
-        "Burnley": 3.15,
-        "Draw": 3.2
-      },
-      "Unibet (FR)": {
-        "Bolton Wanderers": 2.25,
-        "Burnley": 2.8,
-        "Draw": 2.8
-      },
-      "Betclic (FR)": {
-        "Bolton Wanderers": 2.2,
-        "Burnley": 2.8,
-        "Draw": 3.0
-      },
-      "Winamax (FR)": {
-        "Bolton Wanderers": 2.25,
-        "Burnley": 2.75,
-        "Draw": 2.75
-      },
-      "Winamax (DE)": {
-        "Bolton Wanderers": 2.25,
-        "Burnley": 2.85,
-        "Draw": 2.85
-      },
-      "Nordic Bet": {
-        "Bolton Wanderers": 2.4,
-        "Burnley": 2.92,
-        "Draw": 2.92
-      },
-      "Betsson": {
-        "Bolton Wanderers": 2.35,
-        "Burnley": 2.92,
-        "Draw": 3.05
-      },
-      "Pinnacle": {
-        "Bolton Wanderers": 2.11,
-        "Burnley": 3.37,
-        "Draw": 3.48
-      },
-      "Betfair": {
-        "Bolton Wanderers": 2.48,
-        "Burnley": 3.25,
-        "Draw": 3.4
-      },
-      "Marathon Bet": {
-        "Bolton Wanderers": 2.36,
-        "Burnley": 2.92,
-        "Draw": 3.2
-      },
-      "888sport": {
-        "Bolton Wanderers": 2.25,
-        "Burnley": 3.0,
-        "Draw": 3.0
-      },
-      "William Hill": {
-        "Bolton Wanderers": 2.25,
-        "Burnley": 3.0,
-        "Draw": 3.0
-      },
-      "Matchbook": {
-        "Bolton Wanderers": 2.54,
-        "Burnley": 3.15,
-        "Draw": 3.35
-      },
-      "Tipico": {
-        "Bolton Wanderers": 2.2,
-        "Burnley": 3.0,
-        "Draw": 3.2
-      },
-      "Coolbet": {
-        "Bolton Wanderers": 2.5,
-        "Burnley": 3.14,
-        "Draw": 3.14
-      }
-    },
-    "e5f81612089ea2b792405e98633bc293:h2h": {
-      "LeoVegas (SE)": {
-        "Charleroi": 6.25,
-        "Club Brugge": 1.36,
-        "Draw": 4.1
-      },
-      "Unibet (SE)": {
-        "Charleroi": 6.75,
-        "Club Brugge": 1.43,
-        "Draw": 4.35
-      },
-      "Unibet (NL)": {
-        "Charleroi": 6.75,
-        "Club Brugge": 1.43,
-        "Draw": 4.35
-      },
-      "PMU (FR)": {
-        "Charleroi": 6.1,
-        "Club Brugge": 1.33,
-        "Draw": 4.0
-      },
-      "Betsson": {
-        "Charleroi": 5.8,
-        "Club Brugge": 1.47,
-        "Draw": 4.1
-      },
-      "Nordic Bet": {
-        "Charleroi": 5.8,
-        "Club Brugge": 1.47,
-        "Draw": 4.1
-      },
-      "Winamax (DE)": {
-        "Charleroi": 5.5,
-        "Club Brugge": 1.5,
-        "Draw": 3.9
-      },
-      "Unibet (FR)": {
-        "Charleroi": 5.5,
-        "Club Brugge": 1.42,
-        "Draw": 3.7
-      },
-      "Winamax (FR)": {
-        "Charleroi": 5.2,
-        "Club Brugge": 1.46,
-        "Draw": 3.75
-      },
-      "Betclic (FR)": {
-        "Charleroi": 5.25,
-        "Club Brugge": 1.45,
-        "Draw": 3.8
-      },
-      "Pinnacle": {
-        "Charleroi": 6.5,
-        "Club Brugge": 1.49,
-        "Draw": 4.25
-      },
-      "Betfair": {
-        "Charleroi": 7.2,
-        "Club Brugge": 1.49,
+        "Hull City": 18.0,
+        "Liverpool": 1.2,
         "Draw": 5.0
       },
-      "Marathon Bet": {
-        "Charleroi": 6.05,
-        "Club Brugge": 1.47,
-        "Draw": 4.3
+      "Betclic (FR)": {
+        "Hull City": 20.0,
+        "Liverpool": 1.17,
+        "Draw": 5.75
       },
-      "888sport": {
-        "Charleroi": 5.75,
-        "Club Brugge": 1.4,
-        "Draw": 4.5
+      "Betfair": {
+        "Hull City": 24.0,
+        "Liverpool": 1.24,
+        "Draw": 6.2
       },
-      "William Hill": {
-        "Charleroi": 5.8,
-        "Club Brugge": 1.4,
-        "Draw": 4.5
+      "Unibet (NL)": {
+        "Hull City": 17.0,
+        "Liverpool": 1.2,
+        "Draw": 5.6
       },
-      "Tipico": {
-        "Charleroi": 6.5,
-        "Club Brugge": 1.45,
-        "Draw": 4.3
-      },
-      "Coolbet": {
-        "Charleroi": 6.5,
-        "Club Brugge": 1.53,
-        "Draw": 4.33
-      },
-      "Matchbook": {
-        "Charleroi": 7.0,
-        "Club Brugge": 1.53,
-        "Draw": 4.8
-      }
-    },
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h": {
       "Unibet (SE)": {
-        "Middlesbrough": 3.95,
-        "Sheffield United": 1.83,
-        "Draw": 3.5
+        "Hull City": 17.0,
+        "Liverpool": 1.2,
+        "Draw": 5.6
       },
       "PMU (FR)": {
-        "Middlesbrough": 3.65,
-        "Sheffield United": 1.71,
-        "Draw": 3.25
+        "Hull City": 15.0,
+        "Liverpool": 1.12,
+        "Draw": 5.1
       },
       "LeoVegas (SE)": {
-        "Middlesbrough": 3.7,
-        "Sheffield United": 1.73,
+        "Hull City": 17.0,
+        "Liverpool": 1.2,
+        "Draw": 5.6
+      },
+      "Nordic Bet": {
+        "Hull City": 17.5,
+        "Liverpool": 1.18,
+        "Draw": 5.35
+      },
+      "Matchbook": {
+        "Hull City": 24.0,
+        "Liverpool": 1.24,
+        "Draw": 6.0
+      },
+      "Coolbet": {
+        "Hull City": 20.0,
+        "Liverpool": 1.22,
+        "Draw": 6.0
+      }
+    },
+    "f5d0874606c7b1c0bcdac98381ad518c:h2h": {
+      "Nordic Bet": {
+        "Kilmarnock": 46.0,
+        "Rangers": 1.01,
+        "Draw": 15.0
+      },
+      "William Hill": {
+        "Kilmarnock": 91.0,
+        "Rangers": 1.02,
+        "Draw": 26.0
+      },
+      "Unibet (FR)": {
+        "Kilmarnock": 40.0,
+        "Rangers": 1.01,
+        "Draw": 18.0
+      },
+      "888sport": {
+        "Kilmarnock": 91.0,
+        "Rangers": 1.01,
+        "Draw": 26.0
+      },
+      "Unibet (SE)": {
+        "Kilmarnock": 76.0,
+        "Rangers": 1.02,
+        "Draw": 20.0
+      },
+      "Betfair": {
+        "Kilmarnock": 100.0,
+        "Rangers": 1.03,
+        "Draw": 34.0
+      },
+      "Coolbet": {
+        "Kilmarnock": 50.0,
+        "Rangers": 1.01,
+        "Draw": 16.0
+      },
+      "Matchbook": {
+        "Kilmarnock": 280.0,
+        "Rangers": 1.03,
+        "Draw": 34.0
+      }
+    },
+    "4366dcf13c80682ab065f489f284e0a0:h2h": {
+      "Unibet (SE)": {
+        "RAAL La Louvière": 2.8,
+        "SK Beveren": 2.38,
+        "Draw": 3.35
+      },
+      "LeoVegas (SE)": {
+        "RAAL La Louvière": 2.7,
+        "SK Beveren": 2.3,
+        "Draw": 3.2
+      },
+      "Unibet (NL)": {
+        "RAAL La Louvière": 2.75,
+        "SK Beveren": 2.33,
+        "Draw": 3.25
+      },
+      "PMU (FR)": {
+        "RAAL La Louvière": 2.65,
+        "SK Beveren": 2.28,
+        "Draw": 3.2
+      },
+      "Nordic Bet": {
+        "RAAL La Louvière": 2.82,
+        "SK Beveren": 2.4,
+        "Draw": 3.35
+      },
+      "Unibet (FR)": {
+        "RAAL La Louvière": 2.7,
+        "SK Beveren": 2.15,
         "Draw": 3.3
       },
       "Betclic (FR)": {
-        "Middlesbrough": 3.6,
-        "Sheffield United": 1.8,
-        "Draw": 3.25
-      },
-      "Unibet (FR)": {
-        "Middlesbrough": 3.6,
-        "Sheffield United": 1.78,
-        "Draw": 3.1
-      },
-      "Unibet (NL)": {
-        "Middlesbrough": 3.95,
-        "Sheffield United": 1.83,
-        "Draw": 3.5
-      },
-      "Winamax (FR)": {
-        "Middlesbrough": 3.5,
-        "Sheffield United": 1.82,
-        "Draw": 3.1
-      },
-      "Winamax (DE)": {
-        "Middlesbrough": 3.65,
-        "Sheffield United": 1.86,
-        "Draw": 3.25
-      },
-      "Nordic Bet": {
-        "Middlesbrough": 3.9,
-        "Sheffield United": 1.85,
-        "Draw": 3.4
-      },
-      "Betsson": {
-        "Middlesbrough": 3.9,
-        "Sheffield United": 1.85,
-        "Draw": 3.4
+        "RAAL La Louvière": 2.75,
+        "SK Beveren": 2.28,
+        "Draw": 3.33
       },
       "Pinnacle": {
-        "Middlesbrough": 2.19,
-        "Sheffield United": 3.17,
-        "Draw": 3.48
+        "RAAL La Louvière": 2.98,
+        "SK Beveren": 2.44,
+        "Draw": 3.49
       },
-      "Betfair": {
-        "Middlesbrough": 4.2,
-        "Sheffield United": 1.98,
-        "Draw": 3.8
+      "1xBet": {
+        "RAAL La Louvière": 2.9,
+        "SK Beveren": 2.4,
+        "Draw": 3.49
       },
-      "Marathon Bet": {
-        "Middlesbrough": 3.98,
-        "Sheffield United": 1.82,
-        "Draw": 3.6
-      },
-      "888sport": {
-        "Middlesbrough": 3.8,
-        "Sheffield United": 1.85,
-        "Draw": 3.3
-      },
-      "William Hill": {
-        "Middlesbrough": 3.4,
-        "Sheffield United": 1.95,
+      "Winamax (DE)": {
+        "RAAL La Louvière": 2.65,
+        "SK Beveren": 2.25,
         "Draw": 3.4
       },
-      "Matchbook": {
-        "Middlesbrough": 4.1,
-        "Sheffield United": 1.99,
-        "Draw": 3.9
-      },
-      "Tipico": {
-        "Middlesbrough": 3.6,
-        "Sheffield United": 1.9,
+      "Winamax (FR)": {
+        "RAAL La Louvière": 2.6,
+        "SK Beveren": 2.25,
         "Draw": 3.3
       },
+      "Betfair": {
+        "RAAL La Louvière": 3.0,
+        "SK Beveren": 2.48,
+        "Draw": 3.65
+      },
+      "Marathon Bet": {
+        "RAAL La Louvière": 2.83,
+        "SK Beveren": 2.34,
+        "Draw": 3.4
+      },
+      "888sport": {
+        "RAAL La Louvière": 2.8,
+        "SK Beveren": 2.38,
+        "Draw": 3.25
+      },
+      "William Hill": {
+        "RAAL La Louvière": 2.8,
+        "SK Beveren": 2.38,
+        "Draw": 3.25
+      },
+      "Tipico": {
+        "RAAL La Louvière": 2.95,
+        "SK Beveren": 2.25,
+        "Draw": 3.5
+      },
       "Coolbet": {
-        "Middlesbrough": 4.33,
-        "Sheffield United": 1.91,
-        "Draw": 3.6
+        "RAAL La Louvière": 2.85,
+        "SK Beveren": 2.35,
+        "Draw": 3.4
+      },
+      "BetOnline.ag": {
+        "RAAL La Louvière": 2.89,
+        "SK Beveren": 2.45,
+        "Draw": 3.5
+      },
+      "Matchbook": {
+        "RAAL La Louvière": 3.05,
+        "SK Beveren": 2.5,
+        "Draw": 3.65
+      },
+      "BetAnything": {
+        "RAAL La Louvière": 2.85,
+        "SK Beveren": 2.35,
+        "Draw": 3.4
       }
     }
   },
@@ -1175,40 +1125,162 @@
       "confidence": 7,
       "alert_type": "value",
       "alerted_at": "2026-12-26T12:52:13.739093+00:00"
+    },
+    {
+      "state_key": "7293a091d976ef1067669bffde13cd7a:h2h",
+      "event_id": "7293a091d976ef1067669bffde13cd7a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Leuven",
+      "away_team": "Westerlo",
+      "commence_time": "2026-12-26T17:17:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Leuven",
+      "odds_at_alert": 3.3,
+      "stake_pct": 2.0,
+      "confidence": 6,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T18:47:26.163416+00:00"
+    },
+    {
+      "state_key": "7293a091d976ef1067669bffde13cd7a:h2h",
+      "event_id": "7293a091d976ef1067669bffde13cd7a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Leuven",
+      "away_team": "Westerlo",
+      "commence_time": "2026-12-26T17:17:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Leuven",
+      "odds_at_alert": 3.3,
+      "stake_pct": 2.0,
+      "confidence": 6,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T18:47:26.564189+00:00"
+    },
+    {
+      "state_key": "7293a091d976ef1067669bffde13cd7a:h2h",
+      "event_id": "7293a091d976ef1067669bffde13cd7a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Leuven",
+      "away_team": "Westerlo",
+      "commence_time": "2026-12-26T17:17:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Leuven",
+      "odds_at_alert": 3.65,
+      "stake_pct": 5.0,
+      "confidence": 17,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T18:47:27.005737+00:00"
+    },
+    {
+      "state_key": "7293a091d976ef1067669bffde13cd7a:h2h",
+      "event_id": "7293a091d976ef1067669bffde13cd7a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Leuven",
+      "away_team": "Westerlo",
+      "commence_time": "2026-12-26T17:17:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Westerlo",
+      "odds_at_alert": 5.3,
+      "stake_pct": 2.0,
+      "confidence": 6,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T18:47:27.454163+00:00"
+    },
+    {
+      "state_key": "7293a091d976ef1067669bffde13cd7a:h2h",
+      "event_id": "7293a091d976ef1067669bffde13cd7a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Leuven",
+      "away_team": "Westerlo",
+      "commence_time": "2026-12-26T17:17:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Leuven",
+      "odds_at_alert": 3.35,
+      "stake_pct": 2.0,
+      "confidence": 8,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T18:47:28.077512+00:00"
+    },
+    {
+      "state_key": "7293a091d976ef1067669bffde13cd7a:h2h",
+      "event_id": "7293a091d976ef1067669bffde13cd7a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Leuven",
+      "away_team": "Westerlo",
+      "commence_time": "2026-12-26T17:17:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Leuven",
+      "odds_at_alert": 3.5,
+      "stake_pct": 3.0,
+      "confidence": 12,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T18:47:28.512087+00:00"
+    },
+    {
+      "state_key": "7293a091d976ef1067669bffde13cd7a:h2h",
+      "event_id": "7293a091d976ef1067669bffde13cd7a",
+      "sport_key": "soccer",
+      "competition": "Belgium First Div",
+      "home_team": "Leuven",
+      "away_team": "Westerlo",
+      "commence_time": "2026-12-26T17:17:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Leuven",
+      "odds_at_alert": 3.8,
+      "stake_pct": 5.0,
+      "confidence": 22,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T18:47:28.930819+00:00"
+    },
+    {
+      "state_key": "680ffa7384c1137e4ff2049506e55af2:h2h",
+      "event_id": "680ffa7384c1137e4ff2049506e55af2",
+      "sport_key": "soccer",
+      "competition": "EPL",
+      "home_team": "Hull City",
+      "away_team": "Liverpool",
+      "commence_time": "2026-12-26T17:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Hull City",
+      "odds_at_alert": 24.0,
+      "stake_pct": 5.0,
+      "confidence": 22,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T18:47:29.376464+00:00"
+    },
+    {
+      "state_key": "680ffa7384c1137e4ff2049506e55af2:h2h",
+      "event_id": "680ffa7384c1137e4ff2049506e55af2",
+      "sport_key": "soccer",
+      "competition": "EPL",
+      "home_team": "Hull City",
+      "away_team": "Liverpool",
+      "commence_time": "2026-12-26T17:30:00Z",
+      "market_label": "Cotes 1X2",
+      "selection": "Hull City",
+      "odds_at_alert": 24.0,
+      "stake_pct": 5.0,
+      "confidence": 22,
+      "alert_type": "value",
+      "alerted_at": "2026-12-26T18:47:29.800327+00:00"
     }
   ],
   "results_history": [],
   "value_alerted": [
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|888sport|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Betclic (FR)|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Betfair|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Betsson|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Coolbet|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|LeoVegas (SE)|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Marathon Bet|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Matchbook|Draw",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Matchbook|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Nordic Bet|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|PMU (FR)|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Tipico|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Unibet (FR)|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Unibet (NL)|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Unibet (SE)|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|William Hill|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Winamax (DE)|Middlesbrough",
-    "4ef09d78018f0bcc1c0d7365760e00a8:h2h|Winamax (FR)|Middlesbrough",
-    "9b2b8f1670af8c1e03edf1e9f5e2e2f7:h2h|Betfair|Leeds United",
-    "9b2b8f1670af8c1e03edf1e9f5e2e2f7:h2h|Matchbook|Leeds United",
-    "a85c893b7b5227423127b9fdfaa08c8c:h2h|Betfair|Bolton Wanderers",
-    "a85c893b7b5227423127b9fdfaa08c8c:h2h|Betsson|Bolton Wanderers",
-    "a85c893b7b5227423127b9fdfaa08c8c:h2h|Coolbet|Bolton Wanderers",
-    "a85c893b7b5227423127b9fdfaa08c8c:h2h|Marathon Bet|Bolton Wanderers",
-    "a85c893b7b5227423127b9fdfaa08c8c:h2h|Matchbook|Bolton Wanderers",
-    "a85c893b7b5227423127b9fdfaa08c8c:h2h|Nordic Bet|Bolton Wanderers",
-    "e5f81612089ea2b792405e98633bc293:h2h|Betfair|Charleroi",
-    "e5f81612089ea2b792405e98633bc293:h2h|Betfair|Draw",
-    "e5f81612089ea2b792405e98633bc293:h2h|Matchbook|Charleroi",
-    "e5f81612089ea2b792405e98633bc293:h2h|Matchbook|Draw",
-    "e5f81612089ea2b792405e98633bc293:h2h|Unibet (SE)|Charleroi"
+    "680ffa7384c1137e4ff2049506e55af2:h2h|Betfair|Hull City",
+    "680ffa7384c1137e4ff2049506e55af2:h2h|Matchbook|Hull City",
+    "7293a091d976ef1067669bffde13cd7a:h2h|Betfair|Leuven",
+    "7293a091d976ef1067669bffde13cd7a:h2h|Betfair|Westerlo",
+    "7293a091d976ef1067669bffde13cd7a:h2h|Coolbet|Leuven",
+    "7293a091d976ef1067669bffde13cd7a:h2h|Marathon Bet|Leuven",
+    "7293a091d976ef1067669bffde13cd7a:h2h|Matchbook|Leuven",
+    "7293a091d976ef1067669bffde13cd7a:h2h|Nordic Bet|Leuven",
+    "7293a091d976ef1067669bffde13cd7a:h2h|Unibet (SE)|Leuven"
   ]
 }
