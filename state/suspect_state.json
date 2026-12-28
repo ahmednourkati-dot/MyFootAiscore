@@ -1,244 +1,142 @@
 {
   "snapshots": {
-    "0cf89bc44a5e92c98b186ef3bac0ef10:h2h": {
-      "Unibet (SE)": {
-        "Macarthur FC": 3.85,
-        "Sydney FC": 1.83,
-        "Draw": 3.6
-      },
-      "Unibet (NL)": {
-        "Macarthur FC": 3.85,
-        "Sydney FC": 1.83,
-        "Draw": 3.6
-      },
-      "PMU (FR)": {
-        "Macarthur FC": 3.65,
-        "Sydney FC": 1.77,
-        "Draw": 3.45
-      },
-      "Marathon Bet": {
-        "Macarthur FC": 4.15,
-        "Sydney FC": 1.73,
-        "Draw": 3.92
-      },
-      "Winamax (DE)": {
-        "Macarthur FC": 3.9,
-        "Sydney FC": 1.68,
-        "Draw": 3.9
-      },
-      "888sport": {
-        "Macarthur FC": 4.0,
-        "Sydney FC": 1.75,
-        "Draw": 3.75
-      },
-      "LeoVegas (SE)": {
-        "Macarthur FC": 3.8,
-        "Sydney FC": 1.82,
-        "Draw": 3.6
-      },
-      "Betsson": {
-        "Macarthur FC": 4.25,
-        "Sydney FC": 1.7,
-        "Draw": 3.85
-      },
-      "Nordic Bet": {
-        "Macarthur FC": 4.25,
-        "Sydney FC": 1.7,
-        "Draw": 3.85
-      },
-      "Winamax (FR)": {
-        "Macarthur FC": 3.7,
-        "Sydney FC": 1.64,
-        "Draw": 3.7
-      },
-      "William Hill": {
-        "Macarthur FC": 4.0,
-        "Sydney FC": 1.75,
-        "Draw": 3.75
-      },
-      "Unibet (FR)": {
-        "Macarthur FC": 3.9,
-        "Sydney FC": 1.65,
-        "Draw": 3.6
-      },
-      "Pinnacle": {
-        "Macarthur FC": 4.46,
-        "Sydney FC": 1.77,
-        "Draw": 4.11
-      },
-      "Betfair": {
-        "Macarthur FC": 4.6,
-        "Sydney FC": 1.8,
-        "Draw": 4.2
-      },
-      "Codere (IT)": {
-        "Macarthur FC": 4.3,
-        "Sydney FC": 1.74,
-        "Draw": 3.8
-      },
-      "BetOnline.ag": {
-        "Macarthur FC": 4.43,
-        "Sydney FC": 1.77,
-        "Draw": 4.1
-      },
-      "GTbets": {
-        "Macarthur FC": 4.1,
-        "Sydney FC": 1.76,
-        "Draw": 3.86
-      },
-      "Coolbet": {
-        "Macarthur FC": 4.3,
-        "Sydney FC": 1.78,
-        "Draw": 4.0
-      },
-      "Matchbook": {
-        "Macarthur FC": 4.6,
-        "Sydney FC": 1.79,
-        "Draw": 4.1
-      }
-    },
     "85f79b3f855635cf843b25a46139b0d8:h2h": {
       "William Hill": {
-        "Braga": 1.67,
-        "CS Maritimo": 4.8,
-        "Draw": 3.7
+        "Braga": 1.62,
+        "CS Maritimo": 5.0,
+        "Draw": 3.8
       },
       "888sport": {
-        "Braga": 1.67,
-        "CS Maritimo": 4.8,
-        "Draw": 3.7
+        "Braga": 1.61,
+        "CS Maritimo": 5.0,
+        "Draw": 3.8
       },
       "Unibet (SE)": {
-        "Braga": 1.56,
+        "Braga": 1.55,
         "CS Maritimo": 5.1,
-        "Draw": 3.6
+        "Draw": 3.75
       },
       "Winamax (DE)": {
-        "Braga": 1.6,
-        "CS Maritimo": 4.6,
+        "Braga": 1.56,
+        "CS Maritimo": 4.9,
         "Draw": 3.9
       },
       "Winamax (FR)": {
-        "Braga": 1.58,
-        "CS Maritimo": 4.6,
-        "Draw": 3.85
+        "Braga": 1.56,
+        "CS Maritimo": 4.9,
+        "Draw": 3.9
       },
       "PMU (FR)": {
-        "Braga": 1.54,
-        "CS Maritimo": 5.0,
-        "Draw": 3.55
+        "Braga": 1.56,
+        "CS Maritimo": 5.1,
+        "Draw": 3.7
       },
       "Marathon Bet": {
-        "Braga": 1.65,
-        "CS Maritimo": 4.85,
-        "Draw": 3.82
+        "Braga": 1.61,
+        "CS Maritimo": 5.05,
+        "Draw": 3.9
       },
       "Unibet (FR)": {
-        "Braga": 1.61,
-        "CS Maritimo": 4.75,
-        "Draw": 3.75
+        "Braga": 1.6,
+        "CS Maritimo": 5.0,
+        "Draw": 3.95
       },
       "Unibet (NL)": {
-        "Braga": 1.56,
-        "CS Maritimo": 5.1,
-        "Draw": 3.6
+        "Braga": 1.53,
+        "CS Maritimo": 5.2,
+        "Draw": 3.8
       },
       "LeoVegas (SE)": {
-        "Braga": 1.56,
-        "CS Maritimo": 5.1,
-        "Draw": 3.6
+        "Braga": 1.51,
+        "CS Maritimo": 5.2,
+        "Draw": 3.75
       },
       "Betclic (FR)": {
-        "Braga": 1.62,
-        "CS Maritimo": 4.9,
-        "Draw": 3.83
+        "Braga": 1.6,
+        "CS Maritimo": 4.95,
+        "Draw": 3.95
       },
       "GTbets": {
-        "Braga": 1.72,
-        "CS Maritimo": 4.77,
+        "Braga": 1.63,
+        "CS Maritimo": 5.29,
         "Draw": 3.81
       },
       "Tipico": {
         "Braga": 1.6,
-        "CS Maritimo": 5.5,
-        "Draw": 3.8
+        "CS Maritimo": 5.3,
+        "Draw": 3.9
       },
       "Betsson": {
-        "Braga": 1.65,
+        "Braga": 1.6,
         "CS Maritimo": 4.9,
-        "Draw": 3.6
+        "Draw": 3.85
       },
       "Nordic Bet": {
-        "Braga": 1.65,
+        "Braga": 1.6,
         "CS Maritimo": 4.9,
-        "Draw": 3.6
+        "Draw": 3.85
       },
       "Betfair": {
-        "Braga": 1.72,
-        "CS Maritimo": 5.7,
-        "Draw": 3.95
-      },
-      "BetOnline.ag": {
-        "Braga": 1.67,
-        "CS Maritimo": 5.0,
-        "Draw": 3.85
+        "Braga": 1.68,
+        "CS Maritimo": 5.8,
+        "Draw": 4.2
       },
       "Pinnacle": {
-        "Braga": 1.67,
-        "CS Maritimo": 5.37,
-        "Draw": 4.02
+        "Braga": 1.64,
+        "CS Maritimo": 5.51,
+        "Draw": 4.14
       },
       "Coolbet": {
-        "Braga": 1.68,
-        "CS Maritimo": 4.75,
-        "Draw": 3.85
+        "Braga": 1.64,
+        "CS Maritimo": 5.0,
+        "Draw": 4.0
       },
       "Matchbook": {
-        "Braga": 1.72,
-        "CS Maritimo": 5.7,
-        "Draw": 3.95
+        "Braga": 1.68,
+        "CS Maritimo": 5.8,
+        "Draw": 4.2
       }
     },
     "c8d41176481689263151f32863984f04:h2h": {
       "Pinnacle": {
-        "Arouca": 3.84,
-        "Gil Vicente": 2.1,
-        "Draw": 3.34
+        "Arouca": 3.83,
+        "Gil Vicente": 2.2,
+        "Draw": 3.18
       },
       "William Hill": {
-        "Arouca": 3.5,
-        "Gil Vicente": 2.05,
-        "Draw": 3.1
+        "Arouca": 3.6,
+        "Gil Vicente": 2.1,
+        "Draw": 3.0
       },
       "Marathon Bet": {
-        "Arouca": 3.54,
-        "Gil Vicente": 2.04,
-        "Draw": 3.3
+        "Arouca": 3.68,
+        "Gil Vicente": 2.06,
+        "Draw": 3.15
       },
       "888sport": {
-        "Arouca": 3.5,
-        "Gil Vicente": 2.05,
-        "Draw": 3.1
+        "Arouca": 3.6,
+        "Gil Vicente": 2.1,
+        "Draw": 3.0
       },
       "Unibet (FR)": {
         "Arouca": 3.4,
-        "Gil Vicente": 2.0,
+        "Gil Vicente": 2.05,
         "Draw": 3.1
       },
       "Winamax (DE)": {
-        "Arouca": 3.35,
-        "Gil Vicente": 2.05,
-        "Draw": 3.2
+        "Arouca": 3.55,
+        "Gil Vicente": 2.0,
+        "Draw": 3.1
       },
       "Winamax (FR)": {
-        "Arouca": 3.3,
+        "Arouca": 3.55,
         "Gil Vicente": 2.0,
-        "Draw": 3.2
+        "Draw": 3.1
       },
       "Betclic (FR)": {
-        "Arouca": 3.45,
-        "Gil Vicente": 2.02,
-        "Draw": 3.17
+        "Arouca": 3.48,
+        "Gil Vicente": 2.08,
+        "Draw": 3.2
       },
       "Tipico": {
         "Arouca": 3.7,
@@ -247,89 +145,84 @@
       },
       "LeoVegas (SE)": {
         "Arouca": 3.45,
-        "Gil Vicente": 1.94,
-        "Draw": 3.2
-      },
-      "PMU (FR)": {
-        "Arouca": 3.4,
-        "Gil Vicente": 1.92,
+        "Gil Vicente": 1.95,
         "Draw": 3.15
       },
-      "Unibet (NL)": {
+      "PMU (FR)": {
         "Arouca": 3.45,
-        "Gil Vicente": 1.95,
-        "Draw": 3.2
+        "Gil Vicente": 2.02,
+        "Draw": 3.1
+      },
+      "Unibet (NL)": {
+        "Arouca": 3.5,
+        "Gil Vicente": 1.96,
+        "Draw": 3.15
       },
       "Unibet (SE)": {
-        "Arouca": 3.45,
-        "Gil Vicente": 1.95,
-        "Draw": 3.2
+        "Arouca": 3.5,
+        "Gil Vicente": 1.96,
+        "Draw": 3.15
       },
       "GTbets": {
-        "Arouca": 3.5,
-        "Gil Vicente": 2.1,
-        "Draw": 3.35
+        "Arouca": 3.71,
+        "Gil Vicente": 2.11,
+        "Draw": 3.18
       },
       "Betsson": {
-        "Arouca": 3.55,
-        "Gil Vicente": 2.08,
-        "Draw": 3.2
+        "Arouca": 3.45,
+        "Gil Vicente": 2.12,
+        "Draw": 3.15
       },
       "Nordic Bet": {
-        "Arouca": 3.55,
-        "Gil Vicente": 2.08,
-        "Draw": 3.2
+        "Arouca": 3.45,
+        "Gil Vicente": 2.12,
+        "Draw": 3.15
       },
       "Betfair": {
-        "Arouca": 3.8,
-        "Gil Vicente": 2.18,
-        "Draw": 3.45
-      },
-      "BetOnline.ag": {
-        "Arouca": 3.7,
-        "Gil Vicente": 2.1,
-        "Draw": 3.25
+        "Arouca": 3.9,
+        "Gil Vicente": 2.22,
+        "Draw": 3.35
       },
       "Coolbet": {
         "Arouca": 3.6,
-        "Gil Vicente": 2.08,
-        "Draw": 3.3
+        "Gil Vicente": 2.12,
+        "Draw": 3.2
       },
       "Matchbook": {
-        "Arouca": 3.8,
-        "Gil Vicente": 2.18,
-        "Draw": 3.45
+        "Arouca": 3.9,
+        "Gil Vicente": 2.22,
+        "Draw": 3.35
       }
     },
     "fdb2a62776da25e9c6cfea171b08cec0:h2h": {
       "Unibet (NL)": {
-        "FC Porto": 1.05,
-        "Nacional": 23.0,
-        "Draw": 10.0
+        "FC Porto": 1.07,
+        "Nacional": 21.0,
+        "Draw": 9.0
       },
       "Marathon Bet": {
         "FC Porto": 1.08,
         "Nacional": 23.0,
-        "Draw": 9.2
+        "Draw": 9.3
       },
       "Winamax (DE)": {
-        "FC Porto": 1.09,
-        "Nacional": 19.0,
-        "Draw": 9.5
+        "FC Porto": 1.08,
+        "Nacional": 20.0,
+        "Draw": 10.5
       },
       "LeoVegas (SE)": {
-        "FC Porto": 1.04,
-        "Nacional": 23.0,
-        "Draw": 10.0
+        "FC Porto": 1.06,
+        "Nacional": 21.0,
+        "Draw": 9.0
       },
       "Winamax (FR)": {
         "FC Porto": 1.08,
-        "Nacional": 18.0,
-        "Draw": 9.0
+        "Nacional": 20.0,
+        "Draw": 10.5
       },
       "Unibet (FR)": {
-        "FC Porto": 1.08,
-        "Nacional": 18.0,
+        "FC Porto": 1.1,
+        "Nacional": 20.0,
         "Draw": 9.0
       },
       "William Hill": {
@@ -343,59 +236,146 @@
         "Draw": 10.0
       },
       "Unibet (SE)": {
-        "FC Porto": 1.05,
-        "Nacional": 23.0,
-        "Draw": 10.0
+        "FC Porto": 1.07,
+        "Nacional": 21.0,
+        "Draw": 9.0
       },
       "PMU (FR)": {
-        "FC Porto": 1.03,
-        "Nacional": 21.0,
-        "Draw": 10.0
+        "FC Porto": 1.09,
+        "Nacional": 20.0,
+        "Draw": 9.0
       },
       "Betclic (FR)": {
-        "FC Porto": 1.07,
-        "Nacional": 19.5,
-        "Draw": 8.75
+        "FC Porto": 1.1,
+        "Nacional": 18.5,
+        "Draw": 8.5
       },
       "Pinnacle": {
-        "FC Porto": 1.1,
-        "Nacional": 22.57,
-        "Draw": 11.19
+        "FC Porto": 1.12,
+        "Nacional": 22.09,
+        "Draw": 10.64
       },
       "Tipico": {
         "FC Porto": 1.07,
         "Nacional": 22.0,
         "Draw": 11.0
       },
-      "BetOnline.ag": {
-        "FC Porto": 1.09,
-        "Nacional": 18.0,
-        "Draw": 10.0
-      },
       "Nordic Bet": {
         "FC Porto": 1.08,
-        "Nacional": 24.0,
+        "Nacional": 22.0,
         "Draw": 9.3
       },
       "Betsson": {
         "FC Porto": 1.08,
-        "Nacional": 24.0,
+        "Nacional": 22.0,
         "Draw": 9.3
       },
       "Betfair": {
         "FC Porto": 1.12,
-        "Nacional": 27.0,
+        "Nacional": 30.0,
         "Draw": 12.5
       },
       "Coolbet": {
-        "FC Porto": 1.11,
+        "FC Porto": 1.12,
         "Nacional": 22.5,
-        "Draw": 11.0
+        "Draw": 10.0
       },
       "Matchbook": {
         "FC Porto": 1.12,
-        "Nacional": 28.0,
+        "Nacional": 30.0,
         "Draw": 12.5
+      }
+    },
+    "5bd0718ad7cf15ce06f974c5d07cab1d:h2h": {
+      "Pinnacle": {
+        "Melbourne Victory": 2.34,
+        "Wellington Phoenix FC": 3.06,
+        "Draw": 3.54
+      },
+      "888sport": {
+        "Melbourne Victory": 2.2,
+        "Wellington Phoenix FC": 2.9,
+        "Draw": 3.4
+      },
+      "Unibet (FR)": {
+        "Melbourne Victory": 2.1,
+        "Wellington Phoenix FC": 2.75,
+        "Draw": 3.3
+      },
+      "Winamax (FR)": {
+        "Melbourne Victory": 2.15,
+        "Wellington Phoenix FC": 2.6,
+        "Draw": 3.3
+      },
+      "Winamax (DE)": {
+        "Melbourne Victory": 2.2,
+        "Wellington Phoenix FC": 2.7,
+        "Draw": 3.45
+      },
+      "Nordic Bet": {
+        "Melbourne Victory": 2.25,
+        "Wellington Phoenix FC": 2.9,
+        "Draw": 3.4
+      },
+      "Betsson": {
+        "Melbourne Victory": 2.25,
+        "Wellington Phoenix FC": 2.9,
+        "Draw": 3.4
+      },
+      "William Hill": {
+        "Melbourne Victory": 2.2,
+        "Wellington Phoenix FC": 2.9,
+        "Draw": 3.4
+      },
+      "Marathon Bet": {
+        "Melbourne Victory": 2.18,
+        "Wellington Phoenix FC": 2.96,
+        "Draw": 3.6
+      },
+      "Codere (IT)": {
+        "Melbourne Victory": 2.34,
+        "Wellington Phoenix FC": 2.9,
+        "Draw": 3.4
+      },
+      "Betfair": {
+        "Melbourne Victory": 2.4,
+        "Wellington Phoenix FC": 3.05,
+        "Draw": 3.7
+      },
+      "PMU (FR)": {
+        "Melbourne Victory": 2.07,
+        "Wellington Phoenix FC": 2.88,
+        "Draw": 3.35
+      },
+      "LeoVegas (SE)": {
+        "Melbourne Victory": 2.14,
+        "Wellington Phoenix FC": 3.0,
+        "Draw": 3.5
+      },
+      "Unibet (NL)": {
+        "Melbourne Victory": 2.15,
+        "Wellington Phoenix FC": 3.0,
+        "Draw": 3.5
+      },
+      "Unibet (SE)": {
+        "Melbourne Victory": 2.15,
+        "Wellington Phoenix FC": 3.0,
+        "Draw": 3.5
+      },
+      "GTbets": {
+        "Melbourne Victory": 2.22,
+        "Wellington Phoenix FC": 3.0,
+        "Draw": 3.62
+      },
+      "Coolbet": {
+        "Melbourne Victory": 2.3,
+        "Wellington Phoenix FC": 2.95,
+        "Draw": 3.6
+      },
+      "Matchbook": {
+        "Melbourne Victory": 2.34,
+        "Wellington Phoenix FC": 3.0,
+        "Draw": 3.6
       }
     }
   },
