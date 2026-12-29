@@ -442,22 +442,6 @@
   "alerted": [],
   "pending_results": [
     {
-      "state_key": "cfbfb43e7ffde821b9f5377284a52e5b:h2h",
-      "event_id": "cfbfb43e7ffde821b9f5377284a52e5b",
-      "sport_key": "soccer",
-      "competition": "Super League - Greece",
-      "home_team": "Olympiakos Piraeus",
-      "away_team": "AEK Athens",
-      "commence_time": "2026-12-23T17:59:00Z",
-      "market_label": "Cotes 1X2",
-      "selection": "AEK Athens",
-      "odds_at_alert": 13.0,
-      "stake_pct": 3.0,
-      "confidence": 11,
-      "alert_type": "value",
-      "alerted_at": "2026-12-23T18:56:41.235838+00:00"
-    },
-    {
       "state_key": "e5f81612089ea2b792405e98633bc293:h2h",
       "event_id": "e5f81612089ea2b792405e98633bc293",
       "sport_key": "soccer",
