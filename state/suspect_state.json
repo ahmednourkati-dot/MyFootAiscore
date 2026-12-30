@@ -1,117 +1,20 @@
 {
   "snapshots": {
-    "29b8f0d387bbc9a8a20de52dabbb890a:h2h": {
-      "Unibet (FR)": {
-        "Brisbane Roar": 1.76,
-        "Perth Glory": 3.6,
-        "Draw": 3.5
-      },
-      "Winamax (FR)": {
-        "Brisbane Roar": 1.76,
-        "Perth Glory": 3.4,
-        "Draw": 3.55
-      },
-      "William Hill": {
-        "Brisbane Roar": 1.85,
-        "Perth Glory": 3.75,
-        "Draw": 3.5
-      },
-      "888sport": {
-        "Brisbane Roar": 1.85,
-        "Perth Glory": 3.75,
-        "Draw": 3.5
-      },
-      "Marathon Bet": {
-        "Brisbane Roar": 1.8,
-        "Perth Glory": 3.98,
-        "Draw": 3.72
-      },
-      "Winamax (DE)": {
-        "Brisbane Roar": 1.8,
-        "Perth Glory": 3.55,
-        "Draw": 3.7
-      },
-      "Pinnacle": {
-        "Brisbane Roar": 1.9,
-        "Perth Glory": 4.0,
-        "Draw": 3.89
-      },
-      "Nordic Bet": {
-        "Brisbane Roar": 1.88,
-        "Perth Glory": 3.7,
-        "Draw": 3.6
-      },
-      "Betsson": {
-        "Brisbane Roar": 1.88,
-        "Perth Glory": 3.7,
-        "Draw": 3.6
-      },
-      "Betfair": {
-        "Brisbane Roar": 1.94,
-        "Perth Glory": 4.1,
-        "Draw": 3.9
-      },
-      "Codere (IT)": {
-        "Brisbane Roar": 1.87,
-        "Perth Glory": 3.85,
-        "Draw": 3.6
-      },
-      "PMU (FR)": {
-        "Brisbane Roar": 1.85,
-        "Perth Glory": 3.45,
-        "Draw": 3.3
-      },
-      "LeoVegas (SE)": {
-        "Brisbane Roar": 1.77,
-        "Perth Glory": 3.7,
-        "Draw": 3.8
-      },
-      "Unibet (NL)": {
-        "Brisbane Roar": 1.93,
-        "Perth Glory": 3.6,
-        "Draw": 3.45
-      },
-      "Unibet (SE)": {
-        "Brisbane Roar": 1.93,
-        "Perth Glory": 3.6,
-        "Draw": 3.45
-      },
-      "GTbets": {
-        "Brisbane Roar": 1.88,
-        "Perth Glory": 3.83,
-        "Draw": 3.76
-      },
-      "Coolbet": {
-        "Brisbane Roar": 1.88,
-        "Perth Glory": 3.85,
-        "Draw": 3.85
-      },
-      "BetOnline.ag": {
-        "Brisbane Roar": 1.87,
-        "Perth Glory": 4.12,
-        "Draw": 3.89
-      },
-      "Matchbook": {
-        "Brisbane Roar": 1.92,
-        "Perth Glory": 4.3,
-        "Draw": 3.9
-      }
-    },
     "dd26c58d8d16d61459d2f466db206ed5:h2h": {
       "Pinnacle": {
         "Arsenal": 1.54,
-        "Fulham": 6.66,
-        "Draw": 4.25
+        "Fulham": 6.93,
+        "Draw": 4.19
       },
       "Unibet (FR)": {
-        "Arsenal": 1.5,
-        "Fulham": 5.8,
+        "Arsenal": 1.52,
+        "Fulham": 6.4,
         "Draw": 4.15
       },
       "Winamax (FR)": {
-        "Arsenal": 1.49,
-        "Fulham": 5.9,
-        "Draw": 4.2
+        "Arsenal": 1.5,
+        "Fulham": 6.0,
+        "Draw": 4.0
       },
       "Marathon Bet": {
         "Arsenal": 1.53,
@@ -124,9 +27,9 @@
         "Draw": 4.41
       },
       "Betclic (FR)": {
-        "Arsenal": 1.51,
-        "Fulham": 5.9,
-        "Draw": 4.1
+        "Arsenal": 1.52,
+        "Fulham": 6.4,
+        "Draw": 4.15
       },
       "William Hill": {
         "Arsenal": 1.5,
@@ -139,39 +42,39 @@
         "Draw": 4.0
       },
       "Winamax (DE)": {
-        "Arsenal": 1.5,
+        "Arsenal": 1.52,
         "Fulham": 6.0,
-        "Draw": 4.3
+        "Draw": 4.1
       },
       "MyBookie.ag": {
-        "Arsenal": 1.53,
-        "Fulham": 6.0,
+        "Arsenal": 1.52,
+        "Fulham": 6.1,
         "Draw": 4.2
       },
       "Tipico": {
-        "Arsenal": 1.5,
-        "Fulham": 6.7,
-        "Draw": 4.1
+        "Arsenal": 1.47,
+        "Fulham": 7.0,
+        "Draw": 4.2
       },
       "Betfair": {
-        "Arsenal": 1.57,
-        "Fulham": 7.2,
+        "Arsenal": 1.55,
+        "Fulham": 7.6,
         "Draw": 4.4
       },
       "Everygame": {
-        "Arsenal": 1.5,
-        "Fulham": 6.25,
-        "Draw": 4.0
+        "Arsenal": 1.53,
+        "Fulham": 6.75,
+        "Draw": 4.1
       },
       "Betsson": {
-        "Arsenal": 1.5,
-        "Fulham": 6.62,
-        "Draw": 4.26
+        "Arsenal": 1.51,
+        "Fulham": 6.77,
+        "Draw": 4.15
       },
       "Nordic Bet": {
         "Arsenal": 1.5,
-        "Fulham": 6.6,
-        "Draw": 4.25
+        "Fulham": 6.7,
+        "Draw": 4.15
       },
       "PMU (FR)": {
         "Arsenal": 1.5,
@@ -185,7 +88,7 @@
       },
       "LeoVegas (SE)": {
         "Arsenal": 1.53,
-        "Fulham": 6.0,
+        "Fulham": 6.25,
         "Draw": 4.3
       },
       "Unibet (SE)": {
@@ -194,8 +97,8 @@
         "Draw": 4.5
       },
       "Matchbook": {
-        "Arsenal": 1.57,
-        "Fulham": 7.2,
+        "Arsenal": 1.55,
+        "Fulham": 7.6,
         "Draw": 4.4
       },
       "GTbets": {
@@ -205,166 +108,166 @@
       },
       "BetOnline.ag": {
         "Arsenal": 1.52,
-        "Fulham": 6.58,
-        "Draw": 4.43
+        "Fulham": 7.0,
+        "Draw": 4.25
       },
       "Codere (IT)": {
-        "Arsenal": 1.54,
-        "Fulham": 6.2,
-        "Draw": 4.1
+        "Arsenal": 1.55,
+        "Fulham": 6.0,
+        "Draw": 4.0
       },
       "BetAnything": {
         "Arsenal": 1.52,
-        "Fulham": 6.58,
-        "Draw": 4.43
+        "Fulham": 7.0,
+        "Draw": 4.25
       },
       "Coolbet": {
-        "Arsenal": 1.53,
-        "Fulham": 7.2,
-        "Draw": 4.38
+        "Arsenal": 1.54,
+        "Fulham": 7.32,
+        "Draw": 4.25
       }
     },
     "614e16c3fea8e90c03ccb61f5f66eea7:h2h": {
       "Pinnacle": {
-        "Bournemouth": 1.99,
-        "Crystal Palace": 3.83,
-        "Draw": 3.72
+        "Bournemouth": 2.05,
+        "Crystal Palace": 3.78,
+        "Draw": 3.66
       },
       "Unibet (FR)": {
-        "Bournemouth": 1.92,
-        "Crystal Palace": 3.5,
-        "Draw": 3.5
+        "Bournemouth": 1.94,
+        "Crystal Palace": 3.4,
+        "Draw": 3.4
       },
       "Winamax (FR)": {
-        "Bournemouth": 1.88,
-        "Crystal Palace": 3.45,
-        "Draw": 3.65
+        "Bournemouth": 1.94,
+        "Crystal Palace": 3.3,
+        "Draw": 3.6
       },
       "Marathon Bet": {
-        "Bournemouth": 1.98,
-        "Crystal Palace": 3.74,
-        "Draw": 3.7
+        "Bournemouth": 2.06,
+        "Crystal Palace": 3.58,
+        "Draw": 3.6
       },
       "1xBet": {
-        "Bournemouth": 2.03,
-        "Crystal Palace": 3.84,
-        "Draw": 3.8
+        "Bournemouth": 2.12,
+        "Crystal Palace": 3.67,
+        "Draw": 3.69
       },
       "Betclic (FR)": {
-        "Bournemouth": 1.92,
+        "Bournemouth": 2.0,
         "Crystal Palace": 3.58,
         "Draw": 3.58
       },
       "William Hill": {
-        "Bournemouth": 1.95,
-        "Crystal Palace": 3.6,
-        "Draw": 3.5
+        "Bournemouth": 2.0,
+        "Crystal Palace": 3.5,
+        "Draw": 3.4
       },
       "888sport": {
-        "Bournemouth": 1.95,
+        "Bournemouth": 2.0,
         "Crystal Palace": 3.5,
-        "Draw": 3.5
+        "Draw": 3.4
       },
       "Winamax (DE)": {
-        "Bournemouth": 1.9,
-        "Crystal Palace": 3.5,
-        "Draw": 3.75
+        "Bournemouth": 1.96,
+        "Crystal Palace": 3.4,
+        "Draw": 3.65
       },
       "MyBookie.ag": {
-        "Bournemouth": 1.99,
+        "Bournemouth": 2.02,
+        "Crystal Palace": 3.55,
+        "Draw": 3.55
+      },
+      "Tipico": {
+        "Bournemouth": 1.97,
         "Crystal Palace": 3.6,
         "Draw": 3.6
       },
-      "Tipico": {
-        "Bournemouth": 1.95,
-        "Crystal Palace": 3.6,
+      "Betfair": {
+        "Bournemouth": 2.1,
+        "Crystal Palace": 3.85,
         "Draw": 3.7
       },
-      "Betfair": {
-        "Bournemouth": 2.06,
-        "Crystal Palace": 3.9,
-        "Draw": 3.85
-      },
       "Everygame": {
-        "Bournemouth": 1.95,
+        "Bournemouth": 2.0,
         "Crystal Palace": 3.65,
         "Draw": 3.5
       },
       "Betsson": {
-        "Bournemouth": 1.97,
-        "Crystal Palace": 3.73,
-        "Draw": 3.61
+        "Bournemouth": 1.99,
+        "Crystal Palace": 3.72,
+        "Draw": 3.56
       },
       "Nordic Bet": {
-        "Bournemouth": 1.98,
+        "Bournemouth": 2.0,
         "Crystal Palace": 3.75,
-        "Draw": 3.6
+        "Draw": 3.55
       },
       "Unibet (SE)": {
-        "Bournemouth": 1.97,
-        "Crystal Palace": 3.85,
-        "Draw": 3.85
+        "Bournemouth": 2.07,
+        "Crystal Palace": 3.6,
+        "Draw": 3.8
       },
       "Unibet (NL)": {
-        "Bournemouth": 1.97,
-        "Crystal Palace": 3.85,
-        "Draw": 3.85
+        "Bournemouth": 2.07,
+        "Crystal Palace": 3.6,
+        "Draw": 3.8
       },
       "PMU (FR)": {
-        "Bournemouth": 1.85,
-        "Crystal Palace": 3.45,
-        "Draw": 3.5
+        "Bournemouth": 1.93,
+        "Crystal Palace": 3.3,
+        "Draw": 3.45
       },
       "LeoVegas (SE)": {
-        "Bournemouth": 2.0,
+        "Bournemouth": 2.02,
         "Crystal Palace": 3.6,
-        "Draw": 3.65
+        "Draw": 3.6
       },
       "Matchbook": {
-        "Bournemouth": 2.06,
-        "Crystal Palace": 3.9,
-        "Draw": 3.85
+        "Bournemouth": 2.1,
+        "Crystal Palace": 3.85,
+        "Draw": 3.7
       },
       "GTbets": {
         "Bournemouth": 1.95,
         "Crystal Palace": 3.65,
-        "Draw": 3.8
+        "Draw": 3.61
       },
       "BetOnline.ag": {
-        "Bournemouth": 1.94,
-        "Crystal Palace": 3.86,
-        "Draw": 3.81
+        "Bournemouth": 2.05,
+        "Crystal Palace": 3.68,
+        "Draw": 3.62
       },
       "Codere (IT)": {
-        "Bournemouth": 1.99,
+        "Bournemouth": 2.0,
         "Crystal Palace": 3.6,
-        "Draw": 3.6
+        "Draw": 3.55
       },
       "BetAnything": {
-        "Bournemouth": 1.94,
-        "Crystal Palace": 3.86,
-        "Draw": 3.81
+        "Bournemouth": 2.05,
+        "Crystal Palace": 3.68,
+        "Draw": 3.62
       },
       "Coolbet": {
-        "Bournemouth": 2.01,
-        "Crystal Palace": 3.83,
-        "Draw": 3.82
+        "Bournemouth": 2.05,
+        "Crystal Palace": 3.8,
+        "Draw": 3.7
       }
     },
     "59173e89b34c91bdb63264dfe7bc8d44:h2h": {
       "Pinnacle": {
-        "Brentford": 1.75,
-        "Coventry City": 4.53,
-        "Draw": 4.18
+        "Brentford": 1.74,
+        "Coventry City": 4.7,
+        "Draw": 4.15
       },
       "Unibet (FR)": {
-        "Brentford": 1.69,
-        "Coventry City": 4.1,
-        "Draw": 3.9
+        "Brentford": 1.67,
+        "Coventry City": 4.2,
+        "Draw": 3.8
       },
       "Winamax (FR)": {
-        "Brentford": 1.68,
-        "Coventry City": 3.9,
+        "Brentford": 1.66,
+        "Coventry City": 4.0,
         "Draw": 4.0
       },
       "Marathon Bet": {
@@ -378,8 +281,8 @@
         "Draw": 4.26
       },
       "Betclic (FR)": {
-        "Brentford": 1.68,
-        "Coventry City": 4.25,
+        "Brentford": 1.7,
+        "Coventry City": 4.35,
         "Draw": 4.0
       },
       "William Hill": {
@@ -393,63 +296,63 @@
         "Draw": 3.9
       },
       "Winamax (DE)": {
-        "Brentford": 1.7,
-        "Coventry City": 4.0,
+        "Brentford": 1.68,
+        "Coventry City": 4.1,
         "Draw": 4.1
       },
       "MyBookie.ag": {
-        "Brentford": 1.74,
-        "Coventry City": 4.3,
+        "Brentford": 1.72,
+        "Coventry City": 4.4,
         "Draw": 4.0
       },
       "Tipico": {
-        "Brentford": 1.7,
-        "Coventry City": 4.4,
+        "Brentford": 1.67,
+        "Coventry City": 4.6,
         "Draw": 4.1
       },
       "Betfair": {
-        "Brentford": 1.79,
-        "Coventry City": 4.7,
+        "Brentford": 1.78,
+        "Coventry City": 4.8,
         "Draw": 4.3
       },
       "Everygame": {
         "Brentford": 1.7,
-        "Coventry City": 4.33,
+        "Coventry City": 4.6,
         "Draw": 4.0
       },
       "Betsson": {
-        "Brentford": 1.7,
-        "Coventry City": 4.58,
-        "Draw": 4.06
+        "Brentford": 1.73,
+        "Coventry City": 4.55,
+        "Draw": 3.94
       },
       "Nordic Bet": {
-        "Brentford": 1.7,
+        "Brentford": 1.72,
         "Coventry City": 4.55,
-        "Draw": 4.05
+        "Draw": 3.95
       },
       "LeoVegas (SE)": {
-        "Brentford": 1.75,
-        "Coventry City": 4.3,
+        "Brentford": 1.73,
+        "Coventry City": 4.4,
         "Draw": 4.1
       },
       "Unibet (SE)": {
-        "Brentford": 1.76,
-        "Coventry City": 4.5,
+        "Brentford": 1.72,
+        "Coventry City": 4.75,
         "Draw": 4.35
       },
       "PMU (FR)": {
-        "Brentford": 1.66,
-        "Coventry City": 4.0,
+        "Brentford": 1.67,
+        "Coventry City": 4.25,
         "Draw": 3.9
       },
       "Unibet (NL)": {
-        "Brentford": 1.76,
-        "Coventry City": 4.5,
+        "Brentford": 1.71,
+        "Coventry City": 4.75,
         "Draw": 4.35
       },
       "Matchbook": {
-        "Brentford": 1.79,
-        "Coventry City": 4.7,
+        "Brentford": 1.78,
+        "Coventry City": 4.8,
         "Draw": 4.3
       },
       "GTbets": {
@@ -459,23 +362,150 @@
       },
       "BetOnline.ag": {
         "Brentford": 1.74,
-        "Coventry City": 4.5,
-        "Draw": 4.24
+        "Coventry City": 4.58,
+        "Draw": 4.15
       },
       "Codere (IT)": {
-        "Brentford": 1.75,
-        "Coventry City": 4.3,
+        "Brentford": 1.73,
+        "Coventry City": 4.4,
         "Draw": 3.9
       },
       "BetAnything": {
         "Brentford": 1.74,
-        "Coventry City": 4.5,
-        "Draw": 4.24
+        "Coventry City": 4.58,
+        "Draw": 4.15
       },
       "Coolbet": {
         "Brentford": 1.77,
-        "Coventry City": 4.55,
-        "Draw": 4.24
+        "Coventry City": 4.62,
+        "Draw": 4.18
+      }
+    },
+    "f75d58e41afc77de7f5e1fbf892a579d:h2h": {
+      "Pinnacle": {
+        "Manchester United": 1.57,
+        "Sunderland": 5.83,
+        "Draw": 4.46
+      },
+      "Unibet (FR)": {
+        "Manchester United": 1.51,
+        "Sunderland": 5.3,
+        "Draw": 4.0
+      },
+      "Winamax (FR)": {
+        "Manchester United": 1.52,
+        "Sunderland": 5.1,
+        "Draw": 4.2
+      },
+      "Marathon Bet": {
+        "Manchester United": 1.56,
+        "Sunderland": 6.0,
+        "Draw": 4.45
+      },
+      "1xBet": {
+        "Manchester United": 1.59,
+        "Sunderland": 6.1,
+        "Draw": 4.53
+      },
+      "Betclic (FR)": {
+        "Manchester United": 1.53,
+        "Sunderland": 5.75,
+        "Draw": 4.3
+      },
+      "William Hill": {
+        "Manchester United": 1.55,
+        "Sunderland": 5.5,
+        "Draw": 4.2
+      },
+      "888sport": {
+        "Manchester United": 1.53,
+        "Sunderland": 5.5,
+        "Draw": 4.0
+      },
+      "Winamax (DE)": {
+        "Manchester United": 1.54,
+        "Sunderland": 5.3,
+        "Draw": 4.3
+      },
+      "MyBookie.ag": {
+        "Manchester United": 1.55,
+        "Sunderland": 5.6,
+        "Draw": 4.2
+      },
+      "Tipico": {
+        "Manchester United": 1.52,
+        "Sunderland": 5.7,
+        "Draw": 4.4
+      },
+      "Betfair": {
+        "Manchester United": 1.6,
+        "Sunderland": 6.2,
+        "Draw": 4.5
+      },
+      "Everygame": {
+        "Manchester United": 1.55,
+        "Sunderland": 5.5,
+        "Draw": 4.33
+      },
+      "Betsson": {
+        "Manchester United": 1.58,
+        "Sunderland": 5.57,
+        "Draw": 4.18
+      },
+      "Nordic Bet": {
+        "Manchester United": 1.58,
+        "Sunderland": 5.6,
+        "Draw": 4.2
+      },
+      "Unibet (SE)": {
+        "Manchester United": 1.61,
+        "Sunderland": 5.8,
+        "Draw": 4.4
+      },
+      "Unibet (NL)": {
+        "Manchester United": 1.6,
+        "Sunderland": 5.8,
+        "Draw": 4.4
+      },
+      "PMU (FR)": {
+        "Manchester United": 1.54,
+        "Sunderland": 5.1,
+        "Draw": 3.95
+      },
+      "LeoVegas (SE)": {
+        "Manchester United": 1.55,
+        "Sunderland": 5.75,
+        "Draw": 4.33
+      },
+      "Matchbook": {
+        "Manchester United": 1.6,
+        "Sunderland": 6.2,
+        "Draw": 4.5
+      },
+      "GTbets": {
+        "Manchester United": 1.55,
+        "Sunderland": 5.55,
+        "Draw": 4.25
+      },
+      "BetOnline.ag": {
+        "Manchester United": 1.55,
+        "Sunderland": 5.9,
+        "Draw": 4.5
+      },
+      "Codere (IT)": {
+        "Manchester United": 1.56,
+        "Sunderland": 5.8,
+        "Draw": 4.1
+      },
+      "BetAnything": {
+        "Manchester United": 1.55,
+        "Sunderland": 5.9,
+        "Draw": 4.5
+      },
+      "Coolbet": {
+        "Manchester United": 1.58,
+        "Sunderland": 6.0,
+        "Draw": 4.5
       }
     }
   },
