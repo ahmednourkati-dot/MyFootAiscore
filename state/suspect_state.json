@@ -1,241 +1,20 @@
 {
   "snapshots": {
-    "9d9180226dc7290c9f2031a598678ed0:h2h": {
-      "Pinnacle": {
-        "Alverca": 5.09,
-        "Estoril": 6.3,
-        "Draw": 1.42
-      },
-      "Betsson": {
-        "Alverca": 5.35,
-        "Estoril": 6.8,
-        "Draw": 1.31
-      },
-      "Marathon Bet": {
-        "Alverca": 5.05,
-        "Estoril": 6.55,
-        "Draw": 1.32
-      },
-      "Winamax (DE)": {
-        "Alverca": 5.2,
-        "Estoril": 6.5,
-        "Draw": 1.32
-      },
-      "Winamax (FR)": {
-        "Alverca": 5.0,
-        "Estoril": 6.25,
-        "Draw": 1.31
-      },
-      "888sport": {
-        "Alverca": 5.5,
-        "Estoril": 6.5,
-        "Draw": 1.33
-      },
-      "Unibet (FR)": {
-        "Alverca": 4.5,
-        "Estoril": 6.0,
-        "Draw": 1.3
-      },
-      "Nordic Bet": {
-        "Alverca": 5.35,
-        "Estoril": 6.8,
-        "Draw": 1.31
-      },
-      "William Hill": {
-        "Alverca": 4.8,
-        "Estoril": 6.0,
-        "Draw": 1.36
-      },
-      "Tipico": {
-        "Alverca": 6.0,
-        "Estoril": 6.5,
-        "Draw": 1.3
-      },
-      "Betclic (FR)": {
-        "Alverca": 4.85,
-        "Estoril": 6.0,
-        "Draw": 1.39
-      },
-      "PMU (FR)": {
-        "Alverca": 4.5,
-        "Estoril": 7.0,
-        "Draw": 1.25
-      },
-      "Unibet (NL)": {
-        "Alverca": 4.9,
-        "Estoril": 8.0,
-        "Draw": 1.34
-      },
-      "Unibet (SE)": {
-        "Alverca": 5.8,
-        "Estoril": 8.0,
-        "Draw": 1.28
-      },
-      "Betfair": {
-        "Alverca": 5.4,
-        "Estoril": 6.8,
-        "Draw": 1.48
-      },
-      "Coolbet": {
-        "Alverca": 5.75,
-        "Estoril": 7.5,
-        "Draw": 1.35
-      },
-      "Matchbook": {
-        "Alverca": 6.8,
-        "Estoril": 6.6,
-        "Draw": 1.37
-      }
-    },
-    "9c2249676e25040a6e28e430b8067ed3:h2h": {
-      "Winamax (FR)": {
-        "Chelsea": 1.0,
-        "Ipswich Town": 190.0,
-        "Draw": 40.0
-      },
-      "Betclic (FR)": {
-        "Chelsea": 1.0,
-        "Ipswich Town": 100.0,
-        "Draw": 100.0
-      },
-      "888sport": {
-        "Chelsea": 1.0,
-        "Ipswich Town": 151.0,
-        "Draw": 56.0
-      },
-      "Winamax (DE)": {
-        "Chelsea": 1.0,
-        "Ipswich Town": 200.0,
-        "Draw": 40.0
-      },
-      "Betfair": {
-        "Chelsea": 1.01,
-        "Ipswich Town": 350.0,
-        "Draw": 70.0
-      },
-      "Nordic Bet": {
-        "Chelsea": 1.0,
-        "Ipswich Town": 34.0,
-        "Draw": 29.0
-      },
-      "Betsson": {
-        "Chelsea": 1.0,
-        "Ipswich Town": 34.0,
-        "Draw": 29.0
-      },
-      "William Hill": {
-        "Chelsea": 1.0,
-        "Ipswich Town": 151.0,
-        "Draw": 46.0
-      }
-    },
-    "3a22512dccf13c475e6592e80fc898e3:h2h": {
-      "Pinnacle": {
-        "Aston Villa": 7.44,
-        "Liverpool": 1.87,
-        "Draw": 2.54
-      },
-      "Unibet (FR)": {
-        "Aston Villa": 40.0,
-        "Liverpool": 1.08,
-        "Draw": 6.5
-      },
-      "Winamax (FR)": {
-        "Aston Villa": 44.0,
-        "Liverpool": 1.09,
-        "Draw": 6.75
-      },
-      "Marathon Bet": {
-        "Aston Villa": 46.0,
-        "Liverpool": 1.09,
-        "Draw": 8.3
-      },
-      "Betclic (FR)": {
-        "Aston Villa": 55.0,
-        "Liverpool": 1.09,
-        "Draw": 8.25
-      },
-      "William Hill": {
-        "Aston Villa": 41.0,
-        "Liverpool": 1.11,
-        "Draw": 7.5
-      },
-      "888sport": {
-        "Aston Villa": 41.0,
-        "Liverpool": 1.11,
-        "Draw": 7.0
-      },
-      "Winamax (DE)": {
-        "Aston Villa": 46.0,
-        "Liverpool": 1.11,
-        "Draw": 7.0
-      },
-      "MyBookie.ag": {
-        "Aston Villa": 54.0,
-        "Liverpool": 1.09,
-        "Draw": 6.5
-      },
-      "Tipico": {
-        "Aston Villa": 50.0,
-        "Liverpool": 1.06,
-        "Draw": 8.0
-      },
-      "Betfair": {
-        "Aston Villa": 80.0,
-        "Liverpool": 1.14,
-        "Draw": 8.4
-      },
-      "Betsson": {
-        "Aston Villa": 39.0,
-        "Liverpool": 1.09,
-        "Draw": 6.8
-      },
-      "Nordic Bet": {
-        "Aston Villa": 39.0,
-        "Liverpool": 1.09,
-        "Draw": 6.8
-      },
-      "Unibet (SE)": {
-        "Aston Villa": 46.0,
-        "Liverpool": 1.09,
-        "Draw": 8.0
-      },
-      "Unibet (NL)": {
-        "Aston Villa": 46.0,
-        "Liverpool": 1.09,
-        "Draw": 8.0
-      },
-      "PMU (FR)": {
-        "Aston Villa": 36.0,
-        "Liverpool": 1.02,
-        "Draw": 7.0
-      },
-      "Matchbook": {
-        "Aston Villa": 80.0,
-        "Liverpool": 1.15,
-        "Draw": 7.8
-      },
-      "Coolbet": {
-        "Aston Villa": 66.0,
-        "Liverpool": 1.13,
-        "Draw": 7.5
-      }
-    },
     "404759627d9353d918fa7f6c73843fc3:h2h": {
       "888sport": {
-        "Central Coast Mariners": 4.5,
-        "Melbourne City": 1.65,
+        "Central Coast Mariners": 4.6,
+        "Melbourne City": 1.61,
         "Draw": 3.9
       },
       "William Hill": {
-        "Central Coast Mariners": 4.5,
-        "Melbourne City": 1.65,
+        "Central Coast Mariners": 4.6,
+        "Melbourne City": 1.62,
         "Draw": 3.9
       },
       "Winamax (DE)": {
-        "Central Coast Mariners": 4.3,
+        "Central Coast Mariners": 4.2,
         "Melbourne City": 1.6,
-        "Draw": 4.1
+        "Draw": 4.2
       },
       "Marathon Bet": {
         "Central Coast Mariners": 4.65,
@@ -243,19 +22,19 @@
         "Draw": 4.15
       },
       "Unibet (FR)": {
-        "Central Coast Mariners": 4.4,
-        "Melbourne City": 1.56,
-        "Draw": 3.8
+        "Central Coast Mariners": 4.3,
+        "Melbourne City": 1.54,
+        "Draw": 3.9
       },
       "Winamax (FR)": {
         "Central Coast Mariners": 4.1,
         "Melbourne City": 1.56,
-        "Draw": 3.95
+        "Draw": 4.0
       },
       "Betfair": {
         "Central Coast Mariners": 5.0,
         "Melbourne City": 1.73,
-        "Draw": 4.3
+        "Draw": 4.4
       },
       "Unibet (NL)": {
         "Central Coast Mariners": 4.4,
@@ -273,19 +52,19 @@
         "Draw": 3.8
       },
       "LeoVegas (SE)": {
-        "Central Coast Mariners": 4.8,
+        "Central Coast Mariners": 4.7,
         "Melbourne City": 1.55,
-        "Draw": 4.1
+        "Draw": 4.2
       },
       "Betsson": {
-        "Central Coast Mariners": 4.4,
+        "Central Coast Mariners": 4.65,
         "Melbourne City": 1.62,
-        "Draw": 4.05
+        "Draw": 3.85
       },
       "Nordic Bet": {
-        "Central Coast Mariners": 4.4,
+        "Central Coast Mariners": 4.65,
         "Melbourne City": 1.62,
-        "Draw": 4.05
+        "Draw": 3.85
       },
       "GTbets": {
         "Central Coast Mariners": 4.83,
@@ -294,28 +73,244 @@
       },
       "Coolbet": {
         "Central Coast Mariners": 4.75,
-        "Melbourne City": 1.67,
+        "Melbourne City": 1.68,
         "Draw": 4.2
       },
       "Codere (IT)": {
-        "Central Coast Mariners": 4.8,
-        "Melbourne City": 1.65,
-        "Draw": 3.95
+        "Central Coast Mariners": 4.6,
+        "Melbourne City": 1.66,
+        "Draw": 4.0
       },
       "Pinnacle": {
-        "Central Coast Mariners": 4.81,
-        "Melbourne City": 1.68,
-        "Draw": 4.32
+        "Central Coast Mariners": 4.83,
+        "Melbourne City": 1.69,
+        "Draw": 4.22
       },
       "BetOnline.ag": {
-        "Central Coast Mariners": 5.0,
-        "Melbourne City": 1.64,
-        "Draw": 4.18
+        "Central Coast Mariners": 4.83,
+        "Melbourne City": 1.69,
+        "Draw": 4.25
       },
       "Matchbook": {
-        "Central Coast Mariners": 4.8,
-        "Melbourne City": 1.72,
+        "Central Coast Mariners": 4.9,
+        "Melbourne City": 1.71,
+        "Draw": 4.3
+      }
+    },
+    "f7f562bed8d43042b53c0fab117a9f23:h2h": {
+      "Unibet (SE)": {
+        "Al-Ettifaq": 1.87,
+        "Al-Fayha": 3.55,
+        "Draw": 3.55
+      },
+      "LeoVegas (SE)": {
+        "Al-Ettifaq": 1.8,
+        "Al-Fayha": 3.7,
+        "Draw": 3.65
+      },
+      "Unibet (NL)": {
+        "Al-Ettifaq": 1.87,
+        "Al-Fayha": 3.55,
+        "Draw": 3.55
+      },
+      "PMU (FR)": {
+        "Al-Ettifaq": 1.76,
+        "Al-Fayha": 3.35,
+        "Draw": 3.35
+      },
+      "Winamax (FR)": {
+        "Al-Ettifaq": 1.84,
+        "Al-Fayha": 3.3,
+        "Draw": 3.6
+      },
+      "Winamax (DE)": {
+        "Al-Ettifaq": 1.88,
+        "Al-Fayha": 3.4,
+        "Draw": 3.65
+      },
+      "Betclic (FR)": {
+        "Al-Ettifaq": 1.85,
+        "Al-Fayha": 3.55,
+        "Draw": 3.58
+      },
+      "Pinnacle": {
+        "Al-Ettifaq": 1.92,
+        "Al-Fayha": 3.62,
+        "Draw": 4.0
+      },
+      "1xBet": {
+        "Al-Ettifaq": 1.91,
+        "Al-Fayha": 3.58,
+        "Draw": 3.74
+      },
+      "Unibet (FR)": {
+        "Al-Ettifaq": 1.82,
+        "Al-Fayha": 3.5,
+        "Draw": 3.5
+      },
+      "888sport": {
+        "Al-Ettifaq": 1.85,
+        "Al-Fayha": 3.4,
+        "Draw": 3.3
+      },
+      "William Hill": {
+        "Al-Ettifaq": 1.85,
+        "Al-Fayha": 3.4,
+        "Draw": 3.3
+      },
+      "Tipico": {
+        "Al-Ettifaq": 1.8,
+        "Al-Fayha": 3.7,
+        "Draw": 3.8
+      },
+      "Betfair": {
+        "Al-Ettifaq": 1.96,
+        "Al-Fayha": 3.8,
+        "Draw": 4.0
+      }
+    },
+    "dc5c1f7c4ce632bb40e429bbfd4518cc:h2h": {
+      "LeoVegas (SE)": {
+        "Al-Hazem": 3.3,
+        "Al-Kholood": 1.92,
+        "Draw": 3.65
+      },
+      "Unibet (SE)": {
+        "Al-Hazem": 3.25,
+        "Al-Kholood": 2.0,
+        "Draw": 3.4
+      },
+      "PMU (FR)": {
+        "Al-Hazem": 3.05,
+        "Al-Kholood": 1.88,
+        "Draw": 3.2
+      },
+      "Unibet (NL)": {
+        "Al-Hazem": 3.25,
+        "Al-Kholood": 2.0,
+        "Draw": 3.4
+      },
+      "Winamax (DE)": {
+        "Al-Hazem": 3.15,
+        "Al-Kholood": 1.96,
+        "Draw": 3.65
+      },
+      "Winamax (FR)": {
+        "Al-Hazem": 3.15,
+        "Al-Kholood": 1.96,
+        "Draw": 3.65
+      },
+      "Betclic (FR)": {
+        "Al-Hazem": 3.28,
+        "Al-Kholood": 1.88,
+        "Draw": 3.53
+      },
+      "Pinnacle": {
+        "Al-Hazem": 3.24,
+        "Al-Kholood": 2.04,
+        "Draw": 3.9
+      },
+      "1xBet": {
+        "Al-Hazem": 3.43,
+        "Al-Kholood": 1.97,
+        "Draw": 3.71
+      },
+      "Unibet (FR)": {
+        "Al-Hazem": 3.3,
+        "Al-Kholood": 1.9,
+        "Draw": 3.5
+      },
+      "888sport": {
+        "Al-Hazem": 3.1,
+        "Al-Kholood": 1.95,
+        "Draw": 3.3
+      },
+      "William Hill": {
+        "Al-Hazem": 3.1,
+        "Al-Kholood": 1.95,
+        "Draw": 3.3
+      },
+      "Tipico": {
+        "Al-Hazem": 3.3,
+        "Al-Kholood": 1.93,
+        "Draw": 3.8
+      },
+      "Betfair": {
+        "Al-Hazem": 3.4,
+        "Al-Kholood": 2.08,
+        "Draw": 3.85
+      }
+    },
+    "fa8c1cc558cd781c039dcc755a0e91ae:h2h": {
+      "Unibet (SE)": {
+        "Al-Ittihad": 1.54,
+        "Al-Taawoun": 4.9,
+        "Draw": 4.1
+      },
+      "LeoVegas (SE)": {
+        "Al-Ittihad": 1.42,
+        "Al-Taawoun": 5.75,
+        "Draw": 4.6
+      },
+      "Unibet (NL)": {
+        "Al-Ittihad": 1.54,
+        "Al-Taawoun": 4.9,
+        "Draw": 4.1
+      },
+      "PMU (FR)": {
+        "Al-Ittihad": 1.44,
+        "Al-Taawoun": 4.6,
+        "Draw": 3.85
+      },
+      "Pinnacle": {
+        "Al-Ittihad": 1.47,
+        "Al-Taawoun": 5.9,
+        "Draw": 4.72
+      },
+      "Betclic (FR)": {
+        "Al-Ittihad": 1.43,
+        "Al-Taawoun": 5.4,
+        "Draw": 4.3
+      },
+      "Winamax (FR)": {
+        "Al-Ittihad": 1.47,
+        "Al-Taawoun": 5.0,
+        "Draw": 4.4
+      },
+      "Winamax (DE)": {
+        "Al-Ittihad": 1.49,
+        "Al-Taawoun": 5.1,
+        "Draw": 4.5
+      },
+      "1xBet": {
+        "Al-Ittihad": 1.51,
+        "Al-Taawoun": 5.54,
+        "Draw": 4.44
+      },
+      "Unibet (FR)": {
+        "Al-Ittihad": 1.44,
+        "Al-Taawoun": 5.3,
         "Draw": 4.2
+      },
+      "888sport": {
+        "Al-Ittihad": 1.44,
+        "Al-Taawoun": 5.0,
+        "Draw": 4.0
+      },
+      "William Hill": {
+        "Al-Ittihad": 1.44,
+        "Al-Taawoun": 5.0,
+        "Draw": 4.0
+      },
+      "Tipico": {
+        "Al-Ittihad": 1.45,
+        "Al-Taawoun": 5.5,
+        "Draw": 4.6
+      },
+      "Betfair": {
+        "Al-Ittihad": 1.53,
+        "Al-Taawoun": 6.2,
+        "Draw": 4.7
       }
     }
   },
@@ -1955,47 +1950,5 @@
     }
   ],
   "results_history": [],
-  "value_alerted": [
-    "3a22512dccf13c475e6592e80fc898e3:h2h|888sport|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|888sport|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Betclic (FR)|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Betclic (FR)|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Betfair|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Betfair|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Betsson|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Betsson|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Coolbet|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Coolbet|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Marathon Bet|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Marathon Bet|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Matchbook|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Matchbook|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|MyBookie.ag|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|MyBookie.ag|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Nordic Bet|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Nordic Bet|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|PMU (FR)|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|PMU (FR)|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Tipico|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Tipico|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Unibet (FR)|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Unibet (FR)|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Unibet (NL)|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Unibet (NL)|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Unibet (SE)|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Unibet (SE)|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|William Hill|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|William Hill|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Winamax (DE)|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Winamax (DE)|Draw",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Winamax (FR)|Aston Villa",
-    "3a22512dccf13c475e6592e80fc898e3:h2h|Winamax (FR)|Draw",
-    "9d9180226dc7290c9f2031a598678ed0:h2h|Coolbet|Alverca",
-    "9d9180226dc7290c9f2031a598678ed0:h2h|Coolbet|Estoril",
-    "9d9180226dc7290c9f2031a598678ed0:h2h|Matchbook|Alverca",
-    "9d9180226dc7290c9f2031a598678ed0:h2h|Tipico|Alverca",
-    "9d9180226dc7290c9f2031a598678ed0:h2h|Unibet (NL)|Estoril",
-    "9d9180226dc7290c9f2031a598678ed0:h2h|Unibet (SE)|Alverca",
-    "9d9180226dc7290c9f2031a598678ed0:h2h|Unibet (SE)|Estoril"
-  ]
+  "value_alerted": []
 }
