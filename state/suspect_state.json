@@ -1,316 +1,381 @@
 {
   "snapshots": {
-    "f7f562bed8d43042b53c0fab117a9f23:h2h": {
-      "Unibet (SE)": {
-        "Al-Ettifaq": 1.87,
-        "Al-Fayha": 3.55,
-        "Draw": 3.55
-      },
-      "LeoVegas (SE)": {
-        "Al-Ettifaq": 1.85,
-        "Al-Fayha": 3.5,
-        "Draw": 3.7
-      },
-      "Unibet (NL)": {
-        "Al-Ettifaq": 1.87,
-        "Al-Fayha": 3.55,
-        "Draw": 3.55
-      },
-      "PMU (FR)": {
-        "Al-Ettifaq": 1.76,
-        "Al-Fayha": 3.35,
-        "Draw": 3.35
-      },
-      "Winamax (FR)": {
-        "Al-Ettifaq": 1.88,
-        "Al-Fayha": 3.2,
-        "Draw": 3.6
-      },
-      "Winamax (DE)": {
-        "Al-Ettifaq": 1.9,
-        "Al-Fayha": 3.25,
-        "Draw": 3.7
-      },
-      "Betclic (FR)": {
-        "Al-Ettifaq": 1.88,
-        "Al-Fayha": 3.43,
-        "Draw": 3.6
-      },
-      "Pinnacle": {
-        "Al-Ettifaq": 1.93,
-        "Al-Fayha": 3.62,
-        "Draw": 3.92
-      },
-      "1xBet": {
-        "Al-Ettifaq": 1.9,
-        "Al-Fayha": 3.56,
-        "Draw": 3.81
-      },
-      "Unibet (FR)": {
-        "Al-Ettifaq": 1.85,
-        "Al-Fayha": 3.4,
-        "Draw": 3.5
-      },
-      "888sport": {
-        "Al-Ettifaq": 1.91,
-        "Al-Fayha": 3.3,
-        "Draw": 3.4
-      },
-      "William Hill": {
-        "Al-Ettifaq": 1.91,
-        "Al-Fayha": 3.3,
-        "Draw": 3.4
-      },
-      "Tipico": {
-        "Al-Ettifaq": 1.8,
-        "Al-Fayha": 3.7,
-        "Draw": 3.8
-      },
-      "Betfair": {
-        "Al-Ettifaq": 1.97,
-        "Al-Fayha": 3.9,
-        "Draw": 3.95
-      }
-    },
-    "dc5c1f7c4ce632bb40e429bbfd4518cc:h2h": {
-      "LeoVegas (SE)": {
-        "Al-Hazem": 3.05,
-        "Al-Kholood": 2.02,
-        "Draw": 3.65
-      },
-      "Unibet (SE)": {
-        "Al-Hazem": 3.25,
-        "Al-Kholood": 1.97,
-        "Draw": 3.5
-      },
-      "PMU (FR)": {
-        "Al-Hazem": 3.05,
-        "Al-Kholood": 1.85,
-        "Draw": 3.25
-      },
-      "Unibet (NL)": {
-        "Al-Hazem": 3.25,
-        "Al-Kholood": 1.97,
-        "Draw": 3.5
-      },
-      "Winamax (DE)": {
-        "Al-Hazem": 2.95,
-        "Al-Kholood": 2.05,
-        "Draw": 3.65
-      },
-      "Winamax (FR)": {
-        "Al-Hazem": 2.95,
-        "Al-Kholood": 2.05,
-        "Draw": 3.65
-      },
-      "Betclic (FR)": {
-        "Al-Hazem": 3.05,
-        "Al-Kholood": 2.05,
-        "Draw": 3.5
-      },
-      "Pinnacle": {
-        "Al-Hazem": 3.26,
-        "Al-Kholood": 2.1,
-        "Draw": 3.76
-      },
-      "1xBet": {
-        "Al-Hazem": 3.24,
-        "Al-Kholood": 2.04,
-        "Draw": 3.68
-      },
-      "Unibet (FR)": {
-        "Al-Hazem": 3.0,
-        "Al-Kholood": 1.97,
-        "Draw": 3.5
-      },
-      "888sport": {
-        "Al-Hazem": 3.0,
-        "Al-Kholood": 2.0,
-        "Draw": 3.3
-      },
-      "William Hill": {
-        "Al-Hazem": 3.0,
-        "Al-Kholood": 2.0,
-        "Draw": 3.3
-      },
-      "Tipico": {
-        "Al-Hazem": 3.3,
-        "Al-Kholood": 1.95,
-        "Draw": 3.7
-      },
-      "Betfair": {
-        "Al-Hazem": 3.4,
-        "Al-Kholood": 2.18,
-        "Draw": 3.8
-      }
-    },
-    "fa8c1cc558cd781c039dcc755a0e91ae:h2h": {
-      "Unibet (SE)": {
-        "Al-Ittihad": 1.49,
-        "Al-Taawoun": 5.25,
-        "Draw": 4.25
-      },
-      "LeoVegas (SE)": {
-        "Al-Ittihad": 1.42,
-        "Al-Taawoun": 5.75,
-        "Draw": 4.6
-      },
-      "Unibet (NL)": {
-        "Al-Ittihad": 1.49,
-        "Al-Taawoun": 5.25,
-        "Draw": 4.25
-      },
-      "PMU (FR)": {
-        "Al-Ittihad": 1.4,
-        "Al-Taawoun": 4.9,
-        "Draw": 4.0
-      },
-      "Pinnacle": {
-        "Al-Ittihad": 1.47,
-        "Al-Taawoun": 6.02,
-        "Draw": 4.77
-      },
-      "Betclic (FR)": {
-        "Al-Ittihad": 1.44,
-        "Al-Taawoun": 5.5,
-        "Draw": 4.4
-      },
-      "Winamax (FR)": {
-        "Al-Ittihad": 1.46,
-        "Al-Taawoun": 5.0,
-        "Draw": 4.4
-      },
-      "Winamax (DE)": {
-        "Al-Ittihad": 1.47,
-        "Al-Taawoun": 5.2,
-        "Draw": 4.5
-      },
-      "1xBet": {
-        "Al-Ittihad": 1.51,
-        "Al-Taawoun": 5.54,
-        "Draw": 4.44
-      },
-      "Unibet (FR)": {
-        "Al-Ittihad": 1.46,
-        "Al-Taawoun": 5.4,
-        "Draw": 4.3
-      },
-      "888sport": {
-        "Al-Ittihad": 1.44,
-        "Al-Taawoun": 5.0,
-        "Draw": 4.0
-      },
-      "William Hill": {
-        "Al-Ittihad": 1.44,
-        "Al-Taawoun": 5.0,
-        "Draw": 4.0
-      },
-      "Tipico": {
-        "Al-Ittihad": 1.42,
-        "Al-Taawoun": 5.8,
-        "Draw": 4.7
-      },
-      "Betfair": {
-        "Al-Ittihad": 1.52,
-        "Al-Taawoun": 6.6,
-        "Draw": 5.0
-      }
-    },
     "78cc63b9496334fc174f074da3dd75a8:h2h": {
       "Betsson": {
-        "Adelaide United": 3.15,
-        "Auckland FC": 2.08,
+        "Adelaide United": 2.9,
+        "Auckland FC": 2.15,
         "Draw": 3.6
       },
       "Unibet (FR)": {
-        "Adelaide United": 3.1,
-        "Auckland FC": 1.87,
+        "Adelaide United": 2.8,
+        "Auckland FC": 1.98,
         "Draw": 3.6
       },
       "Nordic Bet": {
-        "Adelaide United": 3.15,
-        "Auckland FC": 2.08,
+        "Adelaide United": 2.9,
+        "Auckland FC": 2.15,
         "Draw": 3.6
       },
       "Winamax (FR)": {
-        "Adelaide United": 2.8,
-        "Auckland FC": 1.86,
-        "Draw": 3.6
+        "Adelaide United": 2.6,
+        "Auckland FC": 1.98,
+        "Draw": 3.65
       },
       "William Hill": {
-        "Adelaide United": 3.1,
-        "Auckland FC": 2.05,
+        "Adelaide United": 2.9,
+        "Auckland FC": 2.15,
         "Draw": 3.6
       },
       "Marathon Bet": {
-        "Adelaide United": 3.22,
-        "Auckland FC": 2.0,
-        "Draw": 3.78
+        "Adelaide United": 2.96,
+        "Auckland FC": 2.13,
+        "Draw": 3.74
       },
       "Winamax (DE)": {
-        "Adelaide United": 2.95,
-        "Auckland FC": 1.92,
+        "Adelaide United": 2.7,
+        "Auckland FC": 2.0,
         "Draw": 3.8
       },
       "888sport": {
-        "Adelaide United": 3.1,
-        "Auckland FC": 2.05,
+        "Adelaide United": 2.9,
+        "Auckland FC": 2.15,
         "Draw": 3.6
       },
       "Betfair": {
-        "Adelaide United": 3.3,
-        "Auckland FC": 2.22,
+        "Adelaide United": 3.15,
+        "Auckland FC": 2.26,
         "Draw": 4.0
       },
       "Unibet (NL)": {
         "Adelaide United": 3.2,
-        "Auckland FC": 2.05,
-        "Draw": 3.55
+        "Auckland FC": 2.04,
+        "Draw": 3.6
       },
       "PMU (FR)": {
         "Adelaide United": 3.05,
-        "Auckland FC": 1.96,
-        "Draw": 3.4
+        "Auckland FC": 1.95,
+        "Draw": 3.45
       },
       "Unibet (SE)": {
         "Adelaide United": 3.2,
-        "Auckland FC": 2.05,
-        "Draw": 3.55
+        "Auckland FC": 2.04,
+        "Draw": 3.6
       },
       "GTbets": {
-        "Adelaide United": 3.24,
-        "Auckland FC": 2.03,
+        "Adelaide United": 3.06,
+        "Auckland FC": 2.13,
         "Draw": 3.88
       },
       "Coolbet": {
-        "Adelaide United": 3.25,
-        "Auckland FC": 2.05,
+        "Adelaide United": 3.1,
+        "Auckland FC": 2.17,
         "Draw": 3.85
       },
       "Codere (IT)": {
-        "Adelaide United": 3.25,
-        "Auckland FC": 2.03,
+        "Adelaide United": 2.95,
+        "Auckland FC": 2.17,
         "Draw": 3.7
       },
       "Pinnacle": {
-        "Adelaide United": 3.16,
-        "Auckland FC": 2.13,
-        "Draw": 4.0
+        "Adelaide United": 3.01,
+        "Auckland FC": 2.23,
+        "Draw": 4.01
       },
       "BetOnline.ag": {
-        "Adelaide United": 3.25,
-        "Auckland FC": 2.04,
-        "Draw": 3.97
+        "Adelaide United": 3.03,
+        "Auckland FC": 2.2,
+        "Draw": 4.0
       },
       "LeoVegas (SE)": {
-        "Adelaide United": 3.15,
-        "Auckland FC": 1.92,
-        "Draw": 3.85
+        "Adelaide United": 2.95,
+        "Auckland FC": 2.02,
+        "Draw": 3.8
       },
       "Matchbook": {
-        "Adelaide United": 3.2,
-        "Auckland FC": 2.14,
+        "Adelaide United": 3.05,
+        "Auckland FC": 2.24,
         "Draw": 3.95
+      }
+    },
+    "1c3b9be32d8c785ff635f2d5a6e97c0b:h2h": {
+      "Betsson": {
+        "Macarthur FC": 4.65,
+        "Western Sydney Wanderers": 1.58,
+        "Draw": 4.3
+      },
+      "Unibet (FR)": {
+        "Macarthur FC": 4.3,
+        "Western Sydney Wanderers": 1.5,
+        "Draw": 4.1
+      },
+      "Nordic Bet": {
+        "Macarthur FC": 4.65,
+        "Western Sydney Wanderers": 1.58,
+        "Draw": 4.3
+      },
+      "Winamax (FR)": {
+        "Macarthur FC": 3.85,
+        "Western Sydney Wanderers": 1.52,
+        "Draw": 4.1
+      },
+      "William Hill": {
+        "Macarthur FC": 4.6,
+        "Western Sydney Wanderers": 1.57,
+        "Draw": 4.2
+      },
+      "Marathon Bet": {
+        "Macarthur FC": 4.8,
+        "Western Sydney Wanderers": 1.56,
+        "Draw": 4.45
+      },
+      "Winamax (DE)": {
+        "Macarthur FC": 4.0,
+        "Western Sydney Wanderers": 1.56,
+        "Draw": 4.4
+      },
+      "888sport": {
+        "Macarthur FC": 4.6,
+        "Western Sydney Wanderers": 1.57,
+        "Draw": 4.2
+      },
+      "Betfair": {
+        "Macarthur FC": 4.6,
+        "Western Sydney Wanderers": 1.71,
+        "Draw": 4.7
+      },
+      "PMU (FR)": {
+        "Macarthur FC": 4.2,
+        "Western Sydney Wanderers": 1.57,
+        "Draw": 3.8
+      },
+      "Unibet (SE)": {
+        "Macarthur FC": 4.4,
+        "Western Sydney Wanderers": 1.65,
+        "Draw": 4.0
+      },
+      "Unibet (NL)": {
+        "Macarthur FC": 4.4,
+        "Western Sydney Wanderers": 1.65,
+        "Draw": 4.0
+      },
+      "GTbets": {
+        "Macarthur FC": 4.64,
+        "Western Sydney Wanderers": 1.59,
+        "Draw": 4.43
+      },
+      "Coolbet": {
+        "Macarthur FC": 4.75,
+        "Western Sydney Wanderers": 1.6,
+        "Draw": 4.5
+      },
+      "Codere (IT)": {
+        "Macarthur FC": 4.6,
+        "Western Sydney Wanderers": 1.61,
+        "Draw": 4.3
+      },
+      "Pinnacle": {
+        "Macarthur FC": 4.66,
+        "Western Sydney Wanderers": 1.65,
+        "Draw": 4.67
+      },
+      "LeoVegas (SE)": {
+        "Macarthur FC": 4.7,
+        "Western Sydney Wanderers": 1.52,
+        "Draw": 4.5
+      },
+      "Matchbook": {
+        "Macarthur FC": 4.8,
+        "Western Sydney Wanderers": 1.74,
+        "Draw": 4.6
+      },
+      "BetOnline.ag": {
+        "Macarthur FC": 4.5,
+        "Western Sydney Wanderers": 1.65,
+        "Draw": 4.55
+      }
+    },
+    "3db4d9ab526996b32653b5a59ab623f0:h2h": {
+      "Unibet (SE)": {
+        "Millwall": 3.55,
+        "Wolverhampton Wanderers": 1.96,
+        "Draw": 3.55
+      },
+      "Unibet (NL)": {
+        "Millwall": 3.45,
+        "Wolverhampton Wanderers": 1.93,
+        "Draw": 3.45
+      },
+      "Betclic (FR)": {
+        "Millwall": 3.17,
+        "Wolverhampton Wanderers": 1.97,
+        "Draw": 3.37
+      },
+      "Unibet (FR)": {
+        "Millwall": 3.1,
+        "Wolverhampton Wanderers": 1.92,
+        "Draw": 3.3
+      },
+      "PMU (FR)": {
+        "Millwall": 3.35,
+        "Wolverhampton Wanderers": 1.88,
+        "Draw": 3.35
+      },
+      "Codere (IT)": {
+        "Millwall": 3.35,
+        "Wolverhampton Wanderers": 2.11,
+        "Draw": 3.45
+      },
+      "Winamax (DE)": {
+        "Millwall": 3.1,
+        "Wolverhampton Wanderers": 2.0,
+        "Draw": 3.5
+      },
+      "Winamax (FR)": {
+        "Millwall": 3.0,
+        "Wolverhampton Wanderers": 1.96,
+        "Draw": 3.35
+      },
+      "1xBet": {
+        "Millwall": 3.45,
+        "Wolverhampton Wanderers": 2.0,
+        "Draw": 3.56
+      },
+      "GTbets": {
+        "Millwall": 3.42,
+        "Wolverhampton Wanderers": 2.02,
+        "Draw": 3.7
+      },
+      "Betfair": {
+        "Millwall": 3.65,
+        "Wolverhampton Wanderers": 2.16,
+        "Draw": 3.7
+      },
+      "Marathon Bet": {
+        "Millwall": 3.45,
+        "Wolverhampton Wanderers": 1.98,
+        "Draw": 3.56
+      },
+      "888sport": {
+        "Millwall": 3.4,
+        "Wolverhampton Wanderers": 2.05,
+        "Draw": 3.4
+      },
+      "William Hill": {
+        "Millwall": 3.4,
+        "Wolverhampton Wanderers": 2.05,
+        "Draw": 3.4
+      },
+      "Tipico": {
+        "Millwall": 3.5,
+        "Wolverhampton Wanderers": 1.93,
+        "Draw": 3.5
+      },
+      "Nordic Bet": {
+        "Millwall": 3.45,
+        "Wolverhampton Wanderers": 2.08,
+        "Draw": 3.49
+      },
+      "Betsson": {
+        "Millwall": 3.45,
+        "Wolverhampton Wanderers": 2.08,
+        "Draw": 3.45
+      },
+      "Coolbet": {
+        "Millwall": 3.4,
+        "Wolverhampton Wanderers": 2.05,
+        "Draw": 3.5
+      },
+      "LeoVegas (SE)": {
+        "Millwall": 3.35,
+        "Wolverhampton Wanderers": 2.12,
+        "Draw": 3.55
+      },
+      "Matchbook": {
+        "Millwall": 3.65,
+        "Wolverhampton Wanderers": 2.16,
+        "Draw": 3.7
+      },
+      "Pinnacle": {
+        "Millwall": 3.5,
+        "Wolverhampton Wanderers": 2.11,
+        "Draw": 3.6
+      },
+      "BetOnline.ag": {
+        "Millwall": 3.3,
+        "Wolverhampton Wanderers": 2.12,
+        "Draw": 3.68
+      }
+    },
+    "929dbeabe3fa71d22f94182e9d60ac06:h2h": {
+      "PMU (FR)": {
+        "Abha Club": 2.25,
+        "Al-Fateh": 2.48,
+        "Draw": 3.05
+      },
+      "Unibet (NL)": {
+        "Abha Club": 2.38,
+        "Al-Fateh": 2.65,
+        "Draw": 3.25
+      },
+      "Unibet (SE)": {
+        "Abha Club": 2.38,
+        "Al-Fateh": 2.65,
+        "Draw": 3.25
+      },
+      "Unibet (FR)": {
+        "Abha Club": 2.25,
+        "Al-Fateh": 2.7,
+        "Draw": 3.3
+      },
+      "Betclic (FR)": {
+        "Abha Club": 2.23,
+        "Al-Fateh": 2.73,
+        "Draw": 3.28
+      },
+      "Winamax (FR)": {
+        "Abha Club": 2.2,
+        "Al-Fateh": 2.5,
+        "Draw": 3.3
+      },
+      "Winamax (DE)": {
+        "Abha Club": 2.3,
+        "Al-Fateh": 2.65,
+        "Draw": 3.35
+      },
+      "Pinnacle": {
+        "Abha Club": 2.36,
+        "Al-Fateh": 2.92,
+        "Draw": 3.5
+      },
+      "1xBet": {
+        "Abha Club": 2.36,
+        "Al-Fateh": 2.82,
+        "Draw": 3.42
+      },
+      "888sport": {
+        "Abha Club": 2.3,
+        "Al-Fateh": 2.7,
+        "Draw": 3.1
+      },
+      "William Hill": {
+        "Abha Club": 2.3,
+        "Al-Fateh": 2.7,
+        "Draw": 3.1
+      },
+      "Tipico": {
+        "Abha Club": 2.35,
+        "Al-Fateh": 2.95,
+        "Draw": 3.1
+      },
+      "LeoVegas (SE)": {
+        "Abha Club": 2.2,
+        "Al-Fateh": 2.85,
+        "Draw": 3.4
+      },
+      "Betfair": {
+        "Abha Club": 2.36,
+        "Al-Fateh": 3.1,
+        "Draw": 3.5
       }
     }
   },
