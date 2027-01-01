@@ -1,346 +1,336 @@
 {
   "snapshots": {
-    "3db4d9ab526996b32653b5a59ab623f0:h2h": {
-      "Unibet (SE)": {
-        "Millwall": 3.3,
-        "Wolverhampton Wanderers": 2.12,
-        "Draw": 3.25
+    "13207f9928ae7f8b9c7649a7cd22d9db:h2h": {
+      "William Hill": {
+        "Everton": 151.0,
+        "Leeds United": 1.0,
+        "Draw": 71.0
       },
-      "Unibet (NL)": {
-        "Millwall": 3.3,
-        "Wolverhampton Wanderers": 2.12,
-        "Draw": 3.25
+      "888sport": {
+        "Everton": 151.0,
+        "Leeds United": 1.0,
+        "Draw": 71.0
       },
       "Betclic (FR)": {
-        "Millwall": 3.05,
-        "Wolverhampton Wanderers": 2.05,
-        "Draw": 3.1
+        "Everton": 100.0,
+        "Leeds United": 1.0,
+        "Draw": 90.0
       },
-      "Unibet (FR)": {
-        "Millwall": 3.0,
-        "Wolverhampton Wanderers": 2.05,
-        "Draw": 3.0
+      "Betfair": {
+        "Everton": 430.0,
+        "Leeds United": 1.01,
+        "Draw": 85.0
       },
-      "PMU (FR)": {
-        "Millwall": 3.05,
-        "Wolverhampton Wanderers": 1.96,
-        "Draw": 3.0
-      },
-      "Codere (IT)": {
-        "Millwall": 3.3,
-        "Wolverhampton Wanderers": 2.18,
-        "Draw": 3.3
-      },
-      "Winamax (DE)": {
-        "Millwall": 3.1,
-        "Wolverhampton Wanderers": 2.1,
-        "Draw": 3.1
+      "Nordic Bet": {
+        "Everton": 46.0,
+        "Leeds United": 1.0,
+        "Draw": 23.0
+      }
+    },
+    "783bd9ac57fbee242659f5756f14ec78:h2h": {
+      "Nordic Bet": {
+        "Newcastle Jets FC": 3.25,
+        "Wellington Phoenix FC": 1.92,
+        "Draw": 4.05
       },
       "Winamax (FR)": {
-        "Millwall": 3.0,
-        "Wolverhampton Wanderers": 2.0,
-        "Draw": 2.95
+        "Newcastle Jets FC": 2.75,
+        "Wellington Phoenix FC": 1.78,
+        "Draw": 3.9
       },
-      "1xBet": {
-        "Millwall": 3.52,
-        "Wolverhampton Wanderers": 2.08,
-        "Draw": 3.61
+      "888sport": {
+        "Newcastle Jets FC": 3.1,
+        "Wellington Phoenix FC": 1.91,
+        "Draw": 4.0
+      },
+      "Marathon Bet": {
+        "Newcastle Jets FC": 3.28,
+        "Wellington Phoenix FC": 1.91,
+        "Draw": 4.05
+      },
+      "Winamax (DE)": {
+        "Newcastle Jets FC": 2.85,
+        "Wellington Phoenix FC": 1.84,
+        "Draw": 4.1
+      },
+      "William Hill": {
+        "Newcastle Jets FC": 3.1,
+        "Wellington Phoenix FC": 1.91,
+        "Draw": 4.0
+      },
+      "Unibet (FR)": {
+        "Newcastle Jets FC": 3.0,
+        "Wellington Phoenix FC": 1.8,
+        "Draw": 3.9
+      },
+      "Betfair": {
+        "Newcastle Jets FC": 3.55,
+        "Wellington Phoenix FC": 1.97,
+        "Draw": 4.5
+      },
+      "PMU (FR)": {
+        "Newcastle Jets FC": 3.25,
+        "Wellington Phoenix FC": 1.81,
+        "Draw": 3.7
+      },
+      "Unibet (NL)": {
+        "Newcastle Jets FC": 3.4,
+        "Wellington Phoenix FC": 1.88,
+        "Draw": 3.9
+      },
+      "Unibet (SE)": {
+        "Newcastle Jets FC": 3.4,
+        "Wellington Phoenix FC": 1.88,
+        "Draw": 3.9
       },
       "GTbets": {
-        "Millwall": 3.42,
-        "Wolverhampton Wanderers": 2.13,
-        "Draw": 3.51
-      },
-      "Betfair": {
-        "Millwall": 3.6,
-        "Wolverhampton Wanderers": 2.22,
-        "Draw": 3.55
-      },
-      "Marathon Bet": {
-        "Millwall": 3.25,
-        "Wolverhampton Wanderers": 2.14,
-        "Draw": 3.3
-      },
-      "888sport": {
-        "Millwall": 3.1,
-        "Wolverhampton Wanderers": 2.15,
-        "Draw": 3.2
-      },
-      "William Hill": {
-        "Millwall": 3.1,
-        "Wolverhampton Wanderers": 2.15,
-        "Draw": 3.2
-      },
-      "Tipico": {
-        "Millwall": 3.4,
-        "Wolverhampton Wanderers": 1.95,
-        "Draw": 3.3
-      },
-      "Nordic Bet": {
-        "Millwall": 3.2,
-        "Wolverhampton Wanderers": 2.1,
-        "Draw": 3.2
-      },
-      "Betsson": {
-        "Millwall": 3.2,
-        "Wolverhampton Wanderers": 2.1,
-        "Draw": 3.2
+        "Newcastle Jets FC": 3.35,
+        "Wellington Phoenix FC": 1.96,
+        "Draw": 3.97
       },
       "Coolbet": {
-        "Millwall": 3.4,
-        "Wolverhampton Wanderers": 2.2,
-        "Draw": 3.4
-      },
-      "LeoVegas (SE)": {
-        "Millwall": 3.3,
-        "Wolverhampton Wanderers": 2.2,
-        "Draw": 3.45
-      },
-      "Matchbook": {
-        "Millwall": 3.55,
-        "Wolverhampton Wanderers": 2.26,
-        "Draw": 3.55
+        "Newcastle Jets FC": 3.3,
+        "Wellington Phoenix FC": 1.95,
+        "Draw": 4.2
       },
       "Pinnacle": {
-        "Millwall": 3.56,
-        "Wolverhampton Wanderers": 2.16,
-        "Draw": 3.48
-      },
-      "BetOnline.ag": {
-        "Millwall": 3.53,
-        "Wolverhampton Wanderers": 2.15,
-        "Draw": 3.48
-      }
-    },
-    "929dbeabe3fa71d22f94182e9d60ac06:h2h": {
-      "PMU (FR)": {
-        "Abha Club": 1.88,
-        "Al-Fateh": 3.1,
-        "Draw": 3.15
-      },
-      "Unibet (NL)": {
-        "Abha Club": 2.0,
-        "Al-Fateh": 3.3,
-        "Draw": 3.35
-      },
-      "Unibet (SE)": {
-        "Abha Club": 2.0,
-        "Al-Fateh": 3.3,
-        "Draw": 3.35
-      },
-      "Unibet (FR)": {
-        "Abha Club": 1.77,
-        "Al-Fateh": 3.4,
-        "Draw": 3.4
-      },
-      "Betclic (FR)": {
-        "Abha Club": 1.81,
-        "Al-Fateh": 3.53,
-        "Draw": 3.53
-      },
-      "Winamax (FR)": {
-        "Abha Club": 1.8,
-        "Al-Fateh": 3.15,
-        "Draw": 3.5
-      },
-      "Winamax (DE)": {
-        "Abha Club": 1.88,
-        "Al-Fateh": 3.4,
-        "Draw": 3.6
-      },
-      "Pinnacle": {
-        "Abha Club": 1.98,
-        "Al-Fateh": 3.74,
-        "Draw": 3.63
-      },
-      "1xBet": {
-        "Abha Club": 1.94,
-        "Al-Fateh": 3.71,
-        "Draw": 3.71
-      },
-      "888sport": {
-        "Abha Club": 1.85,
-        "Al-Fateh": 3.5,
-        "Draw": 3.25
-      },
-      "William Hill": {
-        "Abha Club": 1.85,
-        "Al-Fateh": 3.5,
-        "Draw": 3.25
-      },
-      "Tipico": {
-        "Abha Club": 1.85,
-        "Al-Fateh": 3.7,
-        "Draw": 3.6
+        "Newcastle Jets FC": 3.33,
+        "Wellington Phoenix FC": 1.96,
+        "Draw": 4.53
       },
       "LeoVegas (SE)": {
-        "Abha Club": 1.8,
-        "Al-Fateh": 3.7,
-        "Draw": 3.65
-      },
-      "Betfair": {
-        "Abha Club": 2.0,
-        "Al-Fateh": 4.1,
-        "Draw": 3.8
-      }
-    },
-    "56d0998ac0b00bb894d74b92f102a05f:h2h": {
-      "Unibet (NL)": {
-        "Al-Ahli": 2.08,
-        "Neom": 3.05,
-        "Draw": 3.45
-      },
-      "Unibet (SE)": {
-        "Al-Ahli": 2.08,
-        "Neom": 3.05,
-        "Draw": 3.45
-      },
-      "PMU (FR)": {
-        "Al-Ahli": 1.94,
-        "Neom": 2.9,
-        "Draw": 3.25
-      },
-      "Unibet (FR)": {
-        "Al-Ahli": 2.05,
-        "Neom": 2.9,
-        "Draw": 3.3
-      },
-      "Winamax (FR)": {
-        "Al-Ahli": 1.98,
-        "Neom": 2.75,
-        "Draw": 3.35
-      },
-      "Winamax (DE)": {
-        "Al-Ahli": 2.05,
-        "Neom": 2.95,
-        "Draw": 3.45
-      },
-      "Betclic (FR)": {
-        "Al-Ahli": 2.12,
-        "Neom": 3.05,
-        "Draw": 3.35
-      },
-      "Pinnacle": {
-        "Al-Ahli": 2.23,
-        "Neom": 3.02,
-        "Draw": 3.73
-      },
-      "1xBet": {
-        "Al-Ahli": 2.21,
-        "Neom": 2.99,
-        "Draw": 3.55
-      },
-      "William Hill": {
-        "Al-Ahli": 2.05,
-        "Neom": 2.9,
-        "Draw": 3.25
-      },
-      "888sport": {
-        "Al-Ahli": 2.05,
-        "Neom": 2.9,
-        "Draw": 3.25
-      },
-      "Tipico": {
-        "Al-Ahli": 2.1,
-        "Neom": 3.1,
-        "Draw": 3.5
-      },
-      "LeoVegas (SE)": {
-        "Al-Ahli": 2.2,
-        "Neom": 2.75,
-        "Draw": 3.55
-      },
-      "Betfair": {
-        "Al-Ahli": 2.28,
-        "Neom": 3.15,
-        "Draw": 3.75
-      }
-    },
-    "efea37119b47c9fcab3f8bf10e977e57:h2h": {
-      "Marathon Bet": {
-        "Accrington Stanley": 2.01,
-        "Shrewsbury Town": 3.44,
-        "Draw": 3.35
-      },
-      "Coolbet": {
-        "Accrington Stanley": 2.05,
-        "Shrewsbury Town": 3.5,
-        "Draw": 3.4
-      },
-      "1xBet": {
-        "Accrington Stanley": 2.03,
-        "Shrewsbury Town": 3.46,
-        "Draw": 3.35
-      },
-      "Nordic Bet": {
-        "Accrington Stanley": 2.02,
-        "Shrewsbury Town": 3.55,
-        "Draw": 3.3
-      },
-      "Betsson": {
-        "Accrington Stanley": 2.02,
-        "Shrewsbury Town": 3.55,
-        "Draw": 3.3
-      },
-      "888sport": {
-        "Accrington Stanley": 2.05,
-        "Shrewsbury Town": 3.4,
-        "Draw": 3.3
-      },
-      "William Hill": {
-        "Accrington Stanley": 2.05,
-        "Shrewsbury Town": 3.4,
-        "Draw": 3.3
-      },
-      "Betfair": {
-        "Accrington Stanley": 2.18,
-        "Shrewsbury Town": 3.75,
-        "Draw": 3.5
-      },
-      "Unibet (SE)": {
-        "Accrington Stanley": 1.94,
-        "Shrewsbury Town": 3.45,
-        "Draw": 3.3
-      },
-      "Unibet (NL)": {
-        "Accrington Stanley": 1.94,
-        "Shrewsbury Town": 3.45,
-        "Draw": 3.3
-      },
-      "LeoVegas (SE)": {
-        "Accrington Stanley": 2.05,
-        "Shrewsbury Town": 3.3,
-        "Draw": 3.3
-      },
-      "Tipico": {
-        "Accrington Stanley": 1.95,
-        "Shrewsbury Town": 3.6,
-        "Draw": 3.4
-      },
-      "Matchbook": {
-        "Accrington Stanley": 2.18,
-        "Shrewsbury Town": 3.75,
-        "Draw": 3.5
-      },
-      "MyBookie.ag": {
-        "Accrington Stanley": 2.06,
-        "Shrewsbury Town": 3.38,
-        "Draw": 3.34
-      },
-      "Pinnacle": {
-        "Accrington Stanley": 2.06,
-        "Shrewsbury Town": 3.61,
-        "Draw": 3.53
+        "Newcastle Jets FC": 3.15,
+        "Wellington Phoenix FC": 1.85,
+        "Draw": 4.2
       },
       "Codere (IT)": {
-        "Accrington Stanley": 2.03,
-        "Shrewsbury Town": 3.3,
-        "Draw": 3.3
+        "Newcastle Jets FC": 3.2,
+        "Wellington Phoenix FC": 1.96,
+        "Draw": 4.0
       },
       "BetOnline.ag": {
-        "Accrington Stanley": 2.06,
-        "Shrewsbury Town": 3.45,
-        "Draw": 3.4
+        "Newcastle Jets FC": 3.25,
+        "Wellington Phoenix FC": 1.99,
+        "Draw": 4.17
+      },
+      "Matchbook": {
+        "Newcastle Jets FC": 3.45,
+        "Wellington Phoenix FC": 1.96,
+        "Draw": 4.4
+      }
+    },
+    "bc358fc4a24695acc16dd56d85461328:h2h": {
+      "Winamax (DE)": {
+        "Brisbane Roar": 3.95,
+        "Sydney FC": 1.74,
+        "Draw": 3.7
+      },
+      "Nordic Bet": {
+        "Brisbane Roar": 4.4,
+        "Sydney FC": 1.72,
+        "Draw": 3.6
+      },
+      "888sport": {
+        "Brisbane Roar": 4.2,
+        "Sydney FC": 1.73,
+        "Draw": 3.6
+      },
+      "Marathon Bet": {
+        "Brisbane Roar": 4.4,
+        "Sydney FC": 1.71,
+        "Draw": 3.82
+      },
+      "Unibet (FR)": {
+        "Brisbane Roar": 4.0,
+        "Sydney FC": 1.65,
+        "Draw": 3.5
+      },
+      "William Hill": {
+        "Brisbane Roar": 4.2,
+        "Sydney FC": 1.73,
+        "Draw": 3.6
+      },
+      "Winamax (FR)": {
+        "Brisbane Roar": 3.75,
+        "Sydney FC": 1.68,
+        "Draw": 3.55
+      },
+      "Betfair": {
+        "Brisbane Roar": 4.9,
+        "Sydney FC": 1.78,
+        "Draw": 4.0
+      },
+      "Unibet (SE)": {
+        "Brisbane Roar": 4.2,
+        "Sydney FC": 1.76,
+        "Draw": 3.65
+      },
+      "PMU (FR)": {
+        "Brisbane Roar": 3.95,
+        "Sydney FC": 1.7,
+        "Draw": 3.5
+      },
+      "Unibet (NL)": {
+        "Brisbane Roar": 4.2,
+        "Sydney FC": 1.76,
+        "Draw": 3.65
+      },
+      "GTbets": {
+        "Brisbane Roar": 4.34,
+        "Sydney FC": 1.81,
+        "Draw": 3.77
+      },
+      "Coolbet": {
+        "Brisbane Roar": 4.5,
+        "Sydney FC": 1.75,
+        "Draw": 3.85
+      },
+      "LeoVegas (SE)": {
+        "Brisbane Roar": 4.4,
+        "Sydney FC": 1.64,
+        "Draw": 3.85
+      },
+      "Codere (IT)": {
+        "Brisbane Roar": 4.3,
+        "Sydney FC": 1.79,
+        "Draw": 3.6
+      },
+      "Pinnacle": {
+        "Brisbane Roar": 4.69,
+        "Sydney FC": 1.76,
+        "Draw": 3.98
+      },
+      "Matchbook": {
+        "Brisbane Roar": 4.9,
+        "Sydney FC": 1.76,
+        "Draw": 4.1
+      },
+      "BetOnline.ag": {
+        "Brisbane Roar": 4.6,
+        "Sydney FC": 1.74,
+        "Draw": 3.9
+      }
+    },
+    "af77ba575e7ab544baf7f063b89d1d3c:h2h": {
+      "Pinnacle": {
+        "Cagliari": 2.78,
+        "Genoa": 2.91,
+        "Draw": 3.06
+      },
+      "William Hill": {
+        "Cagliari": 2.62,
+        "Genoa": 2.75,
+        "Draw": 2.9
+      },
+      "Marathon Bet": {
+        "Cagliari": 2.77,
+        "Genoa": 2.81,
+        "Draw": 3.04
+      },
+      "1xBet": {
+        "Cagliari": 2.85,
+        "Genoa": 2.9,
+        "Draw": 3.13
+      },
+      "Winamax (FR)": {
+        "Cagliari": 2.65,
+        "Genoa": 2.75,
+        "Draw": 3.0
+      },
+      "Winamax (DE)": {
+        "Cagliari": 2.7,
+        "Genoa": 2.8,
+        "Draw": 3.05
+      },
+      "Betclic (FR)": {
+        "Cagliari": 2.6,
+        "Genoa": 2.78,
+        "Draw": 2.95
+      },
+      "888sport": {
+        "Cagliari": 2.62,
+        "Genoa": 2.75,
+        "Draw": 2.9
+      },
+      "Tipico": {
+        "Cagliari": 2.7,
+        "Genoa": 2.9,
+        "Draw": 2.9
+      },
+      "Unibet (FR)": {
+        "Cagliari": 2.55,
+        "Genoa": 2.8,
+        "Draw": 2.95
+      },
+      "Nordic Bet": {
+        "Cagliari": 2.72,
+        "Genoa": 2.85,
+        "Draw": 2.95
+      },
+      "Unibet (NL)": {
+        "Cagliari": 2.65,
+        "Genoa": 2.85,
+        "Draw": 3.1
+      },
+      "Unibet (SE)": {
+        "Cagliari": 2.7,
+        "Genoa": 2.9,
+        "Draw": 3.15
+      },
+      "PMU (FR)": {
+        "Cagliari": 2.6,
+        "Genoa": 2.75,
+        "Draw": 3.0
+      },
+      "MyBookie.ag": {
+        "Cagliari": 2.7,
+        "Genoa": 2.82,
+        "Draw": 2.99
+      },
+      "Betfair": {
+        "Cagliari": 2.9,
+        "Genoa": 2.98,
+        "Draw": 3.1
+      },
+      "Codere (IT)": {
+        "Cagliari": 2.7,
+        "Genoa": 2.85,
+        "Draw": 2.95
+      },
+      "Coolbet": {
+        "Cagliari": 2.7,
+        "Genoa": 2.9,
+        "Draw": 3.0
+      },
+      "Everygame": {
+        "Cagliari": 2.7,
+        "Genoa": 2.8,
+        "Draw": 2.95
+      },
+      "Matchbook": {
+        "Cagliari": 2.9,
+        "Genoa": 2.98,
+        "Draw": 3.1
+      },
+      "BetOnline.ag": {
+        "Cagliari": 2.75,
+        "Genoa": 2.96,
+        "Draw": 3.0
+      },
+      "GTbets": {
+        "Cagliari": 2.77,
+        "Genoa": 2.79,
+        "Draw": 3.03
+      },
+      "LeoVegas (SE)": {
+        "Cagliari": 2.75,
+        "Genoa": 2.8,
+        "Draw": 3.05
+      },
+      "BetAnything": {
+        "Cagliari": 2.75,
+        "Genoa": 2.96,
+        "Draw": 3.0
       }
     }
   },
